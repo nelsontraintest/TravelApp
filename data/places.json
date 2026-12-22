@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-07-24T16:14:37Z",
+  "updated_at": "2026-12-22T18:45:39Z",
   "kols": [
     {
       "id": "maibaru_travel",
@@ -19,6 +19,12 @@
       "name": "Yang and Yang",
       "youtube_channel": "",
       "notes": "Hong Kong lifestyle / design vlogs; Central and Wan Chai area ingest."
+    },
+    {
+      "id": "ian_potato",
+      "name": "Ian Potato",
+      "youtube_channel": "https://www.youtube.com/@IanPotato415",
+      "notes": "Hong Kong travel/lifestyle YouTuber (IG @ggutt_); Macau 2-day-1-night food trip vlog ingest."
     }
   ],
   "demo_pins": [
@@ -121,6 +127,36 @@
       "country": "JP",
       "preview_url": "https://nelsontraintest.github.io/TravelApp/web/index.html?lat=41.7667&lng=140.7161",
       "source_youtube_url": "https://youtu.be/YuiWoRPBu8A"
+    },
+    {
+      "id": "coloane",
+      "label": "Coloane",
+      "lat": 22.12,
+      "lng": 113.5556,
+      "city": "Coloane",
+      "country": "MO",
+      "preview_url": "https://nelsontraintest.github.io/TravelApp/web/index.html?lat=22.1200&lng=113.5556",
+      "source_youtube_url": "https://youtu.be/gVtw-5bXy9I"
+    },
+    {
+      "id": "taipa",
+      "label": "Taipa",
+      "lat": 22.1568,
+      "lng": 113.5631,
+      "city": "Taipa",
+      "country": "MO",
+      "preview_url": "https://nelsontraintest.github.io/TravelApp/web/index.html?lat=22.1568&lng=113.5631",
+      "source_youtube_url": "https://youtu.be/gVtw-5bXy9I"
+    },
+    {
+      "id": "macau",
+      "label": "Macau, Nam Van",
+      "lat": 22.1921,
+      "lng": 113.5443,
+      "city": "Macau",
+      "country": "MO",
+      "preview_url": "https://nelsontraintest.github.io/TravelApp/web/index.html?lat=22.1921&lng=113.5443",
+      "source_youtube_url": "https://youtu.be/gVtw-5bXy9I"
     }
   ],
   "places": [
@@ -4329,6 +4365,1078 @@
       "needs_review": true,
       "origin": "kol",
       "id": "unknown_yamako"
+    },
+    {
+      "type": "attraction",
+      "name": "Coloane",
+      "names": {
+        "primary": "路環",
+        "en": "Coloane",
+        "zh-Hant": "路環",
+        "ja": "コロアネ"
+      },
+      "aliases": [
+        "Coloane Village"
+      ],
+      "description": "Coloane, the quiet southern island the KOL compares to Stanley and Tai O; first stop of the trip.",
+      "tags": [
+        "macau",
+        "coloane",
+        "island"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/gVtw-5bXy9I",
+        "youtube_title": "澳門必食雙皮奶雪糕‼️🤤第一次食米芝蓮葡菜🐟 2日1夜體驗澳門地道一面！",
+        "kol_id": "ian_potato",
+        "timestamp_sec": 37,
+        "quote": "第一站我們來到路環"
+      },
+      "location": {
+        "lat": 22.1260817,
+        "lng": 113.5676443,
+        "address": "路環 Coloane, 九澳村 Povoação Ká Hó, 聖方濟各堂區 São Francisco Xavier, 路環 Coloane, 澳門 Macau, 中国",
+        "city": "Coloane",
+        "country": "MO",
+        "area": "Coloane"
+      },
+      "contact": {
+        "phone": "",
+        "website": "",
+        "instagram": ""
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.1260817,113.5676443",
+        "osm_url": "https://www.openstreetmap.org/relation/19584441",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.9,
+      "needs_review": false,
+      "origin": "kol",
+      "id": "coloane_coloane"
+    },
+    {
+      "type": "street",
+      "name": "Largo do Presidente António Ramalho Eanes",
+      "names": {
+        "primary": "恩尼斯總統前地",
+        "en": "Largo do Presidente António Ramalho Eanes",
+        "zh-Hant": "恩尼斯總統前地"
+      },
+      "aliases": [
+        "恩尼斯總統前地"
+      ],
+      "description": "Square in Coloane village where the bus stopped, next to Lord Stow's Bakery.",
+      "tags": [
+        "coloane",
+        "macau",
+        "square"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/gVtw-5bXy9I",
+        "youtube_title": "澳門必食雙皮奶雪糕‼️🤤第一次食米芝蓮葡菜🐟 2日1夜體驗澳門地道一面！",
+        "kol_id": "ian_potato",
+        "timestamp_sec": 39,
+        "quote": "一下車就停在恩尼斯總統前地"
+      },
+      "location": {
+        "lat": 22.1179922,
+        "lng": 113.5517158,
+        "address": "恩尼斯總統前地 Largo do Presidente António Ramalho Eanes, 聯生工業邨 Plano de Concórdia, 田畔村 Povoação de Campo, 路環村 Vila de Coloane, 聖方濟各堂區 São Francisco Xavier, 路環 Coloane, 澳門 Macau, 999078, 中国",
+        "city": "Coloane",
+        "country": "MO",
+        "area": "Coloane Village"
+      },
+      "contact": {
+        "phone": "",
+        "website": "",
+        "instagram": ""
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.1179922,113.5517158",
+        "osm_url": "https://www.openstreetmap.org/way/241886418",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.9,
+      "needs_review": false,
+      "origin": "kol",
+      "id": "coloane_largo_do_presidente_ant_nio_ramalho_eanes"
+    },
+    {
+      "type": "shop",
+      "name": "Lord Stow's Bakery",
+      "names": {
+        "primary": "安德魯餅店",
+        "en": "Lord Stow's Bakery",
+        "zh-Hant": "安德魯餅店"
+      },
+      "aliases": [
+        "安德魯",
+        "Lord Stow's"
+      ],
+      "description": "Macau's most famous egg tart bakery in Coloane; the KOL tried the Portuguese egg tart (葡撻).",
+      "tags": [
+        "coloane",
+        "macau",
+        "egg-tart",
+        "bakery"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/gVtw-5bXy9I",
+        "youtube_title": "澳門必食雙皮奶雪糕‼️🤤第一次食米芝蓮葡菜🐟 2日1夜體驗澳門地道一面！",
+        "kol_id": "ian_potato",
+        "timestamp_sec": 42,
+        "quote": "當然要去澳門最著名的安德魯吃葡撻"
+      },
+      "location": {
+        "lat": 22.1182036,
+        "lng": 113.5513332,
+        "address": "澳門路環戴紳禮街1號地下 (Rua do Tássara No. 1, Coloane)",
+        "city": "Coloane",
+        "country": "MO",
+        "area": "Coloane Village"
+      },
+      "contact": {
+        "phone": "+853 2888 2534",
+        "website": "https://lordstow.com/",
+        "instagram": ""
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.1182036,113.5513332",
+        "osm_url": "https://www.openstreetmap.org/node/4284350689",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.85,
+      "needs_review": false,
+      "origin": "kol",
+      "id": "coloane_lord_stow_s_bakery"
+    },
+    {
+      "type": "cafe",
+      "name": "3345 Coffee & Vinyl",
+      "names": {
+        "primary": "3345 Coffee & Vinyl 叁叁肆伍",
+        "en": "3345 Coffee & Vinyl",
+        "zh-Hant": "3345 Coffee & Vinyl 叁叁肆伍"
+      },
+      "aliases": [
+        "3345 Coffee & Vinyl",
+        "叁叁肆伍",
+        "3345"
+      ],
+      "description": "Vinyl-record-themed cafe in Coloane; ordered a lemon elderflower soda and the 'Sunshine' specialty coffee (yellow pepper, mango, sage). Records upstairs can be booked for listening.",
+      "tags": [
+        "coloane",
+        "macau",
+        "cafe",
+        "vinyl"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/gVtw-5bXy9I",
+        "youtube_title": "澳門必食雙皮奶雪糕‼️🤤第一次食米芝蓮葡菜🐟 2日1夜體驗澳門地道一面！",
+        "kol_id": "ian_potato",
+        "timestamp_sec": 86,
+        "quote": "接著要去的就是這家3345"
+      },
+      "location": {
+        "lat": 22.1175414,
+        "lng": 113.5515077,
+        "address": "澳門路環客商街11號 (Rua dos Negociantes No. 11, Coloane)",
+        "city": "Coloane",
+        "country": "MO",
+        "area": "Coloane"
+      },
+      "contact": {
+        "phone": "+853 6853 3345",
+        "website": "",
+        "instagram": "https://www.instagram.com/3345macau/"
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.1175414,113.5515077",
+        "osm_url": "https://www.openstreetmap.org/way/229184930",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.8,
+      "needs_review": true,
+      "origin": "kol",
+      "id": "coloane_3345_coffee_vinyl"
+    },
+    {
+      "type": "cafe",
+      "name": "Woop Woop Coffee",
+      "names": {
+        "primary": "Woop Woop 巷弄咖啡",
+        "en": "Woop Woop Coffee",
+        "zh-Hant": "Woop Woop 巷弄咖啡"
+      },
+      "aliases": [
+        "Woop Woop 巷弄咖啡",
+        "Woop Woop",
+        "巷弄"
+      ],
+      "description": "Cafe in an alley near Rua do Cunha in Taipa where they had lunch: blueberry ricotta toast (3/10) and a house-made yogurt bowl (8/10).",
+      "tags": [
+        "taipa",
+        "macau",
+        "cafe",
+        "lunch"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/gVtw-5bXy9I",
+        "youtube_title": "澳門必食雙皮奶雪糕‼️🤤第一次食米芝蓮葡菜🐟 2日1夜體驗澳門地道一面！",
+        "kol_id": "ian_potato",
+        "timestamp_sec": 163,
+        "quote": "我們就搭巴士去官也街附近的 Woop Woop 巷弄咖啡吃午餐"
+      },
+      "location": {
+        "lat": 22.1536807,
+        "lng": 113.5584426,
+        "address": "氹仔雞毛圍1C號新興花園地下 (Beco do Penacho / 雞毛圍 1C, Taipa)",
+        "city": "Taipa",
+        "country": "MO",
+        "area": "Taipa"
+      },
+      "contact": {
+        "phone": "+853 6555 6241",
+        "website": "",
+        "instagram": "https://www.instagram.com/woopwoopmo"
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.1536807,113.5584426",
+        "source": "osm",
+        "geocode_status": "resolved",
+        "osm_url": "https://www.openstreetmap.org/way/306158677"
+      },
+      "confidence": 0.85,
+      "needs_review": false,
+      "origin": "kol",
+      "id": "taipa_woop_woop_coffee"
+    },
+    {
+      "type": "street",
+      "name": "Rua do Cunha",
+      "names": {
+        "primary": "官也街",
+        "en": "Rua do Cunha",
+        "zh-Hant": "官也街"
+      },
+      "aliases": [
+        "官也街"
+      ],
+      "description": "Tourist souvenir street in Taipa; the KOL found it very touristy and noted a sardine-can shop at the street entrance.",
+      "tags": [
+        "taipa",
+        "macau",
+        "street",
+        "souvenirs"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/gVtw-5bXy9I",
+        "youtube_title": "澳門必食雙皮奶雪糕‼️🤤第一次食米芝蓮葡菜🐟 2日1夜體驗澳門地道一面！",
+        "kol_id": "ian_potato",
+        "timestamp_sec": 227,
+        "quote": "吃完東西，是時候去官也街買手信"
+      },
+      "location": {
+        "lat": 22.1535855,
+        "lng": 113.5569741,
+        "address": "官也街 Rua do Cunha, 氹仔舊城區 Vila de Taipa, 松樹尾 Chun Su Mei, 嘉模堂區 Nossa Senhora do Carmo, 氹仔 Taipa, 澳門 Macau, 999078, 中国",
+        "city": "Taipa",
+        "country": "MO",
+        "area": "Taipa"
+      },
+      "contact": {
+        "phone": "",
+        "website": "",
+        "instagram": ""
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.1535855,113.5569741",
+        "osm_url": "https://www.openstreetmap.org/way/183607324",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.95,
+      "needs_review": false,
+      "origin": "kol",
+      "id": "taipa_rua_do_cunha"
+    },
+    {
+      "type": "hotel",
+      "name": "YOHO Treasure Island Hotel - Rivage Continental",
+      "names": {
+        "primary": "YOHO金銀島酒店 - 歐陸湖畔",
+        "en": "YOHO Treasure Island Hotel - Rivage Continental",
+        "zh-Hant": "Yoho金銀島歐陸湖畔"
+      },
+      "aliases": [
+        "Yoho金銀島歐陸湖畔",
+        "YOHO歐陸湖畔",
+        "YOHO Rivage Continental"
+      ],
+      "description": "Hotel on the Macau Peninsula, opened in March of that year; they booked a sea-view king room with a near-180° window over Nam Van Lake and the Governor Nobre de Carvalho Bridge.",
+      "tags": [
+        "macau",
+        "hotel",
+        "nam-van-lake"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/gVtw-5bXy9I",
+        "youtube_title": "澳門必食雙皮奶雪糕‼️🤤第一次食米芝蓮葡菜🐟 2日1夜體驗澳門地道一面！",
+        "kol_id": "ian_potato",
+        "timestamp_sec": 269,
+        "quote": "我們訂了這間Yoho金銀島歐陸湖畔"
+      },
+      "location": {
+        "lat": 22.1870282,
+        "lng": 113.5431535,
+        "address": "澳門半島南灣區湖濱路12號 (Caminho Marginal do Lago No. 12, Nam Van, Macau)",
+        "city": "Macau",
+        "country": "MO",
+        "area": "Nam Van"
+      },
+      "contact": {
+        "phone": "+853 2899 3300",
+        "website": "https://www.yohotreasureisland.com/",
+        "instagram": ""
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.1870282,113.5431535",
+        "osm_url": "https://www.openstreetmap.org/node/11612554765",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.75,
+      "needs_review": true,
+      "origin": "kol",
+      "id": "macau_yoho_treasure_island_hotel_rivage_continental"
+    },
+    {
+      "type": "attraction",
+      "name": "Nam Van Lake",
+      "names": {
+        "primary": "南灣湖",
+        "en": "Nam Van Lake",
+        "zh-Hant": "南灣湖"
+      },
+      "aliases": [
+        "南灣湖"
+      ],
+      "description": "Lake seen from the hotel room window, with dragon boat races and the Governor Nobre de Carvalho Bridge.",
+      "tags": [
+        "macau",
+        "lake",
+        "view"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/gVtw-5bXy9I",
+        "youtube_title": "澳門必食雙皮奶雪糕‼️🤤第一次食米芝蓮葡菜🐟 2日1夜體驗澳門地道一面！",
+        "kol_id": "ian_potato",
+        "timestamp_sec": 291,
+        "quote": "這裏看出去就是南灣湖"
+      },
+      "location": {
+        "lat": 22.1863375,
+        "lng": 113.5420811,
+        "address": "南灣湖 Lago Nam Van, 大堂區 Sé, 澳門 Macau, 中国",
+        "city": "Macau",
+        "country": "MO",
+        "area": "Nam Van"
+      },
+      "contact": {
+        "phone": "",
+        "website": "",
+        "instagram": ""
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.1863375,113.5420811",
+        "osm_url": "https://www.openstreetmap.org/relation/7588101",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.9,
+      "needs_review": false,
+      "origin": "kol",
+      "id": "macau_nam_van_lake"
+    },
+    {
+      "type": "attraction",
+      "name": "Governor Nobre de Carvalho Bridge",
+      "names": {
+        "primary": "嘉樂庇總督大橋",
+        "en": "Governor Nobre de Carvalho Bridge",
+        "zh-Hant": "嘉樂庇總督大橋"
+      },
+      "aliases": [
+        "嘉樂庇總督大橋"
+      ],
+      "description": "Bridge seen from the hotel room window over Nam Van Lake.",
+      "tags": [
+        "macau",
+        "bridge",
+        "view"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/gVtw-5bXy9I",
+        "youtube_title": "澳門必食雙皮奶雪糕‼️🤤第一次食米芝蓮葡菜🐟 2日1夜體驗澳門地道一面！",
+        "kol_id": "ian_potato",
+        "timestamp_sec": 291,
+        "quote": "和嘉樂庇總督大橋的風景"
+      },
+      "location": {
+        "lat": 22.1760087,
+        "lng": 113.5463123,
+        "address": "嘉樂庇總督大橋 Ponte Governador Nobre de Carvalho, 氹仔市中心 Centro de Taipa, 大堂區 Sé, 嘉模堂區 Nossa Senhora do Carmo, 氹仔 Taipa, 澳門 Macau, 999078, 中国",
+        "city": "Macau",
+        "country": "MO",
+        "area": "Nam Van"
+      },
+      "contact": {
+        "phone": "",
+        "website": "",
+        "instagram": ""
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.1760087,113.5463123",
+        "osm_url": "https://www.openstreetmap.org/way/22988070",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.9,
+      "needs_review": false,
+      "origin": "kol",
+      "id": "macau_governor_nobre_de_carvalho_bridge"
+    },
+    {
+      "type": "product",
+      "name": "Tomtoc Navigator T66 backpack",
+      "names": {
+        "primary": "Tomtoc Navigator T66",
+        "en": "Tomtoc Navigator T66 backpack",
+        "zh-Hant": "Tomtoc Navigator T66 背包"
+      },
+      "aliases": [
+        "Tomtoc Navigator T66"
+      ],
+      "description": "Sponsored travel backpack (28L/48L) carried on the trip.",
+      "tags": [
+        "product",
+        "backpack",
+        "sponsor"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/gVtw-5bXy9I",
+        "youtube_title": "澳門必食雙皮奶雪糕‼️🤤第一次食米芝蓮葡菜🐟 2日1夜體驗澳門地道一面！",
+        "kol_id": "ian_potato",
+        "timestamp_sec": 324,
+        "quote": "就好像我揹的這個Tomtoc Navigator T66背包"
+      },
+      "location": {
+        "lat": null,
+        "lng": null,
+        "address": "",
+        "city": "Macau",
+        "country": "MO",
+        "area": ""
+      },
+      "contact": {
+        "phone": "",
+        "website": "",
+        "instagram": ""
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Tomtoc%20Navigator%20T66%20backpack%2C%20Macau",
+        "source": "maps_search",
+        "geocode_status": "missing"
+      },
+      "confidence": 0.9,
+      "needs_review": true,
+      "origin": "kol",
+      "id": "macau_tomtoc_navigator_t66_backpack"
+    },
+    {
+      "type": "shop",
+      "name": "Tomtoc Experience Store (Fo Tan)",
+      "names": {
+        "primary": "Tomtoc 火炭體驗店",
+        "en": "Tomtoc Experience Store (Fo Tan)",
+        "zh-Hant": "Tomtoc 火炭體驗店"
+      },
+      "aliases": [
+        "Tomtoc 火炭專門店"
+      ],
+      "description": "Newly opened Tomtoc experience store in Fo Tan, Hong Kong, promoted in the sponsored segment.",
+      "tags": [
+        "hong-kong",
+        "fo-tan",
+        "shop",
+        "sponsor"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/gVtw-5bXy9I",
+        "youtube_title": "澳門必食雙皮奶雪糕‼️🤤第一次食米芝蓮葡菜🐟 2日1夜體驗澳門地道一面！",
+        "kol_id": "ian_potato",
+        "timestamp_sec": 391,
+        "quote": "現在Tomtoc在火炭新開了一家體驗店"
+      },
+      "location": {
+        "lat": 22.397294,
+        "lng": 114.1975575,
+        "address": "沙田區火炭站中建電訊大廈2110室 (Room 2110, CCT Telecom Building, Fo Tan)",
+        "city": "Hong Kong",
+        "country": "HK",
+        "area": "Fo Tan"
+      },
+      "contact": {
+        "phone": "+852 3706 5048",
+        "website": "https://hk.tomtoc.com/",
+        "instagram": "https://www.instagram.com/tomtochk/"
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.397294,114.1975575",
+        "source": "osm",
+        "geocode_status": "resolved",
+        "osm_url": "https://www.openstreetmap.org/way/199206397"
+      },
+      "confidence": 0.7,
+      "needs_review": true,
+      "origin": "kol",
+      "id": "hong_kong_tomtoc_experience_store_fo_tan"
+    },
+    {
+      "type": "cafe",
+      "name": "Blooom Coffee House",
+      "names": {
+        "primary": "Blooom Coffee House",
+        "en": "Blooom Coffee House",
+        "zh-Hant": "Blooom"
+      },
+      "aliases": [],
+      "description": "Cafe passed on the way to dinner that sells gelato and egg-tart espresso cups/bowls; they tried the Japanese white soy sauce gelato.",
+      "tags": [
+        "macau",
+        "cafe",
+        "gelato"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/gVtw-5bXy9I",
+        "youtube_title": "澳門必食雙皮奶雪糕‼️🤤第一次食米芝蓮葡菜🐟 2日1夜體驗澳門地道一面！",
+        "kol_id": "ian_potato",
+        "timestamp_sec": 406,
+        "quote": "途中經過這家叫Blooom的咖啡店"
+      },
+      "location": {
+        "lat": 22.1955102,
+        "lng": 113.5451502,
+        "address": "澳門荷蘭園柯高街5號地舖 (G/F, 5 Rua de Horta e Costa) — flagship; branch not confirmed from video",
+        "city": "Macau",
+        "country": "MO",
+        "area": ""
+      },
+      "contact": {
+        "phone": "+853 6665 0584",
+        "website": "https://blooomcoffeehouse.com/",
+        "instagram": "https://www.instagram.com/blooomcoffee/"
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.1955102,113.5451502",
+        "osm_url": "https://www.openstreetmap.org/node/3992035012",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.8,
+      "needs_review": true,
+      "origin": "kol",
+      "id": "macau_blooom_coffee_house"
+    },
+    {
+      "type": "attraction",
+      "name": "Senado Square",
+      "names": {
+        "primary": "議事亭前地",
+        "en": "Senado Square",
+        "zh-Hant": "議事亭前地",
+        "ja": "セナド広場"
+      },
+      "aliases": [
+        "議事亭前地"
+      ],
+      "description": "Tourist area the KOL recommends for walking: wider streets, old buildings for photos, and many shops.",
+      "tags": [
+        "macau",
+        "square",
+        "sightseeing"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/gVtw-5bXy9I",
+        "youtube_title": "澳門必食雙皮奶雪糕‼️🤤第一次食米芝蓮葡菜🐟 2日1夜體驗澳門地道一面！",
+        "kol_id": "ian_potato",
+        "timestamp_sec": 435,
+        "quote": "我就覺得議事亭前地和附近會好走很多"
+      },
+      "location": {
+        "lat": 22.1938271,
+        "lng": 113.5399903,
+        "address": "議事亭前地 Largo do Senado, 中區 Centro, 大堂區 Sé, 澳門 Macau, 519020, 中国",
+        "city": "Macau",
+        "country": "MO",
+        "area": "Senado Square"
+      },
+      "contact": {
+        "phone": "",
+        "website": "",
+        "instagram": ""
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.1938271,113.5399903",
+        "osm_url": "https://www.openstreetmap.org/way/192573684",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.95,
+      "needs_review": false,
+      "origin": "kol",
+      "id": "macau_senado_square"
+    },
+    {
+      "type": "street",
+      "name": "Calçada da Igreja de São Lázaro",
+      "names": {
+        "primary": "瘋堂斜巷",
+        "en": "Calçada da Igreja de São Lázaro",
+        "zh-Hant": "瘋堂斜巷"
+      },
+      "aliases": [
+        "瘋堂斜巷"
+      ],
+      "description": "'Hipster' street with small shops (vintage clothing, handmade goods, scented candles, ceramics); compared to Tai Ping Shan Street in Sheung Wan.",
+      "tags": [
+        "macau",
+        "street",
+        "hipster",
+        "shopping"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/gVtw-5bXy9I",
+        "youtube_title": "澳門必食雙皮奶雪糕‼️🤤第一次食米芝蓮葡菜🐟 2日1夜體驗澳門地道一面！",
+        "kol_id": "ian_potato",
+        "timestamp_sec": 458,
+        "quote": "就是在瘋堂斜巷的婆仔屋1601"
+      },
+      "location": {
+        "lat": 22.1970565,
+        "lng": 113.5449216,
+        "address": "瘋堂斜巷 Calçada da Igreja de S. Lázaro, 塔石 Tap Siac, 望德堂區 São Lázaro, 澳門 Macau, 519020, 中国",
+        "city": "Macau",
+        "country": "MO",
+        "area": "São Lázaro"
+      },
+      "contact": {
+        "phone": "",
+        "website": "",
+        "instagram": ""
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.1970565,113.5449216",
+        "osm_url": "https://www.openstreetmap.org/way/307195895",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.95,
+      "needs_review": false,
+      "origin": "kol",
+      "id": "macau_cal_ada_da_igreja_de_s_o_l_zaro"
+    },
+    {
+      "type": "attraction",
+      "name": "Albergue SCM (Old Ladies' House)",
+      "names": {
+        "primary": "仁慈堂婆仔屋",
+        "en": "Albergue SCM (Old Ladies' House)",
+        "zh-Hant": "婆仔屋",
+        "ja": "仁慈堂婆仔屋"
+      },
+      "aliases": [
+        "婆仔屋",
+        "婆仔屋文創空間"
+      ],
+      "description": "Historic building complex on Calçada da Igreja de São Lázaro that houses the restaurant.",
+      "tags": [
+        "macau",
+        "heritage",
+        "sao-lazaro"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/gVtw-5bXy9I",
+        "youtube_title": "澳門必食雙皮奶雪糕‼️🤤第一次食米芝蓮葡菜🐟 2日1夜體驗澳門地道一面！",
+        "kol_id": "ian_potato",
+        "timestamp_sec": 458,
+        "quote": "就是在瘋堂斜巷的婆仔屋1601"
+      },
+      "location": {
+        "lat": 22.1975268,
+        "lng": 113.544573,
+        "address": "仁慈堂婆仔屋 Albergue da Santa Casa da Misericórdia, 塔石 Tap Siac, 望德堂區 São Lázaro, 澳門 Macau, 中国",
+        "city": "Macau",
+        "country": "MO",
+        "area": "São Lázaro"
+      },
+      "contact": {
+        "phone": "",
+        "website": "",
+        "instagram": ""
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.1975268,113.544573",
+        "osm_url": "https://www.openstreetmap.org/way/1082931338",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.85,
+      "needs_review": true,
+      "origin": "kol",
+      "id": "macau_albergue_scm_old_ladies_house"
+    },
+    {
+      "type": "restaurant",
+      "name": "Albergue 1601",
+      "names": {
+        "primary": "婆仔屋1601",
+        "en": "Albergue 1601",
+        "zh-Hant": "婆仔屋1601"
+      },
+      "aliases": [
+        "婆仔屋1601",
+        "1601",
+        "ALBERGUE 1601"
+      ],
+      "description": "Portuguese restaurant in the historic Albergue SCM complex, recommended in the 2026 Michelin Guide; they had octopus salad, bacalhau à brás (recommended) and duck rice.",
+      "tags": [
+        "macau",
+        "restaurant",
+        "portuguese",
+        "michelin"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/gVtw-5bXy9I",
+        "youtube_title": "澳門必食雙皮奶雪糕‼️🤤第一次食米芝蓮葡菜🐟 2日1夜體驗澳門地道一面！",
+        "kol_id": "ian_potato",
+        "timestamp_sec": 458,
+        "quote": "就是在瘋堂斜巷的婆仔屋1601"
+      },
+      "location": {
+        "lat": 22.1977416,
+        "lng": 113.5443879,
+        "address": "澳門荷蘭園望德堂瘋堂斜巷8號 (Calçada da Igreja de São Lázaro No. 8)",
+        "city": "Macau",
+        "country": "MO",
+        "area": "São Lázaro"
+      },
+      "contact": {
+        "phone": "+853 2836 1601",
+        "website": "",
+        "instagram": ""
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.1977416,113.5443879",
+        "osm_url": "https://www.openstreetmap.org/node/11850774869",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.85,
+      "needs_review": false,
+      "origin": "kol",
+      "id": "macau_albergue_1601"
+    },
+    {
+      "type": "cafe",
+      "name": "Choi Kei Coffee (Nam Van branch)",
+      "names": {
+        "primary": "世記咖啡 南灣店",
+        "en": "Choi Kei Coffee (Nam Van branch)",
+        "zh-Hant": "世記咖啡 南灣店"
+      },
+      "aliases": [
+        "世記咖啡",
+        "世記"
+      ],
+      "description": "60-year-old Macau cha chaan teng, about 10 minutes' walk from the hotel; they had iced milk tea, chicken chop spaghetti with omelette, and oxtail soup macaroni.",
+      "tags": [
+        "macau",
+        "cafe",
+        "breakfast",
+        "cha-chaan-teng"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/gVtw-5bXy9I",
+        "youtube_title": "澳門必食雙皮奶雪糕‼️🤤第一次食米芝蓮葡菜🐟 2日1夜體驗澳門地道一面！",
+        "kol_id": "ian_potato",
+        "timestamp_sec": 592,
+        "quote": "就來到我們吃早餐的地方 — 世記咖啡"
+      },
+      "location": {
+        "lat": 22.1899349,
+        "lng": 113.5396576,
+        "address": "南灣南灣湖景大馬路744F號湖景豪庭地下E號舖 (Lake View Mansion, Av. Panorâmica do Lago Nam Van)",
+        "city": "Macau",
+        "country": "MO",
+        "area": "Nam Van"
+      },
+      "contact": {
+        "phone": "+853 2871 5510",
+        "website": "",
+        "instagram": ""
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.1899349,113.5396576",
+        "osm_url": "https://www.openstreetmap.org/way/794858192",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.85,
+      "needs_review": false,
+      "origin": "kol",
+      "id": "macau_choi_kei_coffee_nam_van_branch"
+    },
+    {
+      "type": "shop",
+      "name": "Yee Shun Milk Company",
+      "names": {
+        "primary": "義順牛奶公司",
+        "en": "Yee Shun Milk Company",
+        "zh-Hant": "義順牛奶"
+      },
+      "aliases": [
+        "義順牛奶",
+        "義順"
+      ],
+      "description": "Century-old Macau milk dessert brand that collaborated with a coffee shop on the double-skin milk (雙皮奶) ice cream.",
+      "tags": [
+        "macau",
+        "brand",
+        "dessert"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/gVtw-5bXy9I",
+        "youtube_title": "澳門必食雙皮奶雪糕‼️🤤第一次食米芝蓮葡菜🐟 2日1夜體驗澳門地道一面！",
+        "kol_id": "ian_potato",
+        "timestamp_sec": 662,
+        "quote": "因為他們跟另一間澳門本地的百年老字號義順牛奶聯承推出雙皮奶雪糕"
+      },
+      "location": {
+        "lat": 22.1947729,
+        "lng": 113.5380956,
+        "address": "義順, 381, 桔仔街 Rua do Matapau, 司打口 Praca Ponte Horta, 風順堂區 São Lourenço, 澳門 Macau, 519020, 中国",
+        "city": "Macau",
+        "country": "MO",
+        "area": ""
+      },
+      "contact": {
+        "phone": "",
+        "website": "",
+        "instagram": ""
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.1947729,113.5380956",
+        "osm_url": "https://www.openstreetmap.org/way/717161777",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.85,
+      "needs_review": true,
+      "origin": "kol",
+      "id": "macau_yee_shun_milk_company"
+    },
+    {
+      "type": "product",
+      "name": "Double-skin milk ice cream (Yee Shun collab)",
+      "names": {
+        "primary": "雙皮奶雪糕",
+        "en": "Double-skin milk ice cream",
+        "zh-Hant": "雙皮奶雪糕"
+      },
+      "aliases": [
+        "雙皮奶雪糕"
+      ],
+      "description": "Collab double-skin milk ice cream featured in the title; milk ice cream on top of double-skin milk, served in a pretty cup that can be washed and kept as a souvenir.",
+      "tags": [
+        "macau",
+        "dessert",
+        "ice-cream"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/gVtw-5bXy9I",
+        "youtube_title": "澳門必食雙皮奶雪糕‼️🤤第一次食米芝蓮葡菜🐟 2日1夜體驗澳門地道一面！",
+        "kol_id": "ian_potato",
+        "timestamp_sec": 662,
+        "quote": "聯承推出雙皮奶雪糕"
+      },
+      "location": {
+        "lat": null,
+        "lng": null,
+        "address": "",
+        "city": "Macau",
+        "country": "MO",
+        "area": ""
+      },
+      "contact": {
+        "phone": "",
+        "website": "",
+        "instagram": ""
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Double-skin%20milk%20ice%20cream%20%28Yee%20Shun%20collab%29%2C%20Macau",
+        "source": "maps_search",
+        "geocode_status": "missing"
+      },
+      "confidence": 0.8,
+      "needs_review": true,
+      "origin": "kol",
+      "id": "macau_double_skin_milk_ice_cream_yee_shun_collab"
+    },
+    {
+      "type": "attraction",
+      "name": "Macau Outer Harbour Ferry Terminal",
+      "names": {
+        "primary": "外港客運碼頭",
+        "en": "Macau Outer Harbour Ferry Terminal",
+        "zh-Hant": "外港碼頭"
+      },
+      "aliases": [
+        "外港碼頭"
+      ],
+      "description": "Ferry terminal where they took the boat back to Hong Kong at the end of the trip.",
+      "tags": [
+        "macau",
+        "ferry",
+        "transport"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/gVtw-5bXy9I",
+        "youtube_title": "澳門必食雙皮奶雪糕‼️🤤第一次食米芝蓮葡菜🐟 2日1夜體驗澳門地道一面！",
+        "kol_id": "ian_potato",
+        "timestamp_sec": 747,
+        "quote": "回到外港碼頭搭船回香港"
+      },
+      "location": {
+        "lat": 22.1970479,
+        "lng": 113.5592096,
+        "address": "外港客運碼頭 Terminal Marítimo de Passageiros do Porto Exterior, 海港前地 Largo do Terminal Marítimio, 新口岸填海區 Zona de Aterros do Porto Exterior, 大堂區 Sé, 澳門 Macau, 519020, 中国",
+        "city": "Macau",
+        "country": "MO",
+        "area": "Outer Harbour"
+      },
+      "contact": {
+        "phone": "",
+        "website": "",
+        "instagram": ""
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.1970479,113.5592096",
+        "osm_url": "https://www.openstreetmap.org/way/709236761",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.9,
+      "needs_review": false,
+      "origin": "kol",
+      "id": "macau_macau_outer_harbour_ferry_terminal"
+    },
+    {
+      "type": "attraction",
+      "name": "Taipa Ferry Terminal",
+      "names": {
+        "primary": "氹仔客運碼頭",
+        "en": "Taipa Ferry Terminal",
+        "zh-Hant": "氹仔碼頭"
+      },
+      "aliases": [
+        "氹仔碼頭"
+      ],
+      "description": "Arrival terminal of the ferry from Sheung Wan at the start of the trip.",
+      "tags": [
+        "macau",
+        "taipa",
+        "ferry",
+        "transport"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/gVtw-5bXy9I",
+        "youtube_title": "澳門必食雙皮奶雪糕‼️🤤第一次食米芝蓮葡菜🐟 2日1夜體驗澳門地道一面！",
+        "kol_id": "ian_potato",
+        "timestamp_sec": 16,
+        "quote": "這次的行程我們會先由上環搭船到氹仔碼頭"
+      },
+      "location": {
+        "lat": 22.1630091,
+        "lng": 113.5738656,
+        "address": "氹仔碼頭 Terminal Marítimo da Taipa, 北安港大馬路 Avenida do Porto de Pac On, 北安 Pac On, 嘉模堂區 Nossa Senhora do Carmo, 氹仔 Taipa, 澳門 Macau, 999078, 中国",
+        "city": "Taipa",
+        "country": "MO",
+        "area": "Taipa"
+      },
+      "contact": {
+        "phone": "",
+        "website": "",
+        "instagram": ""
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [
+          "https://commons.wikimedia.org/wiki/Special:FilePath/Macau%20LRT%20Taipa%20Ferry%20Terminal%20Station%20Platform%20201912.jpg"
+        ],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.1630091,113.5738656",
+        "osm_url": "https://www.openstreetmap.org/node/7051569810",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.9,
+      "needs_review": false,
+      "origin": "kol",
+      "id": "taipa_taipa_ferry_terminal"
     }
   ]
 }
