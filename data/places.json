@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T06:08:40Z",
+  "updated_at": "2026-12-23T06:58:52Z",
   "kols": [
     {
       "id": "maibaru_travel",
@@ -135,44 +135,14 @@
       "source_youtube_url": "https://youtu.be/YuiWoRPBu8A"
     },
     {
-      "id": "coloane",
-      "label": "Coloane",
-      "lat": 22.12,
-      "lng": 113.5556,
-      "city": "Coloane",
-      "country": "MO",
-      "preview_url": "https://nelsontraintest.github.io/TravelApp/web/index.html?lat=22.1200&lng=113.5556",
-      "source_youtube_url": "https://youtu.be/gVtw-5bXy9I"
-    },
-    {
-      "id": "taipa",
-      "label": "Taipa",
-      "lat": 22.1568,
-      "lng": 113.5631,
-      "city": "Taipa",
-      "country": "MO",
-      "preview_url": "https://nelsontraintest.github.io/TravelApp/web/index.html?lat=22.1568&lng=113.5631",
-      "source_youtube_url": "https://youtu.be/gVtw-5bXy9I"
-    },
-    {
       "id": "macau",
-      "label": "Macau, Nam Van",
+      "label": "澳門",
       "lat": 22.1921,
       "lng": 113.5443,
-      "city": "Macau",
+      "city": "澳門",
       "country": "MO",
       "preview_url": "https://nelsontraintest.github.io/TravelApp/web/index.html?lat=22.1921&lng=113.5443",
       "source_youtube_url": "https://youtu.be/gVtw-5bXy9I"
-    },
-    {
-      "id": "cotai",
-      "label": "Cotai",
-      "lat": 22.1408,
-      "lng": 113.5738,
-      "city": "Cotai",
-      "country": "MO",
-      "preview_url": "https://nelsontraintest.github.io/TravelApp/web/index.html?lat=22.1408&lng=113.5738",
-      "source_youtube_url": "https://youtu.be/-ro9cMtqtus"
     }
   ],
   "places": [
@@ -4412,9 +4382,9 @@
         "lat": 22.1182036,
         "lng": 113.5513332,
         "address": "澳門路環戴紳禮街1號地下 (Rua do Tássara No. 1, Coloane)",
-        "city": "Coloane",
+        "city": "澳門",
         "country": "MO",
-        "area": "Coloane Village"
+        "area": "路環市區"
       },
       "contact": {
         "phone": "+853 2888 2534",
@@ -4465,9 +4435,9 @@
         "lat": 22.1175414,
         "lng": 113.5515077,
         "address": "澳門路環客商街11號 (Rua dos Negociantes No. 11, Coloane)",
-        "city": "Coloane",
+        "city": "澳門",
         "country": "MO",
-        "area": "Coloane"
+        "area": "路環"
       },
       "contact": {
         "phone": "+853 6853 3345",
@@ -4518,9 +4488,9 @@
         "lat": 22.1536807,
         "lng": 113.5584426,
         "address": "氹仔雞毛圍1C號新興花園地下 (Beco do Penacho / 雞毛圍 1C, Taipa)",
-        "city": "Taipa",
+        "city": "澳門",
         "country": "MO",
-        "area": "Taipa"
+        "area": "氹仔"
       },
       "contact": {
         "phone": "+853 6555 6241",
@@ -4569,9 +4539,9 @@
         "lat": 22.1535855,
         "lng": 113.5569741,
         "address": "官也街 Rua do Cunha, 氹仔舊城區 Vila de Taipa, 松樹尾 Chun Su Mei, 嘉模堂區 Nossa Senhora do Carmo, 氹仔 Taipa, 澳門 Macau, 999078, 中国",
-        "city": "Taipa",
+        "city": "澳門",
         "country": "MO",
-        "area": "Taipa"
+        "area": "氹仔"
       },
       "contact": {
         "phone": "",
@@ -4621,9 +4591,9 @@
         "lat": 22.1870282,
         "lng": 113.5431535,
         "address": "澳門半島南灣區湖濱路12號 (Caminho Marginal do Lago No. 12, Nam Van, Macau)",
-        "city": "Macau",
+        "city": "澳門",
         "country": "MO",
-        "area": "Nam Van"
+        "area": "南灣"
       },
       "contact": {
         "phone": "+853 2899 3300",
@@ -4671,9 +4641,9 @@
         "lat": 22.1863375,
         "lng": 113.5420811,
         "address": "南灣湖 Lago Nam Van, 大堂區 Sé, 澳門 Macau, 中国",
-        "city": "Macau",
+        "city": "澳門",
         "country": "MO",
-        "area": "Nam Van"
+        "area": "南灣"
       },
       "contact": {
         "phone": "",
@@ -4721,9 +4691,9 @@
         "lat": null,
         "lng": null,
         "address": "",
-        "city": "Macau",
+        "city": "澳門",
         "country": "MO",
-        "area": ""
+        "area": "澳門半島"
       },
       "contact": {
         "phone": "",
@@ -4819,9 +4789,9 @@
         "lat": 22.1955102,
         "lng": 113.5451502,
         "address": "澳門荷蘭園柯高街5號地舖 (G/F, 5 Rua de Horta e Costa) — flagship; branch not confirmed from video",
-        "city": "Macau",
+        "city": "澳門",
         "country": "MO",
-        "area": ""
+        "area": "澳門半島"
       },
       "contact": {
         "phone": "+853 6665 0584",
@@ -4870,9 +4840,9 @@
         "lat": 22.1938271,
         "lng": 113.5399903,
         "address": "議事亭前地 Largo do Senado, 中區 Centro, 大堂區 Sé, 澳門 Macau, 519020, 中国",
-        "city": "Macau",
+        "city": "澳門",
         "country": "MO",
-        "area": "Senado Square"
+        "area": "議事亭前地"
       },
       "contact": {
         "phone": "",
@@ -4923,9 +4893,9 @@
         "lat": 22.1977416,
         "lng": 113.5443879,
         "address": "澳門荷蘭園望德堂瘋堂斜巷8號 (Calçada da Igreja de São Lázaro No. 8)",
-        "city": "Macau",
+        "city": "澳門",
         "country": "MO",
-        "area": "São Lázaro"
+        "area": "望德堂"
       },
       "contact": {
         "phone": "+853 2836 1601",
@@ -4975,9 +4945,9 @@
         "lat": 22.1899349,
         "lng": 113.5396576,
         "address": "南灣南灣湖景大馬路744F號湖景豪庭地下E號舖 (Lake View Mansion, Av. Panorâmica do Lago Nam Van)",
-        "city": "Macau",
+        "city": "澳門",
         "country": "MO",
-        "area": "Nam Van"
+        "area": "南灣"
       },
       "contact": {
         "phone": "+853 2871 5510",
@@ -5025,9 +4995,9 @@
         "lat": null,
         "lng": null,
         "address": "",
-        "city": "Macau",
+        "city": "澳門",
         "country": "MO",
-        "area": ""
+        "area": "澳門半島"
       },
       "contact": {
         "phone": "",
@@ -5074,9 +5044,9 @@
         "lat": 22.1970479,
         "lng": 113.5592096,
         "address": "外港客運碼頭 Terminal Marítimo de Passageiros do Porto Exterior, 海港前地 Largo do Terminal Marítimio, 新口岸填海區 Zona de Aterros do Porto Exterior, 大堂區 Sé, 澳門 Macau, 519020, 中国",
-        "city": "Macau",
+        "city": "澳門",
         "country": "MO",
-        "area": "Outer Harbour"
+        "area": "外港"
       },
       "contact": {
         "phone": "",
@@ -5125,9 +5095,9 @@
         "lat": 22.1630091,
         "lng": 113.5738656,
         "address": "氹仔碼頭 Terminal Marítimo da Taipa, 北安港大馬路 Avenida do Porto de Pac On, 北安 Pac On, 嘉模堂區 Nossa Senhora do Carmo, 氹仔 Taipa, 澳門 Macau, 999078, 中国",
-        "city": "Taipa",
+        "city": "澳門",
         "country": "MO",
-        "area": "Taipa"
+        "area": "氹仔"
       },
       "contact": {
         "phone": "",
@@ -5182,9 +5152,9 @@
         "lat": 22.1539475,
         "lng": 113.5563918,
         "address": "氹仔市政街市 Mercado Municipal da Taipa, 地堡街 Rua do Regedor (氹仔地堡街358號), 氹仔 Taipa, 澳門 Macau",
-        "city": "Taipa",
+        "city": "澳門",
         "country": "MO",
-        "area": "Taipa Village"
+        "area": "氹仔舊城區"
       },
       "contact": {
         "phone": "",
@@ -5234,9 +5204,9 @@
         "lat": 22.1539475,
         "lng": 113.5563918,
         "address": "氹仔街市一樓030檔, 氹仔市政街市, 地堡街 Rua do Regedor, 氹仔 Taipa, 澳門 Macau (stall inside the market; pinned at the market)",
-        "city": "Taipa",
+        "city": "澳門",
         "country": "MO",
-        "area": "Taipa Municipal Market"
+        "area": "氹仔市政街市"
       },
       "contact": {
         "phone": "",
@@ -5286,9 +5256,9 @@
         "lat": 22.1539475,
         "lng": 113.5563918,
         "address": "氹仔市政街市 (food & creative zone), 地堡街 Rua do Regedor, 氹仔 Taipa, 澳門 Macau (stall inside the market; pinned at the market)",
-        "city": "Taipa",
+        "city": "澳門",
         "country": "MO",
-        "area": "Taipa Municipal Market"
+        "area": "氹仔市政街市"
       },
       "contact": {
         "phone": "",
@@ -5339,9 +5309,9 @@
         "lat": 22.1539475,
         "lng": 113.5563918,
         "address": "氹仔市政街市 (food & creative zone), 地堡街 Rua do Regedor, 氹仔 Taipa, 澳門 Macau (stall inside the market; pinned at the market)",
-        "city": "Taipa",
+        "city": "澳門",
         "country": "MO",
-        "area": "Taipa Municipal Market"
+        "area": "氹仔市政街市"
       },
       "contact": {
         "phone": "",
@@ -5391,9 +5361,9 @@
         "lat": 22.1539475,
         "lng": 113.5563918,
         "address": "氹仔市政街市 (food & creative zone), 地堡街 Rua do Regedor, 氹仔 Taipa, 澳門 Macau (stall inside the market; pinned at the market)",
-        "city": "Taipa",
+        "city": "澳門",
         "country": "MO",
-        "area": "Taipa Municipal Market"
+        "area": "氹仔市政街市"
       },
       "contact": {
         "phone": "",
@@ -5443,9 +5413,9 @@
         "lat": 22.1530045,
         "lng": 113.5563078,
         "address": "氹仔舊城區買賣街34號 (34 Rua dos Mercadores, Taipa)",
-        "city": "Taipa",
+        "city": "澳門",
         "country": "MO",
-        "area": "Taipa Village"
+        "area": "氹仔舊城區"
       },
       "contact": {
         "phone": "+853 6868 9062",
@@ -5495,9 +5465,9 @@
         "lat": 22.1534573,
         "lng": 113.5557767,
         "address": "氹仔地堡街22號 (Rua do Regedor No. 22, Vila da Taipa)",
-        "city": "Taipa",
+        "city": "澳門",
         "country": "MO",
-        "area": "Taipa Village"
+        "area": "氹仔舊城區"
       },
       "contact": {
         "phone": "",
@@ -5547,9 +5517,9 @@
         "lat": 22.1884055,
         "lng": 113.5516788,
         "address": "澳門新口岸宋玉生廣場倫敦街17號東南亞商業中心地下J舖 (Shop J, G/F, Tong Nam Ah Central Comercio, 17 Rua de Londres, NAPE)",
-        "city": "Macau",
+        "city": "澳門",
         "country": "MO",
-        "area": "NAPE"
+        "area": "新口岸"
       },
       "contact": {
         "phone": "",
@@ -5600,9 +5570,9 @@
         "lat": 22.1407883,
         "lng": 113.5738679,
         "address": "澳門葡京人 Lisboeta Macau, 溜冰路 Rua da Patinagem, 路氹填海區 Cotai, 澳門 Macau",
-        "city": "Cotai",
+        "city": "澳門",
         "country": "MO",
-        "area": "Cotai"
+        "area": "路氹"
       },
       "contact": {
         "phone": "",
@@ -5654,9 +5624,9 @@
         "lat": 22.1407217,
         "lng": 113.57376,
         "address": "氹仔溜冰路128號葡京人一樓R18舖 (Shop R18, 1/F, Lisboeta Macau, 128 Rua da Patinagem)",
-        "city": "Cotai",
+        "city": "澳門",
         "country": "MO",
-        "area": "Lisboeta Macau"
+        "area": "澳門葡京人"
       },
       "contact": {
         "phone": "+853 6677 9985",
@@ -5704,9 +5674,9 @@
         "lat": 22.190822,
         "lng": 113.5374481,
         "address": "澳門風順堂街31-33號豐明大廈 (Edifício Fong Meng, 31-33 Rua de S. Lourenço, São Lourenço)",
-        "city": "Macau",
+        "city": "澳門",
         "country": "MO",
-        "area": "São Lourenço"
+        "area": "風順堂"
       },
       "contact": {
         "phone": "",
@@ -5757,9 +5727,9 @@
         "lat": 22.1912493,
         "lng": 113.5391465,
         "address": "澳門南灣大馬路343號地下C (Avenida da Praia Grande n.º 343, R/C-C, Macau)",
-        "city": "Macau",
+        "city": "澳門",
         "country": "MO",
-        "area": "Praia Grande"
+        "area": "南灣大馬路"
       },
       "contact": {
         "phone": "+853 6344 7715",
@@ -5807,9 +5777,9 @@
         "lat": 22.1943149,
         "lng": 113.5376145,
         "address": "福隆新街 Rua da Felicidade, 司打口 Praca Ponte Horta, 風順堂區 São Lourenço, 澳門 Macau",
-        "city": "Macau",
+        "city": "澳門",
         "country": "MO",
-        "area": "São Lourenço"
+        "area": "風順堂"
       },
       "contact": {
         "phone": "",
@@ -5860,9 +5830,9 @@
         "lat": 22.1948212,
         "lng": 113.5374884,
         "address": "福隆新街68號地下 (68 Rua da Felicidade, Macau)",
-        "city": "Macau",
+        "city": "澳門",
         "country": "MO",
-        "area": "São Lourenço"
+        "area": "風順堂"
       },
       "contact": {
         "phone": "",
@@ -5913,9 +5883,9 @@
         "lat": 22.1537722,
         "lng": 113.5568211,
         "address": "氹仔官也街 Rua do Cunha, 氹仔舊城區 Vila de Taipa, 澳門 Macau",
-        "city": "Taipa",
+        "city": "澳門",
         "country": "MO",
-        "area": "Rua do Cunha"
+        "area": "官也街"
       },
       "contact": {
         "phone": "",
