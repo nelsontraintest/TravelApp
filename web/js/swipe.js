@@ -12,6 +12,7 @@ import {
   quoteHtml,
   actionRow,
 } from "./place-card.js";
+import { applyOverrides } from "./overrides.js";
 
 const deckEl = document.getElementById("deck");
 const statusEl = document.getElementById("status");
@@ -31,7 +32,7 @@ async function loadPlaces() {
   // Relative path works on local serve and GitHub Pages (/TravelApp/web/...)
   const res = await fetch("../data/places.json", { cache: "no-store" });
   if (!res.ok) throw new Error("Could not load places.json");
-  const db = await res.json();
+  const db = applyOverrides(await res.json());
   places = (db.places || []).filter((p) => (p.origin || "kol") === "kol");
 }
 

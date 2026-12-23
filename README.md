@@ -50,6 +50,14 @@ Then open `http://127.0.0.1:8765/web/` on the Mac.
 | **Swipe** | Like / Nope on KOL places; likes stay on that phone (`localStorage`) |
 
 - Cards from videos are labeled **From KOL video**.
+
+### Edit or delete a place card
+
+- Every Nearby card has **編輯** (Edit) and **刪除** (Delete) buttons. **Edit** opens a form for the name (searched location), local names, type, description, tags, aliases, address, area, city, country, latitude/longitude, phone, website, Instagram, KOL quote and “needs review”. The place ID never changes. Changing the name does not move the map pin, so update latitude/longitude too if the pin is wrong (the 地圖 link then points to the new coordinates).
+- **刪除** asks for confirmation first.
+- The site is static, so edits and deletions are saved only in that browser (`localStorage`, key `travel_app_place_overrides_v1`) and survive reloads. Swipe uses the same changes.
+- **管理地點** (Manage places, below the Nearby controls) lists your edits (復原) and deletions (還原), can find any place in any area by name, and has **匯出 places.json**, which downloads the corrected `data/places.json` (same format as the repo) so it can be published later. **捨棄所有本機變更** returns to the published data.
+- Because local changes sit on top of the published file, an edit made before a later publish keeps the older copy of that place's other fields.
 - Suggestions from your taste are labeled **From your likes (not KOL)**.
 
 ### Preview areas
