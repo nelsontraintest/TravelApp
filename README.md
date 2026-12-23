@@ -53,7 +53,7 @@ Then open `http://127.0.0.1:8765/web/` on the Mac.
 
 ### Edit or delete a place card
 
-- Every Nearby card has **編輯** (Edit) and **刪除** (Delete) buttons. **Edit** opens a form for the name (searched location), local names, type, description, tags, aliases, address, area, city, country, latitude/longitude, phone, website, Instagram, KOL quote and “needs review”. The place ID never changes. Changing the name does not move the map pin, so update latitude/longitude too if the pin is wrong (the 地圖 link then points to the new coordinates).
+- The **編輯** (Edit) and **刪除** (Delete) buttons on Nearby cards are hidden until you tap **管理地點**. Tap **管理地點** again to hide them. **Edit** opens a form for the name (searched location), local names, type, description, tags, aliases, address, area, city, country, latitude/longitude, phone, website, Instagram, KOL quote and “needs review”. The place ID never changes. Changing the name does not move the map pin, so update latitude/longitude too if the pin is wrong (the 地圖 link then points to the new coordinates).
 - **刪除** asks for confirmation first.
 - The site is static, so edits and deletions are saved only in that browser (`localStorage`, key `travel_app_place_overrides_v1`) and survive reloads. Swipe uses the same changes.
 - **管理地點** (Manage places, below the Nearby controls) lists your edits (復原) and deletions (還原), can find any place in any area by name, and has **匯出 places.json**, which downloads the corrected `data/places.json` (same format as the repo) so it can be published later. **捨棄所有本機變更** returns to the published data.

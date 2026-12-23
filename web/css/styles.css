@@ -590,8 +590,9 @@ input[type="number"] {
 }
 
 /* ---- Card edit / delete ---- */
+/* Hidden until 管理地點 is tapped (body.manage-mode). */
 .card-manage {
-  display: flex;
+  display: none;
   flex-wrap: wrap;
   align-items: center;
   justify-content: flex-end;
@@ -599,6 +600,10 @@ input[type="number"] {
   margin-top: 0.6rem;
   padding-top: 0.5rem;
   border-top: 1px dashed var(--silver);
+}
+
+body.manage-mode .card-manage {
+  display: flex;
 }
 
 .card-manage .chip-edited {
