@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T20:00:00Z",
+  "updated_at": "2026-12-23T06:08:40Z",
   "kols": [
     {
       "id": "maibaru_travel",
@@ -25,6 +25,12 @@
       "name": "Ian Potato",
       "youtube_channel": "https://www.youtube.com/@IanPotato415",
       "notes": "Hong Kong travel/lifestyle YouTuber (IG @ggutt_); Macau 2-day-1-night food trip vlog ingest."
+    },
+    {
+      "id": "juno_and_me",
+      "name": "Juno & Me in Thailand",
+      "youtube_channel": "https://www.youtube.com/@JunoAndMe",
+      "notes": "Cantonese travel/food channel by Leanne and Eddie (Juno&me泰國遊牧); Macau 2-day-1-night food trip vlog ingest."
     }
   ],
   "demo_pins": [
@@ -157,6 +163,16 @@
       "country": "MO",
       "preview_url": "https://nelsontraintest.github.io/TravelApp/web/index.html?lat=22.1921&lng=113.5443",
       "source_youtube_url": "https://youtu.be/gVtw-5bXy9I"
+    },
+    {
+      "id": "cotai",
+      "label": "Cotai",
+      "lat": 22.1408,
+      "lng": 113.5738,
+      "city": "Cotai",
+      "country": "MO",
+      "preview_url": "https://nelsontraintest.github.io/TravelApp/web/index.html?lat=22.1408&lng=113.5738",
+      "source_youtube_url": "https://youtu.be/-ro9cMtqtus"
     }
   ],
   "places": [
@@ -5132,6 +5148,792 @@
       "needs_review": false,
       "origin": "kol",
       "id": "taipa_taipa_ferry_terminal"
+    },
+    {
+      "type": "mall",
+      "name": "Taipa Municipal Market",
+      "names": {
+        "primary": "氹仔市政街市",
+        "en": "Taipa Municipal Market",
+        "zh-Hant": "氹仔市政街市"
+      },
+      "aliases": [
+        "氹仔街市",
+        "Taipa Market",
+        "Mercado Municipal da Taipa",
+        "氹仔新熟食市場"
+      ],
+      "description": "Renovated Taipa market whose first floor became a food and creative zone with about 20 snack, cafe and creative stalls; the first stop of the trip instead of Rua do Cunha.",
+      "tags": [
+        "taipa",
+        "macau",
+        "market",
+        "cooked-food",
+        "snacks"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/-ro9cMtqtus",
+        "youtube_title": "澳門美食｜唔止官也街！直踩氹仔新熟食市場 試白切雞龍鬚糖＋咖喱魚蛋雞蛋仔＋水蟹粥",
+        "kol_id": "juno_and_me",
+        "timestamp_sec": 91,
+        "quote": "首先第一站 氹仔街市"
+      },
+      "location": {
+        "lat": 22.1539475,
+        "lng": 113.5563918,
+        "address": "氹仔市政街市 Mercado Municipal da Taipa, 地堡街 Rua do Regedor (氹仔地堡街358號), 氹仔 Taipa, 澳門 Macau",
+        "city": "Taipa",
+        "country": "MO",
+        "area": "Taipa Village"
+      },
+      "contact": {
+        "phone": "",
+        "website": "",
+        "instagram": ""
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.1539475,113.5563918",
+        "osm_url": "https://www.openstreetmap.org/way/240933842",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.95,
+      "needs_review": false,
+      "origin": "kol",
+      "id": "taipa_taipa_municipal_market"
+    },
+    {
+      "type": "shop",
+      "name": "Choco Egg",
+      "names": {
+        "primary": "Choco Egg",
+        "en": "Choco Egg",
+        "zh-Hant": "Choco Egg"
+      },
+      "aliases": [
+        "CHOCO EGG"
+      ],
+      "description": "Egg waffle stall on the first floor of Taipa Municipal Market; they tried the curry fish ball egg waffle (MOP 38), a collab with 泰正蕉葉棧, plus a Portuguese tart egg waffle.",
+      "tags": [
+        "taipa",
+        "macau",
+        "egg-waffle",
+        "snacks",
+        "taipa-market"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/-ro9cMtqtus",
+        "youtube_title": "澳門美食｜唔止官也街！直踩氹仔新熟食市場 試白切雞龍鬚糖＋咖喱魚蛋雞蛋仔＋水蟹粥",
+        "kol_id": "juno_and_me",
+        "timestamp_sec": 144,
+        "quote": "首先我們來到這間雞蛋仔"
+      },
+      "location": {
+        "lat": 22.1539475,
+        "lng": 113.5563918,
+        "address": "氹仔街市一樓030檔, 氹仔市政街市, 地堡街 Rua do Regedor, 氹仔 Taipa, 澳門 Macau (stall inside the market; pinned at the market)",
+        "city": "Taipa",
+        "country": "MO",
+        "area": "Taipa Municipal Market"
+      },
+      "contact": {
+        "phone": "",
+        "website": "",
+        "instagram": ""
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.1539475,113.5563918",
+        "osm_url": "https://www.openstreetmap.org/way/240933842",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.85,
+      "needs_review": true,
+      "origin": "kol",
+      "id": "taipa_choco_egg"
+    },
+    {
+      "type": "cafe",
+      "name": "NUMERO11",
+      "names": {
+        "primary": "NUMERO11",
+        "en": "NUMERO11",
+        "zh-Hant": "NUMERO11"
+      },
+      "aliases": [
+        "Numero 11"
+      ],
+      "description": "Hip cafe stall in Taipa Municipal Market selling coffee (blend MOP 14.9) and a coffee egg made like a tea egg marinated with coffee; they were also given a chocolate brownie to try.",
+      "tags": [
+        "taipa",
+        "macau",
+        "cafe",
+        "coffee",
+        "taipa-market"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/-ro9cMtqtus",
+        "youtube_title": "澳門美食｜唔止官也街！直踩氹仔新熟食市場 試白切雞龍鬚糖＋咖喱魚蛋雞蛋仔＋水蟹粥",
+        "kol_id": "juno_and_me",
+        "timestamp_sec": 271,
+        "quote": "接著看到這一間 很文青系的咖啡店"
+      },
+      "location": {
+        "lat": 22.1539475,
+        "lng": 113.5563918,
+        "address": "氹仔市政街市 (food & creative zone), 地堡街 Rua do Regedor, 氹仔 Taipa, 澳門 Macau (stall inside the market; pinned at the market)",
+        "city": "Taipa",
+        "country": "MO",
+        "area": "Taipa Municipal Market"
+      },
+      "contact": {
+        "phone": "",
+        "website": "",
+        "instagram": ""
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.1539475,113.5563918",
+        "osm_url": "https://www.openstreetmap.org/way/240933842",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.75,
+      "needs_review": true,
+      "origin": "kol",
+      "id": "taipa_numero11"
+    },
+    {
+      "type": "shop",
+      "name": "花花龍鬚糖",
+      "names": {
+        "primary": "花花龍鬚糖",
+        "en": "Fa Fa Dragon Beard Candy",
+        "zh-Hant": "花花龍鬚糖"
+      },
+      "aliases": [
+        "花朵龍鬚糖",
+        "花花龍鬚糖 氹仔街市"
+      ],
+      "description": "Dragon beard candy stall in Taipa Municipal Market with flavours such as mango pomelo sago, Earl Grey and white-cut chicken; they tried the white-cut chicken and duck-shit-fragrance flavours.",
+      "tags": [
+        "taipa",
+        "macau",
+        "dessert",
+        "dragon-beard-candy",
+        "taipa-market"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/-ro9cMtqtus",
+        "youtube_title": "澳門美食｜唔止官也街！直踩氹仔新熟食市場 試白切雞龍鬚糖＋咖喱魚蛋雞蛋仔＋水蟹粥",
+        "kol_id": "juno_and_me",
+        "timestamp_sec": 382,
+        "quote": "花花龍鬚糖 聽說都是很人氣"
+      },
+      "location": {
+        "lat": 22.1539475,
+        "lng": 113.5563918,
+        "address": "氹仔市政街市 (food & creative zone), 地堡街 Rua do Regedor, 氹仔 Taipa, 澳門 Macau (stall inside the market; pinned at the market)",
+        "city": "Taipa",
+        "country": "MO",
+        "area": "Taipa Municipal Market"
+      },
+      "contact": {
+        "phone": "",
+        "website": "",
+        "instagram": ""
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.1539475,113.5563918",
+        "osm_url": "https://www.openstreetmap.org/way/240933842",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.9,
+      "needs_review": false,
+      "origin": "kol",
+      "id": "taipa_fa_fa_dragon_beard_candy"
+    },
+    {
+      "type": "shop",
+      "name": "龍船頭飯團",
+      "names": {
+        "primary": "龍船頭飯團",
+        "en": "Long Sin Tao Rice Ball",
+        "zh-Hant": "龍船頭飯團"
+      },
+      "aliases": [
+        "龍船頭飯糰"
+      ],
+      "description": "Japanese-style rice ball stall in Taipa Municipal Market; they tried the crab roe abalone rice ball, which they found unexpectedly delicious, and took away a glass of sangria.",
+      "tags": [
+        "taipa",
+        "macau",
+        "rice-ball",
+        "japanese",
+        "taipa-market"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/-ro9cMtqtus",
+        "youtube_title": "澳門美食｜唔止官也街！直踩氹仔新熟食市場 試白切雞龍鬚糖＋咖喱魚蛋雞蛋仔＋水蟹粥",
+        "kol_id": "juno_and_me",
+        "timestamp_sec": 489,
+        "quote": "然後我們到吃日本食物 飯糰"
+      },
+      "location": {
+        "lat": 22.1539475,
+        "lng": 113.5563918,
+        "address": "氹仔市政街市 (food & creative zone), 地堡街 Rua do Regedor, 氹仔 Taipa, 澳門 Macau (stall inside the market; pinned at the market)",
+        "city": "Taipa",
+        "country": "MO",
+        "area": "Taipa Municipal Market"
+      },
+      "contact": {
+        "phone": "",
+        "website": "",
+        "instagram": ""
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.1539475,113.5563918",
+        "osm_url": "https://www.openstreetmap.org/way/240933842",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.75,
+      "needs_review": true,
+      "origin": "kol",
+      "id": "taipa_long_sin_tao_rice_ball"
+    },
+    {
+      "type": "restaurant",
+      "name": "MACALHAU Macau",
+      "names": {
+        "primary": "葡萄牙鱈魚屋",
+        "en": "MACALHAU Macau",
+        "zh-Hant": "葡萄牙鱈魚屋"
+      },
+      "aliases": [
+        "葡萄牙鱈魚屋",
+        "MACALHAU"
+      ],
+      "description": "Portuguese codfish restaurant on Rua dos Mercadores in Taipa; they tried the original bacalhau croquette and a premium version with cured ham and sour cream.",
+      "tags": [
+        "taipa",
+        "macau",
+        "portuguese",
+        "bacalhau"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/-ro9cMtqtus",
+        "youtube_title": "澳門美食｜唔止官也街！直踩氹仔新熟食市場 試白切雞龍鬚糖＋咖喱魚蛋雞蛋仔＋水蟹粥",
+        "kol_id": "juno_and_me",
+        "timestamp_sec": 606,
+        "quote": "原味馬介休 立即做的 這裡是餐廳"
+      },
+      "location": {
+        "lat": 22.1530045,
+        "lng": 113.5563078,
+        "address": "氹仔舊城區買賣街34號 (34 Rua dos Mercadores, Taipa)",
+        "city": "Taipa",
+        "country": "MO",
+        "area": "Taipa Village"
+      },
+      "contact": {
+        "phone": "+853 6868 9062",
+        "website": "",
+        "instagram": "https://www.instagram.com/macalhau.macau"
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.1530045,113.5563078",
+        "source": "maps_search",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.9,
+      "needs_review": false,
+      "origin": "kol",
+      "id": "taipa_macalhau_macau"
+    },
+    {
+      "type": "shop",
+      "name": "Manteigaria (Taipa shop)",
+      "names": {
+        "primary": "曼撻格利亞 氹仔店",
+        "en": "Manteigaria (Taipa shop)",
+        "zh-Hant": "曼撻格利亞 氹仔店"
+      },
+      "aliases": [
+        "曼撻格利亞",
+        "Manteigaria",
+        "曼德格利亞"
+      ],
+      "description": "Portuguese pastel de nata specialist with a Taipa shop on Rua do Regedor; they bought tarts to take away and found the thin-crusted custard tart pleasant but ordinary.",
+      "tags": [
+        "taipa",
+        "macau",
+        "portuguese-tart",
+        "bakery"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/-ro9cMtqtus",
+        "youtube_title": "澳門美食｜唔止官也街！直踩氹仔新熟食市場 試白切雞龍鬚糖＋咖喱魚蛋雞蛋仔＋水蟹粥",
+        "kol_id": "juno_and_me",
+        "timestamp_sec": 674,
+        "quote": "接著 在這裡吃 曼德格利亞"
+      },
+      "location": {
+        "lat": 22.1534573,
+        "lng": 113.5557767,
+        "address": "氹仔地堡街22號 (Rua do Regedor No. 22, Vila da Taipa)",
+        "city": "Taipa",
+        "country": "MO",
+        "area": "Taipa Village"
+      },
+      "contact": {
+        "phone": "",
+        "website": "https://manteigaria.com/en/as-nossas-fabricas/macau-taipa/",
+        "instagram": "https://www.instagram.com/manteigaria.mo"
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.1534573,113.5557767",
+        "source": "maps_search",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.9,
+      "needs_review": false,
+      "origin": "kol",
+      "id": "taipa_manteigaria_taipa_shop"
+    },
+    {
+      "type": "restaurant",
+      "name": "San Hong Cafe",
+      "names": {
+        "primary": "新鴻咖啡",
+        "en": "San Hong Cafe",
+        "zh-Hant": "新鴻咖啡"
+      },
+      "aliases": [
+        "新鴻咖啡",
+        "San Hong Cafe"
+      ],
+      "description": "Macanese cha chaan teng in NAPE known for African chicken rice (摩羅雞飯); they had the African chicken rice and Eddie's must-order spicy fish bun (辣魚包).",
+      "tags": [
+        "macau",
+        "nape",
+        "cha-chaan-teng",
+        "african-chicken",
+        "macanese"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/-ro9cMtqtus",
+        "youtube_title": "澳門美食｜唔止官也街！直踩氹仔新熟食市場 試白切雞龍鬚糖＋咖喱魚蛋雞蛋仔＋水蟹粥",
+        "kol_id": "juno_and_me",
+        "timestamp_sec": 853,
+        "quote": "現在來到這個叫新鴻咖啡 它是吃摩羅雞飯的"
+      },
+      "location": {
+        "lat": 22.1884055,
+        "lng": 113.5516788,
+        "address": "澳門新口岸宋玉生廣場倫敦街17號東南亞商業中心地下J舖 (Shop J, G/F, Tong Nam Ah Central Comercio, 17 Rua de Londres, NAPE)",
+        "city": "Macau",
+        "country": "MO",
+        "area": "NAPE"
+      },
+      "contact": {
+        "phone": "",
+        "website": "",
+        "instagram": ""
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.1884055,113.5516788",
+        "source": "maps_search",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.95,
+      "needs_review": false,
+      "origin": "kol",
+      "id": "macau_san_hong_cafe"
+    },
+    {
+      "type": "attraction",
+      "name": "Lisboeta Macau",
+      "names": {
+        "primary": "澳門葡京人",
+        "en": "Lisboeta Macau",
+        "zh-Hant": "澳門葡京人"
+      },
+      "aliases": [
+        "葡京人",
+        "蒲京人",
+        "Lisboeta"
+      ],
+      "description": "Cotai resort complex whose H853 Fun Factory area they strolled around; relaxed, with several hip cafes and locals walking dogs.",
+      "tags": [
+        "cotai",
+        "macau",
+        "lisboeta",
+        "h853",
+        "cafe-hopping"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/-ro9cMtqtus",
+        "youtube_title": "澳門美食｜唔止官也街！直踩氹仔新熟食市場 試白切雞龍鬚糖＋咖喱魚蛋雞蛋仔＋水蟹粥",
+        "kol_id": "juno_and_me",
+        "timestamp_sec": 996,
+        "quote": "我們來到蒲京人 覺得這裡舒服好走"
+      },
+      "location": {
+        "lat": 22.1407883,
+        "lng": 113.5738679,
+        "address": "澳門葡京人 Lisboeta Macau, 溜冰路 Rua da Patinagem, 路氹填海區 Cotai, 澳門 Macau",
+        "city": "Cotai",
+        "country": "MO",
+        "area": "Cotai"
+      },
+      "contact": {
+        "phone": "",
+        "website": "https://www.lisboetamacau.com/",
+        "instagram": ""
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.1407883,113.5738679",
+        "osm_url": "https://www.openstreetmap.org/way/635852333",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.9,
+      "needs_review": false,
+      "origin": "kol",
+      "id": "cotai_lisboeta_macau"
+    },
+    {
+      "type": "cafe",
+      "name": "blooom (Lisboeta branch)",
+      "names": {
+        "primary": "blooom - 葡京人咖啡灣",
+        "en": "blooom (Lisboeta branch)",
+        "zh-Hant": "blooom 葡京人店"
+      },
+      "aliases": [
+        "Blooom",
+        "blooom",
+        "Blooom Coffee House"
+      ],
+      "description": "Blooom branch at Lisboeta (H853 Fun Factory) with playful ice cream flavours; they had the apple soda with coffee and candied apple slices, better than expected.",
+      "tags": [
+        "cotai",
+        "macau",
+        "cafe",
+        "lisboeta",
+        "apple-soda"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/-ro9cMtqtus",
+        "youtube_title": "澳門美食｜唔止官也街！直踩氹仔新熟食市場 試白切雞龍鬚糖＋咖喱魚蛋雞蛋仔＋水蟹粥",
+        "kol_id": "juno_and_me",
+        "timestamp_sec": 1022,
+        "quote": "另一間近來說很熱門 澳門開了七間分店 叫Blooom"
+      },
+      "location": {
+        "lat": 22.1407217,
+        "lng": 113.57376,
+        "address": "氹仔溜冰路128號葡京人一樓R18舖 (Shop R18, 1/F, Lisboeta Macau, 128 Rua da Patinagem)",
+        "city": "Cotai",
+        "country": "MO",
+        "area": "Lisboeta Macau"
+      },
+      "contact": {
+        "phone": "+853 6677 9985",
+        "website": "https://blooomcoffeehouse.com/",
+        "instagram": "https://www.instagram.com/blooomcoffee/"
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.1407217,113.57376",
+        "source": "maps_search",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.9,
+      "needs_review": false,
+      "origin": "kol",
+      "id": "cotai_blooom_lisboeta_branch"
+    },
+    {
+      "type": "shop",
+      "name": "Jim Sai Bakery",
+      "names": {
+        "primary": "占西餅店",
+        "en": "Jim Sai Bakery",
+        "zh-Hant": "占西餅店"
+      },
+      "aliases": [
+        "占西餅店"
+      ],
+      "description": "Old-school neighbourhood bakery on Rua de S. Lourenço; the thousand-layer Portuguese tart was the trip's biggest surprise and the walnut meringue (合桃馬令) was a memorable first try.",
+      "tags": [
+        "macau",
+        "bakery",
+        "portuguese-tart",
+        "traditional"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/-ro9cMtqtus",
+        "youtube_title": "澳門美食｜唔止官也街！直踩氹仔新熟食市場 試白切雞龍鬚糖＋咖喱魚蛋雞蛋仔＋水蟹粥",
+        "kol_id": "juno_and_me",
+        "timestamp_sec": 1148,
+        "quote": "來到這一間 網絡上熱門的 就說是一間地區小店"
+      },
+      "location": {
+        "lat": 22.190822,
+        "lng": 113.5374481,
+        "address": "澳門風順堂街31-33號豐明大廈 (Edifício Fong Meng, 31-33 Rua de S. Lourenço, São Lourenço)",
+        "city": "Macau",
+        "country": "MO",
+        "area": "São Lourenço"
+      },
+      "contact": {
+        "phone": "",
+        "website": "",
+        "instagram": ""
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.190822,113.5374481",
+        "osm_url": "https://www.openstreetmap.org/node/4235272098",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.85,
+      "needs_review": false,
+      "origin": "kol",
+      "id": "macau_jim_sai_bakery"
+    },
+    {
+      "type": "cafe",
+      "name": "The Cotiz (Praia Grande branch)",
+      "names": {
+        "primary": "The Cotiz",
+        "en": "The Cotiz",
+        "zh-Hant": "The Cotiz"
+      },
+      "aliases": [
+        "cotiz",
+        "Cotizi",
+        "The Cotiz"
+      ],
+      "description": "Japanese-style dessert cafe hidden in an alley off Avenida da Praia Grande; they finally got the Yee Shun double-skin milk ice cream (nicknamed 三皮奶) and tried the -86°C dirty coffee.",
+      "tags": [
+        "macau",
+        "cafe",
+        "dessert",
+        "double-skin-milk-ice-cream"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/-ro9cMtqtus",
+        "youtube_title": "澳門美食｜唔止官也街！直踩氹仔新熟食市場 試白切雞龍鬚糖＋咖喱魚蛋雞蛋仔＋水蟹粥",
+        "kol_id": "juno_and_me",
+        "timestamp_sec": 1329,
+        "quote": "沿著大街走出來 就會有另一間Cotizi的分店"
+      },
+      "location": {
+        "lat": 22.1912493,
+        "lng": 113.5391465,
+        "address": "澳門南灣大馬路343號地下C (Avenida da Praia Grande n.º 343, R/C-C, Macau)",
+        "city": "Macau",
+        "country": "MO",
+        "area": "Praia Grande"
+      },
+      "contact": {
+        "phone": "+853 6344 7715",
+        "website": "",
+        "instagram": "https://www.instagram.com/the.cotiz/"
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.1912493,113.5391465",
+        "source": "maps_search",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.9,
+      "needs_review": false,
+      "origin": "kol",
+      "id": "macau_the_cotiz_praia_grande_branch"
+    },
+    {
+      "type": "street",
+      "name": "Rua da Felicidade",
+      "names": {
+        "primary": "福隆新街",
+        "en": "Rua da Felicidade",
+        "zh-Hant": "福隆新街"
+      },
+      "aliases": [
+        "福隆新街",
+        "Rua da Felicidade"
+      ],
+      "description": "Historic street near the Inner Harbour, now a pedestrian street with green doors and window frames; they came here to revisit Cheong Kei noodle shop.",
+      "tags": [
+        "macau",
+        "street",
+        "heritage"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/-ro9cMtqtus",
+        "youtube_title": "澳門美食｜唔止官也街！直踩氹仔新熟食市場 試白切雞龍鬚糖＋咖喱魚蛋雞蛋仔＋水蟹粥",
+        "kol_id": "juno_and_me",
+        "timestamp_sec": 1567,
+        "quote": "我們現在來福隆新街 找一個老店 吃蝦子麵"
+      },
+      "location": {
+        "lat": 22.1943149,
+        "lng": 113.5376145,
+        "address": "福隆新街 Rua da Felicidade, 司打口 Praca Ponte Horta, 風順堂區 São Lourenço, 澳門 Macau",
+        "city": "Macau",
+        "country": "MO",
+        "area": "São Lourenço"
+      },
+      "contact": {
+        "phone": "",
+        "website": "",
+        "instagram": ""
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.1943149,113.5376145",
+        "osm_url": "https://www.openstreetmap.org/way/306854022",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.95,
+      "needs_review": false,
+      "origin": "kol",
+      "id": "macau_rua_da_felicidade"
+    },
+    {
+      "type": "restaurant",
+      "name": "Cheong Kei",
+      "names": {
+        "primary": "祥記麵家",
+        "en": "Cheong Kei",
+        "zh-Hant": "祥記麵家"
+      },
+      "aliases": [
+        "祥記麵家",
+        "Loja Sopa da Fita Cheong Kei",
+        "Cheong Kei Noodles"
+      ],
+      "description": "Old noodle shop on Rua da Felicidade famous for shrimp roe noodles; they revisited it for the nostalgic taste, with pig trotter and a Vitasoy cream soda, but felt the noodles had slipped a little.",
+      "tags": [
+        "macau",
+        "noodles",
+        "shrimp-roe",
+        "old-shop"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/-ro9cMtqtus",
+        "youtube_title": "澳門美食｜唔止官也街！直踩氹仔新熟食市場 試白切雞龍鬚糖＋咖喱魚蛋雞蛋仔＋水蟹粥",
+        "kol_id": "juno_and_me",
+        "timestamp_sec": 1589,
+        "quote": "我們來到 祥記麵家"
+      },
+      "location": {
+        "lat": 22.1948212,
+        "lng": 113.5374884,
+        "address": "福隆新街68號地下 (68 Rua da Felicidade, Macau)",
+        "city": "Macau",
+        "country": "MO",
+        "area": "São Lourenço"
+      },
+      "contact": {
+        "phone": "",
+        "website": "",
+        "instagram": ""
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.1948212,113.5374884",
+        "osm_url": "https://www.openstreetmap.org/node/4164428990",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.95,
+      "needs_review": false,
+      "origin": "kol",
+      "id": "macau_cheong_kei"
+    },
+    {
+      "type": "restaurant",
+      "name": "Seng Cheong Restaurant",
+      "names": {
+        "primary": "誠昌飯店",
+        "en": "Seng Cheong Restaurant",
+        "zh-Hant": "誠昌飯店"
+      },
+      "aliases": [
+        "誠昌飯店",
+        "官也街誠昌水蟹粥",
+        "Seng Cheong"
+      ],
+      "description": "Tourist hotspot on Rua do Cunha in Taipa known for water crab congee; a small pot was MOP 220, fresh and tasty but not a big surprise, and the fried squid balls stood out.",
+      "tags": [
+        "taipa",
+        "macau",
+        "water-crab-congee",
+        "rua-do-cunha"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/-ro9cMtqtus",
+        "youtube_title": "澳門美食｜唔止官也街！直踩氹仔新熟食市場 試白切雞龍鬚糖＋咖喱魚蛋雞蛋仔＋水蟹粥",
+        "kol_id": "juno_and_me",
+        "timestamp_sec": 1718,
+        "quote": "到了遊客熱點 誠昌飯店 依然很多人排隊"
+      },
+      "location": {
+        "lat": 22.1537722,
+        "lng": 113.5568211,
+        "address": "氹仔官也街 Rua do Cunha, 氹仔舊城區 Vila de Taipa, 澳門 Macau",
+        "city": "Taipa",
+        "country": "MO",
+        "area": "Rua do Cunha"
+      },
+      "contact": {
+        "phone": "",
+        "website": "",
+        "instagram": ""
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.1537722,113.5568211",
+        "osm_url": "https://www.openstreetmap.org/node/13713922777",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.95,
+      "needs_review": false,
+      "origin": "kol",
+      "id": "taipa_seng_cheong_restaurant"
     }
   ]
 }
