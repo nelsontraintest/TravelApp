@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T18:45:39Z",
+  "updated_at": "2026-12-22T20:00:00Z",
   "kols": [
     {
       "id": "maibaru_travel",
@@ -4367,107 +4367,6 @@
       "id": "unknown_yamako"
     },
     {
-      "type": "attraction",
-      "name": "Coloane",
-      "names": {
-        "primary": "路環",
-        "en": "Coloane",
-        "zh-Hant": "路環",
-        "ja": "コロアネ"
-      },
-      "aliases": [
-        "Coloane Village"
-      ],
-      "description": "Coloane, the quiet southern island the KOL compares to Stanley and Tai O; first stop of the trip.",
-      "tags": [
-        "macau",
-        "coloane",
-        "island"
-      ],
-      "source": {
-        "youtube_url": "https://youtu.be/gVtw-5bXy9I",
-        "youtube_title": "澳門必食雙皮奶雪糕‼️🤤第一次食米芝蓮葡菜🐟 2日1夜體驗澳門地道一面！",
-        "kol_id": "ian_potato",
-        "timestamp_sec": 37,
-        "quote": "第一站我們來到路環"
-      },
-      "location": {
-        "lat": 22.1260817,
-        "lng": 113.5676443,
-        "address": "路環 Coloane, 九澳村 Povoação Ká Hó, 聖方濟各堂區 São Francisco Xavier, 路環 Coloane, 澳門 Macau, 中国",
-        "city": "Coloane",
-        "country": "MO",
-        "area": "Coloane"
-      },
-      "contact": {
-        "phone": "",
-        "website": "",
-        "instagram": ""
-      },
-      "enrichment": {
-        "rating": null,
-        "photos": [],
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.1260817,113.5676443",
-        "osm_url": "https://www.openstreetmap.org/relation/19584441",
-        "source": "osm",
-        "geocode_status": "resolved"
-      },
-      "confidence": 0.9,
-      "needs_review": false,
-      "origin": "kol",
-      "id": "coloane_coloane"
-    },
-    {
-      "type": "street",
-      "name": "Largo do Presidente António Ramalho Eanes",
-      "names": {
-        "primary": "恩尼斯總統前地",
-        "en": "Largo do Presidente António Ramalho Eanes",
-        "zh-Hant": "恩尼斯總統前地"
-      },
-      "aliases": [
-        "恩尼斯總統前地"
-      ],
-      "description": "Square in Coloane village where the bus stopped, next to Lord Stow's Bakery.",
-      "tags": [
-        "coloane",
-        "macau",
-        "square"
-      ],
-      "source": {
-        "youtube_url": "https://youtu.be/gVtw-5bXy9I",
-        "youtube_title": "澳門必食雙皮奶雪糕‼️🤤第一次食米芝蓮葡菜🐟 2日1夜體驗澳門地道一面！",
-        "kol_id": "ian_potato",
-        "timestamp_sec": 39,
-        "quote": "一下車就停在恩尼斯總統前地"
-      },
-      "location": {
-        "lat": 22.1179922,
-        "lng": 113.5517158,
-        "address": "恩尼斯總統前地 Largo do Presidente António Ramalho Eanes, 聯生工業邨 Plano de Concórdia, 田畔村 Povoação de Campo, 路環村 Vila de Coloane, 聖方濟各堂區 São Francisco Xavier, 路環 Coloane, 澳門 Macau, 999078, 中国",
-        "city": "Coloane",
-        "country": "MO",
-        "area": "Coloane Village"
-      },
-      "contact": {
-        "phone": "",
-        "website": "",
-        "instagram": ""
-      },
-      "enrichment": {
-        "rating": null,
-        "photos": [],
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.1179922,113.5517158",
-        "osm_url": "https://www.openstreetmap.org/way/241886418",
-        "source": "osm",
-        "geocode_status": "resolved"
-      },
-      "confidence": 0.9,
-      "needs_review": false,
-      "origin": "kol",
-      "id": "coloane_largo_do_presidente_ant_nio_ramalho_eanes"
-    },
-    {
       "type": "shop",
       "name": "Lord Stow's Bakery",
       "names": {
@@ -4779,56 +4678,6 @@
       "id": "macau_nam_van_lake"
     },
     {
-      "type": "attraction",
-      "name": "Governor Nobre de Carvalho Bridge",
-      "names": {
-        "primary": "嘉樂庇總督大橋",
-        "en": "Governor Nobre de Carvalho Bridge",
-        "zh-Hant": "嘉樂庇總督大橋"
-      },
-      "aliases": [
-        "嘉樂庇總督大橋"
-      ],
-      "description": "Bridge seen from the hotel room window over Nam Van Lake.",
-      "tags": [
-        "macau",
-        "bridge",
-        "view"
-      ],
-      "source": {
-        "youtube_url": "https://youtu.be/gVtw-5bXy9I",
-        "youtube_title": "澳門必食雙皮奶雪糕‼️🤤第一次食米芝蓮葡菜🐟 2日1夜體驗澳門地道一面！",
-        "kol_id": "ian_potato",
-        "timestamp_sec": 291,
-        "quote": "和嘉樂庇總督大橋的風景"
-      },
-      "location": {
-        "lat": 22.1760087,
-        "lng": 113.5463123,
-        "address": "嘉樂庇總督大橋 Ponte Governador Nobre de Carvalho, 氹仔市中心 Centro de Taipa, 大堂區 Sé, 嘉模堂區 Nossa Senhora do Carmo, 氹仔 Taipa, 澳門 Macau, 999078, 中国",
-        "city": "Macau",
-        "country": "MO",
-        "area": "Nam Van"
-      },
-      "contact": {
-        "phone": "",
-        "website": "",
-        "instagram": ""
-      },
-      "enrichment": {
-        "rating": null,
-        "photos": [],
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.1760087,113.5463123",
-        "osm_url": "https://www.openstreetmap.org/way/22988070",
-        "source": "osm",
-        "geocode_status": "resolved"
-      },
-      "confidence": 0.9,
-      "needs_review": false,
-      "origin": "kol",
-      "id": "macau_governor_nobre_de_carvalho_bridge"
-    },
-    {
       "type": "product",
       "name": "Tomtoc Navigator T66 backpack",
       "names": {
@@ -5028,109 +4877,6 @@
       "id": "macau_senado_square"
     },
     {
-      "type": "street",
-      "name": "Calçada da Igreja de São Lázaro",
-      "names": {
-        "primary": "瘋堂斜巷",
-        "en": "Calçada da Igreja de São Lázaro",
-        "zh-Hant": "瘋堂斜巷"
-      },
-      "aliases": [
-        "瘋堂斜巷"
-      ],
-      "description": "'Hipster' street with small shops (vintage clothing, handmade goods, scented candles, ceramics); compared to Tai Ping Shan Street in Sheung Wan.",
-      "tags": [
-        "macau",
-        "street",
-        "hipster",
-        "shopping"
-      ],
-      "source": {
-        "youtube_url": "https://youtu.be/gVtw-5bXy9I",
-        "youtube_title": "澳門必食雙皮奶雪糕‼️🤤第一次食米芝蓮葡菜🐟 2日1夜體驗澳門地道一面！",
-        "kol_id": "ian_potato",
-        "timestamp_sec": 458,
-        "quote": "就是在瘋堂斜巷的婆仔屋1601"
-      },
-      "location": {
-        "lat": 22.1970565,
-        "lng": 113.5449216,
-        "address": "瘋堂斜巷 Calçada da Igreja de S. Lázaro, 塔石 Tap Siac, 望德堂區 São Lázaro, 澳門 Macau, 519020, 中国",
-        "city": "Macau",
-        "country": "MO",
-        "area": "São Lázaro"
-      },
-      "contact": {
-        "phone": "",
-        "website": "",
-        "instagram": ""
-      },
-      "enrichment": {
-        "rating": null,
-        "photos": [],
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.1970565,113.5449216",
-        "osm_url": "https://www.openstreetmap.org/way/307195895",
-        "source": "osm",
-        "geocode_status": "resolved"
-      },
-      "confidence": 0.95,
-      "needs_review": false,
-      "origin": "kol",
-      "id": "macau_cal_ada_da_igreja_de_s_o_l_zaro"
-    },
-    {
-      "type": "attraction",
-      "name": "Albergue SCM (Old Ladies' House)",
-      "names": {
-        "primary": "仁慈堂婆仔屋",
-        "en": "Albergue SCM (Old Ladies' House)",
-        "zh-Hant": "婆仔屋",
-        "ja": "仁慈堂婆仔屋"
-      },
-      "aliases": [
-        "婆仔屋",
-        "婆仔屋文創空間"
-      ],
-      "description": "Historic building complex on Calçada da Igreja de São Lázaro that houses the restaurant.",
-      "tags": [
-        "macau",
-        "heritage",
-        "sao-lazaro"
-      ],
-      "source": {
-        "youtube_url": "https://youtu.be/gVtw-5bXy9I",
-        "youtube_title": "澳門必食雙皮奶雪糕‼️🤤第一次食米芝蓮葡菜🐟 2日1夜體驗澳門地道一面！",
-        "kol_id": "ian_potato",
-        "timestamp_sec": 458,
-        "quote": "就是在瘋堂斜巷的婆仔屋1601"
-      },
-      "location": {
-        "lat": 22.1975268,
-        "lng": 113.544573,
-        "address": "仁慈堂婆仔屋 Albergue da Santa Casa da Misericórdia, 塔石 Tap Siac, 望德堂區 São Lázaro, 澳門 Macau, 中国",
-        "city": "Macau",
-        "country": "MO",
-        "area": "São Lázaro"
-      },
-      "contact": {
-        "phone": "",
-        "website": "",
-        "instagram": ""
-      },
-      "enrichment": {
-        "rating": null,
-        "photos": [],
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.1975268,113.544573",
-        "osm_url": "https://www.openstreetmap.org/way/1082931338",
-        "source": "osm",
-        "geocode_status": "resolved"
-      },
-      "confidence": 0.85,
-      "needs_review": true,
-      "origin": "kol",
-      "id": "macau_albergue_scm_old_ladies_house"
-    },
-    {
       "type": "restaurant",
       "name": "Albergue 1601",
       "names": {
@@ -5234,57 +4980,6 @@
       "needs_review": false,
       "origin": "kol",
       "id": "macau_choi_kei_coffee_nam_van_branch"
-    },
-    {
-      "type": "shop",
-      "name": "Yee Shun Milk Company",
-      "names": {
-        "primary": "義順牛奶公司",
-        "en": "Yee Shun Milk Company",
-        "zh-Hant": "義順牛奶"
-      },
-      "aliases": [
-        "義順牛奶",
-        "義順"
-      ],
-      "description": "Century-old Macau milk dessert brand that collaborated with a coffee shop on the double-skin milk (雙皮奶) ice cream.",
-      "tags": [
-        "macau",
-        "brand",
-        "dessert"
-      ],
-      "source": {
-        "youtube_url": "https://youtu.be/gVtw-5bXy9I",
-        "youtube_title": "澳門必食雙皮奶雪糕‼️🤤第一次食米芝蓮葡菜🐟 2日1夜體驗澳門地道一面！",
-        "kol_id": "ian_potato",
-        "timestamp_sec": 662,
-        "quote": "因為他們跟另一間澳門本地的百年老字號義順牛奶聯承推出雙皮奶雪糕"
-      },
-      "location": {
-        "lat": 22.1947729,
-        "lng": 113.5380956,
-        "address": "義順, 381, 桔仔街 Rua do Matapau, 司打口 Praca Ponte Horta, 風順堂區 São Lourenço, 澳門 Macau, 519020, 中国",
-        "city": "Macau",
-        "country": "MO",
-        "area": ""
-      },
-      "contact": {
-        "phone": "",
-        "website": "",
-        "instagram": ""
-      },
-      "enrichment": {
-        "rating": null,
-        "photos": [],
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=22.1947729,113.5380956",
-        "osm_url": "https://www.openstreetmap.org/way/717161777",
-        "source": "osm",
-        "geocode_status": "resolved"
-      },
-      "confidence": 0.85,
-      "needs_review": true,
-      "origin": "kol",
-      "id": "macau_yee_shun_milk_company"
     },
     {
       "type": "product",
