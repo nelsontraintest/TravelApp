@@ -13,6 +13,12 @@ import {
   actionRow,
   ungeocodedChip,
 } from "./place-card.js";
+import { applyOverrides } from "./overrides.js";
+import {
+  cardManageRow,
+  initCardEditor,
+  renderChangesPanel,
+} from "./edit-ui.js";
 
 const statusEl = document.getElementById("status");
 const listEl = document.getElementById("list");
@@ -21,6 +27,10 @@ const demoEl = document.getElementById("demo");
 const locateBtn = document.getElementById("locate");
 const radiusAllEl = document.getElementById("radius-all");
 
+/** Published places.json as loaded (before local edits/deletions). */
+let baseDb = { places: [], demo_pins: [] };
+let baseText = null;
+/** places.json with local edits/deletions applied. */
 let placesDb = { places: [], demo_pins: [] };
 /** @type {Record<string, {lat:number,lng:number,label:string,city?:string,preview_url?:string}>} */
 let demoLocations = {};
@@ -74,7 +84,9 @@ function buildDemoPinOptions() {
 async function loadPlaces() {
   const res = await fetch("../data/places.json", { cache: "no-store" });
   if (!res.ok) throw new Error("Could not load places.json");
-  placesDb = await res.json();
+  baseText = await res.text();
+  baseDb = JSON.parse(baseText);
+  placesDb = applyOverrides(baseDb);
   buildDemoPinOptions();
 }
 
@@ -112,6 +124,7 @@ function render() {
   ranked.forEach(({ place, distanceKm, suggestionReason, ungeocoded }, i) => {
     const card = document.createElement("article");
     card.className = "place-card";
+    card.dataset.placeId = place.id;
     card.style.animationDelay = `${i * 40}ms`;
 
     const originLabel =
@@ -144,6 +157,7 @@ function render() {
       <p class="muted">${escapeHtml(place.description || place.location?.address || "")}</p>
       ${quoteHtml(place)}
       ${actionRow(place)}
+      ${cardManageRow(place)}
     `;
     listEl.appendChild(card);
   });
@@ -206,9 +220,22 @@ radiusEl.addEventListener("change", () => {
 });
 demoEl.addEventListener("change", applyDemo);
 
+function refreshFromOverrides() {
+  placesDb = applyOverrides(baseDb);
+  renderChangesPanel();
+  render();
+}
+
 (async function init() {
   try {
     await loadPlaces();
+    initCardEditor({
+      getBaseDb: () => baseDb,
+      getRawText: () => baseText,
+      getDb: () => placesDb,
+      onChanged: refreshFromOverrides,
+    });
+    renderChangesPanel();
     const fromQuery = locationFromQuery();
     if (fromQuery) {
       userLoc = fromQuery;
