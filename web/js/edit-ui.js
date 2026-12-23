@@ -415,6 +415,15 @@ function ensurePanel() {
   panelEl.addEventListener("input", (e) => {
     if (e.target.id === "manage-search") renderManageResults();
   });
+  // Tapping 管理地點 opens the panel and shows 編輯 / 刪除 on every card;
+  // tapping it again closes the panel and hides those buttons.
+  panelEl.addEventListener(
+    "toggle",
+    (e) => {
+      if (e.target instanceof HTMLDetailsElement) syncManageMode();
+    },
+    true
+  );
   return panelEl;
 }
 
@@ -470,7 +479,7 @@ export function renderChangesPanel() {
     '><summary class="changes-summary">管理地點 <span class="changes-count">' +
     escapeHtml(summary) +
     "</span></summary>" +
-    '<p class="muted changes-help">在任何卡片上按<strong>編輯</strong>或<strong>刪除</strong>。變更只會儲存在這個瀏覽器。如要更新已發佈的 app，請匯出 places.json 再發佈。</p>' +
+    '<p class="muted changes-help">管理期間，每張卡片會顯示<strong>編輯</strong>和<strong>刪除</strong>；再按一次「管理地點」即可隱藏。變更只會儲存在這個瀏覽器。如要更新已發佈的 app，請匯出 places.json 再發佈。</p>' +
     (stale
       ? '<p class="form-hint">The published data changed since you made these edits. Your edits are still applied on top of it.</p>'
       : "") +
@@ -492,6 +501,13 @@ export function renderChangesPanel() {
     '<p class="status lcd" id="changes-status" hidden></p>' +
     "</details>";
   renderManageResults();
+  syncManageMode();
+}
+
+/** Show the card 編輯 / 刪除 buttons only while the 管理地點 panel is open. */
+function syncManageMode() {
+  const open = Boolean(panelEl?.querySelector("details")?.open);
+  document.body.classList.toggle("manage-mode", open);
 }
 
 function renderManageResults() {
