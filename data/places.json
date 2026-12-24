@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T06:58:52Z",
+  "updated_at": "2026-12-24T16:44:28Z",
   "kols": [
     {
       "id": "maibaru_travel",
@@ -6015,6 +6015,64 @@
       "origin": "kol",
       "id": "taipa_seng_cheong_restaurant",
       "added_at": "2026-12-23T06:45:50Z"
+    },
+    {
+      "type": "cafe",
+      "name": "The Cotiz (Lisboeta branch)",
+      "names": {
+        "primary": "The Cotiz",
+        "en": "The Cotiz (Lisboeta branch)",
+        "zh-Hant": "The Cotiz 葡京人店"
+      },
+      "aliases": [
+        "Cotiz",
+        "cotiz",
+        "Cotizi",
+        "The Cotiz"
+      ],
+      "description": "Japanese-style dessert cafe at H853 Fun Factory, Lisboeta Macau, known for its signature cream puffs, coffee and the Yee Shun collab double-skin milk ice cream (雙皮奶雪糕); Juno & Me came specially for the ice cream but it had sold out, so they went to blooom instead.",
+      "tags": [
+        "cotai",
+        "macau",
+        "cafe",
+        "dessert",
+        "lisboeta",
+        "double-skin-milk-ice-cream"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/-ro9cMtqtus",
+        "youtube_title": "澳門美食｜唔止官也街！直踩氹仔新熟食市場 試白切雞龍鬚糖＋咖喱魚蛋雞蛋仔＋水蟹粥",
+        "kol_id": "juno_and_me",
+        "timestamp_sec": 1016,
+        "quote": "有一個我特地過來想吃雙皮奶雪糕"
+      },
+      "location": {
+        "lat": 22.1410425,
+        "lng": 113.5736618,
+        "address": "路氹城溜冰路澳門葡京人H853 Fun Factory 1樓R08A-R12號舖 (Shop R08A-R12, 1/F, H853 Fun Factory, Lisboeta Macau, Rua da Patinagem)",
+        "city": "澳門",
+        "country": "MO",
+        "area": "澳門葡京人"
+      },
+      "contact": {
+        "phone": "",
+        "website": "https://www.lisboetamacau.com/zh-hant/dining/venues/cotiz/",
+        "instagram": "https://www.instagram.com/the.cotiz/"
+      },
+      "enrichment": {
+        "rating": 4.1,
+        "review_count": 101,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Cotiz%2C%20R08a-R12%2C%201ST%20Floor%20Shopping%20Mall%2C%20Liboeta%2C%20R.%20da%20Patinagem%2C%20Macao&query_place_id=ChIJ94q65HdvATQRxkhEuMAU4gM",
+        "google_place_id": "ChIJ94q65HdvATQRxkhEuMAU4gM",
+        "source": "google_places",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.9,
+      "needs_review": false,
+      "origin": "kol",
+      "id": "cotai_the_cotiz_lisboeta_branch",
+      "added_at": "2026-12-24T16:44:28Z"
     }
   ]
 }
