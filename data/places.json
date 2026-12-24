@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T16:44:28Z",
+  "updated_at": "2026-12-24T17:15:01Z",
   "kols": [
     {
       "id": "maibaru_travel",
@@ -31,6 +31,12 @@
       "name": "Juno & Me in Thailand",
       "youtube_channel": "https://www.youtube.com/@JunoAndMe",
       "notes": "Cantonese travel/food channel by Leanne and Eddie (Juno&me泰國遊牧); Macau 2-day-1-night food trip vlog ingest."
+    },
+    {
+      "id": "hk_cafe_diaries",
+      "name": "HK Cafe Diaries ☕️",
+      "youtube_channel": "",
+      "notes": "Instagram account @___dayswithme (HK Cafe Diaries); Hong Kong cafe reels ingest."
     }
   ],
   "demo_pins": [
@@ -6073,6 +6079,283 @@
       "origin": "kol",
       "id": "cotai_the_cotiz_lisboeta_branch",
       "added_at": "2026-12-24T16:44:28Z"
+    },
+    {
+      "type": "cafe",
+      "name": "CODA Jazz Kissa",
+      "names": {
+        "primary": "CODA Jazz Kissa",
+        "en": "CODA Jazz Kissa",
+        "ja": "",
+        "zh-Hant": "CODA 爵士喫茶"
+      },
+      "aliases": [
+        "CODA",
+        "CODA 爵士喫茶",
+        "CODA • Jazz Kissa"
+      ],
+      "description": "Hong Kong's first jazz kissa in Sai Ying Pun: a vinyl cafe by day with a Japanese-style menu, turning into a live jazz bar at night.",
+      "tags": [
+        "hong-kong",
+        "sai-ying-pun",
+        "cafe",
+        "jazz",
+        "vinyl",
+        "coffee"
+      ],
+      "source": {
+        "youtube_url": "https://www.instagram.com/reel/DdTsmZuz76A/",
+        "youtube_title": "save this if you’re looking for unique cafes to go to over the weekend!💿☕️",
+        "kol_id": "hk_cafe_diaries",
+        "timestamp_sec": null,
+        "quote": "1. CODA Jazz Kissa, G/F, 112 First St, Sai Ying Pun, Hong Kong"
+      },
+      "location": {
+        "lat": 22.28651,
+        "lng": 114.14049,
+        "address": "西營盤第一街112號地舖 (G/F, 112 First Street, Sai Ying Pun, Hong Kong)",
+        "city": "Hong Kong",
+        "country": "HK",
+        "area": "西營盤"
+      },
+      "contact": {
+        "phone": "+852 6751 3493",
+        "website": "https://codajazzkissa.com/",
+        "instagram": "https://www.instagram.com/coda.jazz.kissa/"
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=CODA%20Jazz%20Kissa%2C%20112%20First%20Street%2C%20Sai%20Ying%20Pun%2C%20Hong%20Kong",
+        "source": "hk_als",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.95,
+      "needs_review": false,
+      "origin": "kol",
+      "id": "hong_kong_coda_jazz_kissa",
+      "added_at": "2026-12-24T17:15:01Z"
+    },
+    {
+      "type": "cafe",
+      "name": "Mercury Recalls",
+      "names": {
+        "primary": "Mercury Recalls",
+        "en": "Mercury Recalls by Lost Stars",
+        "ja": "",
+        "zh-Hant": "Mercury Recalls by Lost Stars"
+      },
+      "aliases": [
+        "Mercury Recalls by Lost Stars"
+      ],
+      "description": "Vinyl-inspired cafe and bar on Paterson Street, Causeway Bay, serving coffee and light bites by day and dinner, cocktails and late-night treats until 2 AM.",
+      "tags": [
+        "hong-kong",
+        "causeway-bay",
+        "cafe",
+        "bar",
+        "vinyl",
+        "coffee"
+      ],
+      "source": {
+        "youtube_url": "https://www.instagram.com/reel/DdTsmZuz76A/",
+        "youtube_title": "save this if you’re looking for unique cafes to go to over the weekend!💿☕️",
+        "kol_id": "hk_cafe_diaries",
+        "timestamp_sec": null,
+        "quote": "2. Mercury Recalls, 51 Paterson Street, Causeway Bay, Hong Kong"
+      },
+      "location": {
+        "lat": 22.2814329,
+        "lng": 114.1849158,
+        "address": "銅鑼灣百德新街51號華爾大廈地下A&C號舖 (Shop A&C, G/F, Fairview Mansion, 51 Paterson Street, Causeway Bay, Hong Kong)",
+        "city": "Hong Kong",
+        "country": "HK",
+        "area": "銅鑼灣"
+      },
+      "contact": {
+        "phone": "+852 2416 7503",
+        "website": "",
+        "instagram": "https://www.instagram.com/mercury.recalls/"
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Mercury%20Recalls%2C%2051%20Paterson%20Street%2C%20Causeway%20Bay%2C%20Hong%20Kong",
+        "source": "osm",
+        "geocode_status": "resolved",
+        "osm_url": "https://www.openstreetmap.org/way/168456119"
+      },
+      "confidence": 0.95,
+      "needs_review": false,
+      "origin": "kol",
+      "id": "hong_kong_mercury_recalls",
+      "added_at": "2026-12-24T17:15:01Z"
+    },
+    {
+      "type": "cafe",
+      "name": "The Daily Spin",
+      "names": {
+        "primary": "The Daily Spin",
+        "en": "The Daily Spin Bakery & Bistro",
+        "ja": "",
+        "zh-Hant": "The Daily Spin"
+      },
+      "aliases": [
+        "The Daily Spin Bakery & Bistro"
+      ],
+      "description": "Retro vinyl cafe and record shop near Prince Edward station in Sham Shui Po, serving specialty hand-brewed coffee; run as a social enterprise that donates part of its income to Caritas Hong Kong.",
+      "tags": [
+        "hong-kong",
+        "sham-shui-po",
+        "prince-edward",
+        "cafe",
+        "vinyl",
+        "records",
+        "coffee"
+      ],
+      "source": {
+        "youtube_url": "https://www.instagram.com/reel/DdTsmZuz76A/",
+        "youtube_title": "save this if you’re looking for unique cafes to go to over the weekend!💿☕️",
+        "kol_id": "hk_cafe_diaries",
+        "timestamp_sec": null,
+        "quote": "3. The Daily Spin, G/F, 30 Poplar St, Tong Mi, Sham Shui Po, Hong Kong"
+      },
+      "location": {
+        "lat": 22.32675,
+        "lng": 114.16676,
+        "address": "深水埗白楊街30號地舖 (G/F, 30 Poplar Street, Sham Shui Po, Hong Kong)",
+        "city": "Hong Kong",
+        "country": "HK",
+        "area": "深水埗"
+      },
+      "contact": {
+        "phone": "",
+        "website": "",
+        "instagram": "https://www.instagram.com/thedailyspinhk/"
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=The%20Daily%20Spin%2C%2030%20Poplar%20Street%2C%20Sham%20Shui%20Po%2C%20Hong%20Kong",
+        "source": "hk_als",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.95,
+      "needs_review": false,
+      "origin": "kol",
+      "id": "hong_kong_the_daily_spin",
+      "added_at": "2026-12-24T17:15:01Z"
+    },
+    {
+      "type": "cafe",
+      "name": "Islet Coffee Lab",
+      "names": {
+        "primary": "Islet Coffee Lab",
+        "en": "Islet Coffee Lab (Central)",
+        "ja": "",
+        "zh-Hant": "Islet Coffee Lab"
+      },
+      "aliases": [
+        "Islet Coffee Lab (Central)",
+        "Islet"
+      ],
+      "description": "Artsy specialty coffee lab on On Lan Street, Central, with pour-over and single-origin coffee and rotating gallery-style walls.",
+      "tags": [
+        "hong-kong",
+        "central",
+        "cafe",
+        "specialty-coffee",
+        "coffee"
+      ],
+      "source": {
+        "youtube_url": "https://www.instagram.com/reel/DdTsmZuz76A/",
+        "youtube_title": "save this if you’re looking for unique cafes to go to over the weekend!💿☕️",
+        "kol_id": "hk_cafe_diaries",
+        "timestamp_sec": null,
+        "quote": "4. Islet Coffee Lab, On Lan St, Central, Hong Kong"
+      },
+      "location": {
+        "lat": 22.2808542,
+        "lng": 114.1567249,
+        "address": "中環安蘭街9號地舖 (G/F, 9 On Lan Street, Central, Hong Kong)",
+        "city": "Hong Kong",
+        "country": "HK",
+        "area": "中環"
+      },
+      "contact": {
+        "phone": "+852 9442 4115",
+        "website": "https://www.isletcoffeelab.com/",
+        "instagram": "https://www.instagram.com/isletcoffeelab/"
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Islet%20Coffee%20Lab%2C%209%20On%20Lan%20Street%2C%20Central%2C%20Hong%20Kong",
+        "source": "osm",
+        "geocode_status": "resolved",
+        "osm_url": "https://www.openstreetmap.org/way/993434110"
+      },
+      "confidence": 0.95,
+      "needs_review": false,
+      "origin": "kol",
+      "id": "hong_kong_islet_coffee_lab_central",
+      "added_at": "2026-12-24T17:15:01Z"
+    },
+    {
+      "type": "cafe",
+      "name": "BEAR by Years",
+      "names": {
+        "primary": "BEAR by Years",
+        "en": "BEAR by Years",
+        "ja": "",
+        "zh-Hant": "素年"
+      },
+      "aliases": [
+        "Bear by Years",
+        "素年",
+        "BEAR! by Years"
+      ],
+      "description": "Plant-based fusion cafe by the team behind Years, on the ground floor of Billion Plaza II in Cheung Sha Wan, known for veggie burgers, mushroom curry rice and bagels.",
+      "tags": [
+        "hong-kong",
+        "cheung-sha-wan",
+        "cafe",
+        "vegetarian",
+        "plant-based",
+        "coffee"
+      ],
+      "source": {
+        "youtube_url": "https://www.instagram.com/reel/DdTsmZuz76A/",
+        "youtube_title": "save this if you’re looking for unique cafes to go to over the weekend!💿☕️",
+        "kol_id": "hk_cafe_diaries",
+        "timestamp_sec": null,
+        "quote": "5. BEAR by Years, Shop 2, Ground Floor, 10A Cheung Yue St, Cheung Sha Wan, Hong Kong"
+      },
+      "location": {
+        "lat": 22.33713,
+        "lng": 114.15075,
+        "address": "長沙灣長裕街10號億京廣場二期地下2號舖 (Shop 2, G/F, Billion Plaza II, 10A Cheung Yue Street, Cheung Sha Wan, Hong Kong)",
+        "city": "Hong Kong",
+        "country": "HK",
+        "area": "長沙灣"
+      },
+      "contact": {
+        "phone": "+852 5336 4000",
+        "website": "",
+        "instagram": "https://www.instagram.com/years.hk/"
+      },
+      "enrichment": {
+        "rating": null,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=BEAR%20by%20Years%2C%2010A%20Cheung%20Yue%20Street%2C%20Cheung%20Sha%20Wan%2C%20Hong%20Kong",
+        "source": "hk_als",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.95,
+      "needs_review": false,
+      "origin": "kol",
+      "id": "hong_kong_bear_by_years",
+      "added_at": "2026-12-24T17:15:01Z"
     }
   ]
 }
