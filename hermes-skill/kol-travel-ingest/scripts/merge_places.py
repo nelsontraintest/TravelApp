@@ -213,16 +213,26 @@ def main() -> None:
     incoming = [ensure_id(p) for p in normalize_incoming(load_json(incoming_path))]
 
     added, updated = 0, 0
+    # New places record when they were added (Nearby sorts by latest added).
+    now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     for place in incoming:
         place.setdefault("origin", "kol")
         place.setdefault("needs_review", True)
         place.setdefault("confidence", 0.6)
         idx = find_existing(places, place)
         if idx is None:
+            place.setdefault("added_at", now)
             places.append(place)
             added += 1
         else:
-            places[idx] = deep_merge(places[idx], place)
+            # Keep the original added time when an existing place is updated.
+            original_added_at = places[idx].get("added_at")
+            merged_place = deep_merge(places[idx], place)
+            if original_added_at is not None:
+                merged_place["added_at"] = original_added_at
+            else:
+                merged_place.pop("added_at", None)
+            places[idx] = merged_place
             updated += 1
 
     db["places"] = places

@@ -100,3 +100,12 @@ Keep `name` as the display default (usually English or romanized). The `names` o
   "origin": "kol"
 }
 ```
+
+## Added time (`added_at`)
+
+Each place can have `added_at`: an ISO 8601 datetime in UTC (for example `"2026-12-23T06:45:50Z"`) saying when the place was first added to `data/places.json`. The Nearby page uses it to sort cards by latest added (**最新加入**) when **All in area** is selected, and marks places from the newest addition with a **新** badge.
+
+- `merge_places.py` sets `added_at` on every newly added place and keeps the original value when an existing place is updated.
+- Do not change `added_at` when editing or regrouping a place.
+- If `added_at` is missing, the place is sorted last in the newest-added order.
+- Existing places were backfilled from the git commit that first introduced them.

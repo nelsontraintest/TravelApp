@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import json
+from datetime import datetime
 import sys
 from pathlib import Path
 
@@ -54,6 +55,15 @@ def validate(db: dict) -> list[str]:
             lat, lng = loc.get("lat"), loc.get("lng")
             if (lat is None) ^ (lng is None):
                 errors.append(f"{prefix}: lat/lng must both be set or both null")
+        added_at = place.get("added_at")
+        if added_at is not None:
+            if not isinstance(added_at, str):
+                errors.append(f"{prefix}: added_at must be an ISO 8601 datetime string")
+            else:
+                try:
+                    datetime.fromisoformat(added_at.replace("Z", "+00:00"))
+                except ValueError:
+                    errors.append(f"{prefix}: added_at is not a valid ISO 8601 datetime")
         names = place.get("names")
         if names is not None and not isinstance(names, dict):
             errors.append(f"{prefix}: names must be an object")
