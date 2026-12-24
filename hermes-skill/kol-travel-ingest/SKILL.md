@@ -1,82 +1,214 @@
 ---
 name: kol-travel-ingest
-description: "Extract restaurants, shops, streets, malls, people, and products from travel KOL YouTube videos into travel_app places.json, then publish to GitHub Pages. Use when the user pastes a YouTube URL (including WhatsApp), asks to ingest a travel vlog, build a travel database, enrich place names, or update the live travel_app site."
-version: 1.1.0
+description: "Add or improve places in travel_app data/places.json from a travel YouTube video, an Instagram post or reel, or a Google Maps link, then open a pull request for the user to merge. Use when the user sends any of these links (including over WhatsApp), asks to ingest a travel vlog or post, enrich place names, or update the travel_app data."
+version: 2.0.0
 author: travel_app
 license: MIT
 platforms: [linux, macos, windows]
 metadata:
   hermes:
-    tags: [youtube, travel, kol, places, ingest, gemma, travel_app, whatsapp]
+    tags: [youtube, instagram, google-maps, travel, kol, places, ingest, travel_app, pull-request]
     related_skills: [youtube-content, maps]
     requires_toolsets: [terminal]
 ---
 
-# KOL Travel Ingest (travel_app)
+# TravelApp link ingest (kol-travel-ingest)
 
 ## Overview
 
-Turn a travel KOL YouTube video into structured places for the **travel_app** web app
-(`data/places.json`), then **git push** so GitHub Pages updates the live iPhone site
-(Option A — usually ready in 1–2 minutes after push).
+The user only sends a link: a YouTube travel video, an Instagram post or reel, or a Google Maps link.
+Read the places in it, research them on the web, update `data/places.json` (deduplicated, grouped by region,
+Traditional Chinese), and **open a pull request**. The user merges it. After the merge, GitHub Pages updates
+the live app (usually in 1–2 minutes).
 
-Optimized for **local Gemma4** via Hermes: short steps, strict JSON, helper scripts.
-WhatsApp operator details: `references/whatsapp.md`.
+**Do all the work on the agent's own computer.** Never use or suggest the user's MacBook, and do not ask the user
+to run commands or approve prompts on their devices.
 
-## When to Use
+**Never push to `main` and never merge.** Do not use `./scripts/publish_places.sh` or
+`ingest_pipeline.py --publish`: both push straight to `origin/main`. Every change goes through a pull request.
 
-- User pastes a YouTube travel/vlog URL (CLI, chat, or **WhatsApp**)
-- User says: ingest video, build travel DB, scrape KOL mentions, enrich restaurants
-- User wants to append results into `data/places.json` and update the live app
+Live app: https://nelsontraintest.github.io/TravelApp/web/
 
-Don't use for: general YouTube summaries (use `youtube-content`), or live "near me" queries (that's the web app).
+## Inputs
+
+- **A YouTube travel video link**: add the places shown in the video.
+- **An Instagram post or reel link** (`instagram.com/p/...`, `/reel/...`, `/reels/...`, or `/<user>/reel/...`):
+  add the places shown or named in the post, the same way as a YouTube video.
+- **A Google Maps link** (including short `maps.app.goo.gl` links): improve one existing place, or add it if it is
+  not in the data. If the user names the card, use that card; otherwise match the link to a place and say which one
+  was updated.
+- **Several links in one message**: handle them together in one pull request.
+
+Don't use this for general YouTube summaries (use `youtube-content`) or live "near me" queries (that is the web app).
 
 ## Project paths
 
-Assume the travel_app repo is:
+Work in a clone of https://github.com/nelsontraintest/TravelApp on the agent's own computer. All paths are relative
+to the repo root:
 
 ```text
-TRAVEL_APP=/Users/nlee/DevelopmentProjects/projects/travel_app
-SKILL_DIR=$TRAVEL_APP/hermes-skill/kol-travel-ingest
-YT_SCRIPT=~/.hermes/skills/media/youtube-content/scripts/fetch_transcript.py
-MAPS=~/.hermes/skills/productivity/maps/scripts/maps_client.py
+SKILL_DIR=hermes-skill/kol-travel-ingest
+DATA=data/places.json
+SCHEMA=data/schema.json
 ```
-
-If `TRAVEL_APP` differs, ask once and remember for the session.
 
 ## Workflow (follow in order)
 
-### 0. WhatsApp / minimal prompts
+### 1. Start from the latest main
 
-If the user only sends a YouTube URL:
+- `git fetch` and start from the latest `origin/main`.
+- Read `data/schema.json` and this guide, and follow their fields.
+- Check open pull requests with `gh pr list`. If an earlier TravelApp data PR is still open and this new link also
+  changes `data/places.json`, base the new branch on that open PR's branch so the two do not conflict, and say so in
+  the new PR. If that earlier PR has already been merged, start from the latest `main`.
+- Run commands directly. If a command fails before it runs, retry it immediately. If no files for this link have
+  appeared after a few minutes, the attempt is stuck: stop it and start the ingest again.
 
-- Infer **KOL name** from the channel/title when possible; otherwise ask **one** short question
-- Infer **city/region** from the title/description when possible; otherwise ask **one** short question
-- Then continue the workflow below
+### 2. Read the link
 
-### 1. Fetch transcript
+#### YouTube
+
+Get the transcript, title and description, for example:
 
 ```bash
 uv pip install youtube-transcript-api
-uv run python3 "$YT_SCRIPT" "YOUTUBE_URL" --timestamps --language zh-Hans,zh-Hant,zh,en,ja,ko
+uv run python3 fetch_transcript.py "YOUTUBE_URL" --timestamps --language zh-Hans,zh-Hant,zh,en,ja,ko
 ```
 
-Completion criteria: non-empty `full_text` / timestamped output. If empty, retry without `--language`. If still empty, tell the user transcripts are disabled and stop (do not invent places).
+If the transcript is empty, retry without `--language`. If it is still empty, use the title, description and chapters,
+or the video frames. Do not invent places.
 
-### 2. Extract entities with Gemma (you)
+List the places actually visited or featured. Ignore filler, ads with no place name, and vague "a cafe nearby"
+without a name.
 
-From the transcript, list every **concrete** mention:
+#### Instagram
 
-| type | examples |
-|------|----------|
-| restaurant / cafe | named eateries |
-| shop / mall / product | stores, malls, products, brands |
-| street / attraction / hotel | streets, landmarks, hotels |
-| person | designers, chefs, hosts named on screen or spoken |
+`yt-dlp` can read public posts. Public posts worked without a login on 2026-12-25.
 
-Ignore: filler, ads with no place name, vague "a cafe nearby" without a name.
+1. **Caption and author first.**
 
-Output **only** a JSON array (no markdown fences) matching:
+   ```bash
+   yt-dlp --ignore-no-formats-error --skip-download --dump-json <url>
+   ```
+
+   Read `description` for the caption, `uploader` for the account name, and `channel` for the handle. A numbered
+   caption often lists every place with its Instagram handle and address. Resolve any `maps.app.goo.gl` links in
+   the caption.
+2. **Reel: check the frames.** Download it (`yt-dlp -f mp4 -o reel.mp4 <url>`), extract frames with ffmpeg (about one
+   every 2-3 seconds), and also make one contact sheet so the frames can be checked together. Read the on-screen place
+   names and shop signs, and compare them with the caption. On the 2026-12-25 Hong Kong vinyl-cafe reel, the caption
+   and the frames named the same five cafes.
+3. **Skip audio transcription** when the caption and the frames already name every place. Transcribe only when they
+   do not.
+4. **Photo post or carousel:** download every image with
+   `yt-dlp --ignore-no-formats-error --write-thumbnail --skip-download -o "%(id)s" <url>` and read the text in each image.
+5. If Instagram does not show the post without a login, say so and ask the user for a screenshot or the caption
+   instead of guessing.
+
+#### Google Maps
+
+- Resolve short links (`maps.app.goo.gl`) by following the redirect.
+- Read the place name, address, coordinates and details, and fill or correct the matching place, including
+  `enrichment.maps_url`.
+- **A different branch of the same shop is a new place, not a duplicate.** On 2026-12-25 the Cotiz link was the
+  Lisboeta branch, so it was added as The Cotiz (Lisboeta branch); the existing Praia Grande branch was left unchanged.
+
+### 3. Research each place
+
+Research each place on the web: address, coordinates, Chinese and English names, phone, website.
+
+- **Never invent coordinates.** Leave them empty (`null`) and mark `needs_review` if not found.
+- A coordinate for the shop's building is acceptable when it comes from a real lookup, such as the Hong Kong
+  government's address lookup or OpenStreetMap, and matches the address. Record which lookup it came from.
+- The helper scripts can enrich and merge an extracted array (they never publish unless `--publish` is passed, which
+  must not be used):
+
+  ```bash
+  python3 "$SKILL_DIR/scripts/ingest_pipeline.py" /tmp/travel_app/extract_<id>.json
+  # or step by step:
+  python3 "$SKILL_DIR/scripts/enrich_places.py" /tmp/travel_app/extract_<id>.json > /tmp/travel_app/enriched.json
+  python3 "$SKILL_DIR/scripts/merge_places.py" /tmp/travel_app/enriched.json
+  ```
+
+  Check the result afterwards: the scripts do not apply the deduplication, grouping or Traditional Chinese rules below.
+
+### 4. Deduplicate
+
+- If a new place duplicates an existing one, **keep the existing place and remove the new one**. This includes when
+  the YouTube play times are the same.
+- Search the existing data by name, alias, street and Instagram account.
+- Decide this yourself. **Do not ask the user to check duplicates one by one.**
+- A different branch of the same shop is a new place.
+
+### 5. Group by region
+
+Places in the same region belong together, whatever the region is. A region is the city or territory a traveler treats
+as one destination, not each district, neighborhood or town inside it.
+
+- Set `location.city` to the region's name, and keep the district or neighborhood in `location.area`.
+- **Macau:** places in Coloane, Taipa, Cotai, the Macau peninsula and Nam Van all belong to 澳門. Use
+  `location.city` = `澳門`, with the district in `location.area` in Traditional Chinese, and keep one `澳門` preview pin.
+- **Hong Kong:** places in districts and towns such as Fanling, Central, Wan Chai, Sheung Wan, Sai Ying Pun,
+  Causeway Bay, Sham Shui Po and Cheung Sha Wan belong to Hong Kong. Use `location.city` = `Hong Kong`, the same as the
+  existing Hong Kong places, keep the district in `location.area`, and keep one Hong Kong preview pin. New district
+  labels are written in Traditional Chinese, for example 西營盤, 銅鑼灣, 深水埗, 中環 and 長沙灣. Do not rewrite the older
+  English district labels unless the user asks.
+- **Tokyo:** places in Tokyo neighborhoods such as Kiyosumi-Shirakawa belong to Tokyo. Use `location.city` = `Tokyo`,
+  keep the neighborhood in `location.area`, and keep one Tokyo preview pin.
+- **Any other region:** match the region name already used in the data when one exists, and give each region one
+  preview pin in `demo_pins`. Do not split a region into several pins by district.
+- Separate cities that are their own destinations stay separate, for example Sapporo, Otaru and Furano in Hokkaido,
+  unless the user says otherwise.
+- **Do not regroup the existing Fanling places into Hong Kong unless the user asks.** That offer is still unanswered.
+- If a new place falls in a region that is currently split across pins, group that region the same way, except for
+  that unanswered Fanling offer.
+- If `merge_places.py` moves or renames a preview pin, put the existing pin back.
+
+### 6. Traditional Chinese and added time
+
+- Write Chinese text, including area labels, in Traditional Chinese.
+- **Added time:** if places in the data have `added_at`, give every new place `added_at` set to the current time
+  (UTC, like `2026-12-23T06:45:50Z`), so the app's 最新加入 sort shows it first. Keep the original `added_at` when
+  updating an existing place. `scripts/merge_places.py` does this when used.
+
+### 7. Format and validate
+
+- JSON format: 2-space indent, Chinese unescaped, trailing newline.
+- Run the validator and confirm it passes:
+
+  ```bash
+  python3 "$SKILL_DIR/scripts/validate_places.py"
+  ```
+
+### 8. Commit, push a branch, open a pull request
+
+- Commit on a new branch, push the branch, and open a pull request against `main` that changes only the data files
+  needed (usually only `data/places.json`). Never `git add -A`.
+- Use `gh` on the agent's own computer (logged in as nelsontraintest):
+
+  ```bash
+  git checkout -b ingest-<source>-<id> origin/main
+  git add -- data/places.json
+  git commit -m "Add places from <video, post or place name>"
+  git push -u origin ingest-<source>-<id>
+  gh pr create --base main --title "..." --body "..."
+  ```
+
+- **Do not push to `main` and do not merge.** The user merges.
+- Before reporting, read the pull request diff and confirm it contains the places found in the link.
+- If GitHub write access stops working, say so plainly instead of switching to the user's devices.
+
+### 9. Reply to the user
+
+Reply briefly: the pull request link, what was added, changed or removed as duplicates, the region each new place was
+grouped under, and anything uncertain. The change reaches the live app after the user merges the pull request.
+
+## Data fields (extraction guidance)
+
+`data/places.json` has `version`, `updated_at`, `kols`, `demo_pins` and `places`. See `data/schema.json` and
+`references/schema.md` for the full field list.
+
+Each extracted place matches:
 
 ```json
 [
@@ -98,9 +230,9 @@ Output **only** a JSON array (no markdown fences) matching:
       "lat": null,
       "lng": null,
       "address": "",
-      "city": "City if known",
+      "city": "Region name, e.g. 澳門 / Hong Kong / Tokyo",
       "country": "",
-      "area": "district if known"
+      "area": "district or neighborhood if known"
     },
     "contact": { "phone": "", "website": "" },
     "enrichment": { "rating": null, "photos": [], "maps_url": "" },
@@ -111,111 +243,44 @@ Output **only** a JSON array (no markdown fences) matching:
 ]
 ```
 
-For people, also allow:
+- Allowed `type` values: `restaurant`, `cafe`, `shop`, `street`, `mall`, `attraction`, `hotel`, `person`,
+  `product`, `other`.
+- For people, also allow: `"person": { "role": "designer", "bio": "", "related_places": [] }`
+- `names.primary` is the local/native name, `names.en` the English name, `names.ja` the Japanese name, and
+  `names.zh-Hant` the Traditional Chinese name. Keep `name` as the display default.
+- Set `timestamp_sec` when possible for YouTube videos.
+- Prefer lower `confidence` when the name is unclear; set `needs_review: true` unless the name is crystal clear.
+- Do not set `added_at` in the extracted array; it is stamped when the place is added (see step 6).
+- Never invent lat/lng.
+- Long transcripts: work in chunks, then merge and dedupe by name + region.
+- **Instagram source:** put the Instagram post URL in `source.youtube_url` and the caption's first line or post title
+  in `source.youtube_title`, so the card's link opens the post. Set `timestamp_sec` to null. Add or reuse a `kols`
+  entry for the Instagram account, with the account name and the handle in `notes`.
 
-```json
-"person": { "role": "designer", "bio": "", "related_places": [] }
-```
+Write the extracted array to a temp file, for example `/tmp/travel_app/extract_<id>.json`.
 
-Gemma tips (local model):
+## Other rules
 
-- Work in chunks if transcript is long (~8–12k chars per pass), then merge/dedupe by name+city
-- Prefer lower `confidence` when the name is unclear
-- Set `needs_review: true` unless the name is crystal clear
-- Do not set `added_at` in the extracted array; `merge_places.py` stamps new places with the time they were added (used for the 最新加入 sort) and keeps the original time of existing places
-- Never invent lat/lng — leave null until maps enrichment
+- Do not publish changes to the card edit/delete UI unless the user asks.
 
-Write the array to a temp file:
+## Dev-only: local preview
 
-```bash
-mkdir -p /tmp/travel_app
-# save extraction as /tmp/travel_app/extract_<videoid>.json
-```
-
-### 3–5. Enrich + Merge + Validate + Publish (one command)
-
-Instead of manually geocoding each place, run the **ingest pipeline**:
-
-```bash
-python3 "$SKILL_DIR/scripts/ingest_pipeline.py" /tmp/travel_app/extract_<videoid>.json --publish
-```
-
-This single command does:
-
-1. **Enrich** — geocodes via OSM, fills `contact.phone`, `contact.website`, `names.ja`/`names.zh-Hant`, `enrichment.maps_url`, and photos (when OSM has them). Rate-limited 1s per request.
-2. **Merge** — upserts into `data/places.json` + auto-updates `demo_pins` (one per city centroid). Prints `demo_pins_updated` with preview area labels.
-3. **Validate** — checks schema. Fails if invalid.
-4. **Publish** — commits only `data/places.json` and pushes to `origin/main`.
-
-Omit `--publish` to do steps 1–3 without pushing (for local review).
-
-Completion criteria: pipeline prints `"ok": true` from validate. Keep added/updated counts for the reply. Mention new preview areas.
-
-**Fallback (manual steps):** if the pipeline fails, run individually:
+Only if the user asks to test without a pull request, the agent can serve the app on its own computer:
 
 ```bash
-python3 "$SKILL_DIR/scripts/enrich_places.py" /tmp/travel_app/extract_<videoid>.json > /tmp/travel_app/enriched.json
-python3 "$SKILL_DIR/scripts/merge_places.py" /tmp/travel_app/enriched.json
-python3 "$SKILL_DIR/scripts/validate_places.py"
-./scripts/publish_places.sh "Add places from <KOL or video title>"
+./scripts/serve.sh
 ```
-
-### 6. Reply to the user (WhatsApp / chat)
-
-Send a short summary:
-
-- Added / updated counts and place names (brief list)
-- **Preview areas** added or refreshed (city labels) — user can pick them in Nearby; default radius is **All in area**
-- Which still `needs_review`
-- Live app: `https://nelsontraintest.github.io/TravelApp/web/`
-- Tell them to **wait ~1–2 minutes**, then reload Safari on iPhone
-
-### Dev-only: local preview
-
-Only if the user asks to test without publishing:
-
-```bash
-cd "$TRAVEL_APP" && ./scripts/serve.sh
-```
-
-## One-shot prompts
-
-### WhatsApp (recommended)
-
-```text
-Ingest for travel_app:
-https://www.youtube.com/watch?v=VIDEO_ID
-KOL: <NAME>
-City: Hong Kong
-```
-
-Or just the YouTube URL — then infer or ask one clarifying question.
-
-### Hermes CLI / chat
-
-```text
-Use skill kol-travel-ingest.
-Ingest this YouTube video into my travel_app travel DB:
-<PASTE_URL>
-KOL name: <NAME>
-City/region hint: <e.g. Hong Kong / Tokyo>
-```
-
-## Common pitfalls
-
-1. **Inventing places** from vibes — only extract named entities.
-2. **Skipping timestamps** — always set `timestamp_sec` when possible.
-3. **Geocoding without city** — add region hint from video title/description.
-4. **One giant prompt** — chunk for Gemma4; merge JSON after.
-5. **Forgetting publish** — always run `publish_places.sh` after a successful merge (unless user said local-only).
-6. **Committing extra files** — never `git add -A`; only the publish script’s `data/places.json`.
 
 ## Verification checklist
 
-- [ ] Transcript fetched successfully
-- [ ] Extraction JSON saved under `/tmp/travel_app/`
-- [ ] Maps enrichment attempted for place-like types
-- [ ] `merge_places.py` reported added/updated and `demo_pins_updated` if any
+- [ ] Started from the latest `main` (or from an open data PR's branch, noted in the PR)
+- [ ] Places read from the link (YouTube transcript; Instagram caption first, then frames; Google Maps after resolving the short link)
+- [ ] Each place researched on the web; no invented coordinates
+- [ ] Duplicates removed, keeping the existing place; no one-by-one questions to the user
+- [ ] Places grouped by region; Fanling left unchanged unless asked
+- [ ] Chinese text in Traditional Chinese
+- [ ] New places have `added_at`
 - [ ] `validate_places.py` ok
-- [ ] `publish_places.sh` pushed successfully
-- [ ] User got live URL + 1–2 min reload note
+- [ ] Committed on a branch, branch pushed, pull request opened against `main`; nothing pushed to `main`, nothing merged
+- [ ] Pull request diff read and confirmed to contain the places from the link
+- [ ] User got the pull request link and a short summary
