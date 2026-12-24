@@ -194,7 +194,8 @@
         "ja": "ツルハドラッグ",
         "en": "Tsuruha",
         "primary": "ツルハドラッグ"
-      }
+      },
+      "added_at": "2026-07-21T07:20:34Z"
     },
     {
       "type": "restaurant",
@@ -244,7 +245,8 @@
         "ja": "くまげら",
         "en": "Kumagera Rae Beef Rice Restaurant",
         "primary": "くまげら"
-      }
+      },
+      "added_at": "2026-07-21T07:20:34Z"
     },
     {
       "type": "hotel",
@@ -297,7 +299,8 @@
         "ja": "ラベンダー大橋",
         "en": "Rabenda Bridge",
         "primary": "ラベンダー大橋"
-      }
+      },
+      "added_at": "2026-07-21T07:20:34Z"
     },
     {
       "type": "shop",
@@ -343,7 +346,8 @@
       "confidence": 0.95,
       "needs_review": false,
       "origin": "kol",
-      "id": "furano_furano_delice"
+      "id": "furano_furano_delice",
+      "added_at": "2026-07-21T07:20:34Z"
     },
     {
       "type": "shop",
@@ -397,7 +401,8 @@
         "en": "Ningle Terrace",
         "ja": "ニングルテラス",
         "zh-Hant": "寧格露露台"
-      }
+      },
+      "added_at": "2026-07-21T07:20:34Z"
     },
     {
       "type": "attraction",
@@ -454,7 +459,8 @@
         "en": "Blue Pond",
         "ja": "青い池",
         "zh-Hant": "青池"
-      }
+      },
+      "added_at": "2026-07-24T16:00:54Z"
     },
     {
       "type": "attraction",
@@ -506,7 +512,8 @@
         "ja": "白ひげの滝",
         "en": "Shirahige Falls",
         "primary": "白ひげの滝"
-      }
+      },
+      "added_at": "2026-07-21T07:20:34Z"
     },
     {
       "id": "hong_kong_pomato",
@@ -563,7 +570,8 @@
       },
       "confidence": 0.95,
       "needs_review": false,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-21T23:27:03Z"
     },
     {
       "id": "fanling_hip_heung",
@@ -613,7 +621,8 @@
       },
       "confidence": 0.9,
       "needs_review": true,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-21T23:28:34Z"
     },
     {
       "id": "fanling_hip_heung_chicken_leg_bun",
@@ -661,7 +670,8 @@
       },
       "confidence": 0.9,
       "needs_review": false,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-21T23:28:34Z"
     },
     {
       "id": "fanling_hip_heung_wheat_bun",
@@ -708,7 +718,8 @@
       },
       "confidence": 0.8,
       "needs_review": true,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-21T23:28:34Z"
     },
     {
       "id": "fanling_hip_heung_cocktail_bun",
@@ -753,7 +764,8 @@
       },
       "confidence": 0.75,
       "needs_review": true,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-21T23:28:34Z"
     },
     {
       "id": "fanling_luen_wo_hui",
@@ -802,7 +814,8 @@
       },
       "confidence": 0.95,
       "needs_review": false,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-21T23:28:34Z"
     },
     {
       "id": "fanling_wah_ming_estate",
@@ -848,7 +861,8 @@
       },
       "confidence": 0.9,
       "needs_review": false,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-21T23:28:34Z"
     },
     {
       "id": "fanling_wah_ming_beef_brisket",
@@ -897,7 +911,8 @@
       },
       "confidence": 0.55,
       "needs_review": true,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-21T23:28:34Z"
     },
     {
       "id": "fanling_luen_wo_beef_brisket",
@@ -945,7 +960,8 @@
       },
       "confidence": 0.5,
       "needs_review": true,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-21T23:28:34Z"
     },
     {
       "id": "fanling_luen_wo_bing_sutt",
@@ -993,7 +1009,8 @@
       },
       "confidence": 0.45,
       "needs_review": true,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-21T23:28:34Z"
     },
     {
       "id": "fanling_wo_lung_street",
@@ -1038,7 +1055,8 @@
       },
       "confidence": 0.7,
       "needs_review": true,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-21T23:27:03Z"
     },
     {
       "aliases": [
@@ -1090,7 +1108,8 @@
         "kol_id": "yang_and_yang"
       },
       "confidence": 0.75,
-      "id": "hong_kong_men_wah_bing_teng"
+      "id": "hong_kong_men_wah_bing_teng",
+      "added_at": "2026-07-21T23:33:56Z"
     },
     {
       "aliases": [
@@ -1141,7 +1160,8 @@
         "kol_id": "yang_and_yang"
       },
       "confidence": 0.95,
-      "id": "hong_kong_blue_house"
+      "id": "hong_kong_blue_house",
+      "added_at": "2026-07-21T23:33:56Z"
     },
     {
       "aliases": [
@@ -1192,7 +1212,8 @@
         "kol_id": "yang_and_yang"
       },
       "confidence": 0.85,
-      "id": "hong_kong_hong_kong_house_of_stories"
+      "id": "hong_kong_hong_kong_house_of_stories",
+      "added_at": "2026-07-21T23:33:56Z"
     },
     {
       "aliases": [
@@ -1242,7 +1263,8 @@
         "kol_id": "yang_and_yang"
       },
       "confidence": 0.95,
-      "id": "hong_kong_sipper_coffee"
+      "id": "hong_kong_sipper_coffee",
+      "added_at": "2026-07-21T23:33:56Z"
     },
     {
       "aliases": [
@@ -1293,7 +1315,8 @@
         "kol_id": "yang_and_yang"
       },
       "confidence": 0.95,
-      "id": "hong_kong_chukfo_taipan"
+      "id": "hong_kong_chukfo_taipan",
+      "added_at": "2026-07-21T23:33:56Z"
     },
     {
       "aliases": [
@@ -1345,7 +1368,8 @@
         "kol_id": "yang_and_yang"
       },
       "confidence": 0.95,
-      "id": "hong_kong_lee_tung_street"
+      "id": "hong_kong_lee_tung_street",
+      "added_at": "2026-07-21T23:33:56Z"
     },
     {
       "aliases": [
@@ -1396,7 +1420,8 @@
         "kol_id": "yang_and_yang"
       },
       "confidence": 0.7,
-      "id": "hong_kong_silk"
+      "id": "hong_kong_silk",
+      "added_at": "2026-07-21T23:33:56Z"
     },
     {
       "aliases": [
@@ -1448,7 +1473,8 @@
         "kol_id": "yang_and_yang"
       },
       "confidence": 0.95,
-      "id": "hong_kong_maxim_s_palace_city_hall"
+      "id": "hong_kong_maxim_s_palace_city_hall",
+      "added_at": "2026-07-21T23:33:56Z"
     },
     {
       "aliases": [
@@ -1499,7 +1525,8 @@
         "kol_id": "yang_and_yang"
       },
       "confidence": 0.9,
-      "id": "hong_kong_hong_kong_city_hall"
+      "id": "hong_kong_hong_kong_city_hall",
+      "added_at": "2026-07-21T23:33:56Z"
     },
     {
       "aliases": [
@@ -1551,7 +1578,8 @@
         "kol_id": "yang_and_yang"
       },
       "confidence": 0.95,
-      "id": "hong_kong_halfway_cafe"
+      "id": "hong_kong_halfway_cafe",
+      "added_at": "2026-07-21T23:33:56Z"
     },
     {
       "aliases": [
@@ -1601,7 +1629,8 @@
         "kol_id": "yang_and_yang"
       },
       "confidence": 0.9,
-      "id": "hong_kong_central_market"
+      "id": "hong_kong_central_market",
+      "added_at": "2026-07-21T23:33:56Z"
     },
     {
       "aliases": [
@@ -1654,7 +1683,8 @@
         "kol_id": "yang_and_yang"
       },
       "confidence": 0.95,
-      "id": "hong_kong_central_mid_levels_escalator"
+      "id": "hong_kong_central_mid_levels_escalator",
+      "added_at": "2026-07-21T23:33:56Z"
     },
     {
       "aliases": [
@@ -1706,7 +1736,8 @@
         "kol_id": "yang_and_yang"
       },
       "confidence": 0.98,
-      "id": "hong_kong_tai_kwun"
+      "id": "hong_kong_tai_kwun",
+      "added_at": "2026-07-21T23:33:56Z"
     },
     {
       "aliases": [
@@ -1762,7 +1793,8 @@
         ]
       },
       "confidence": 0.9,
-      "id": "hong_kong_shinji_ohmaki"
+      "id": "hong_kong_shinji_ohmaki",
+      "added_at": "2026-07-21T23:33:56Z"
     },
     {
       "aliases": [
@@ -1814,7 +1846,8 @@
         "kol_id": "yang_and_yang"
       },
       "confidence": 0.85,
-      "id": "hong_kong_yat_lok"
+      "id": "hong_kong_yat_lok",
+      "added_at": "2026-07-21T23:33:56Z"
     },
     {
       "aliases": [
@@ -1864,7 +1897,8 @@
         "kol_id": "yang_and_yang"
       },
       "confidence": 0.95,
-      "id": "hong_kong_the_henderson"
+      "id": "hong_kong_the_henderson",
+      "added_at": "2026-07-21T23:33:56Z"
     },
     {
       "aliases": [
@@ -1914,7 +1948,8 @@
         "kol_id": "yang_and_yang"
       },
       "confidence": 0.95,
-      "id": "hong_kong_peak_tram"
+      "id": "hong_kong_peak_tram",
+      "added_at": "2026-07-21T23:33:56Z"
     },
     {
       "aliases": [
@@ -1966,7 +2001,8 @@
         "kol_id": "yang_and_yang"
       },
       "confidence": 0.98,
-      "id": "hong_kong_victoria_peak"
+      "id": "hong_kong_victoria_peak",
+      "added_at": "2026-07-21T23:33:56Z"
     },
     {
       "aliases": [
@@ -2018,7 +2054,8 @@
         "kol_id": "yang_and_yang"
       },
       "confidence": 0.8,
-      "id": "hong_kong_kinsman"
+      "id": "hong_kong_kinsman",
+      "added_at": "2026-07-21T23:33:56Z"
     },
     {
       "aliases": [
@@ -2070,7 +2107,8 @@
         "kol_id": "yang_and_yang"
       },
       "confidence": 0.9,
-      "id": "hong_kong_hong_kong_tramways"
+      "id": "hong_kong_hong_kong_tramways",
+      "added_at": "2026-07-21T23:33:56Z"
     },
     {
       "id": "tokyo_kiyosumi_shirakawa",
@@ -2122,7 +2160,8 @@
       },
       "confidence": 0.95,
       "needs_review": false,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-23T02:52:56Z"
     },
     {
       "id": "tokyo_blue_bottle_kiyosumi",
@@ -2176,7 +2215,8 @@
       },
       "confidence": 0.98,
       "needs_review": false,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-23T02:52:56Z"
     },
     {
       "id": "tokyo_babaghuri",
@@ -2229,7 +2269,8 @@
       },
       "confidence": 0.95,
       "needs_review": false,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-23T02:52:56Z"
     },
     {
       "id": "person_jurgen_lehl",
@@ -2288,7 +2329,8 @@
       },
       "confidence": 0.95,
       "needs_review": false,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-23T02:52:56Z"
     },
     {
       "id": "person_jane_muir",
@@ -2344,7 +2386,8 @@
       },
       "confidence": 0.9,
       "needs_review": false,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-23T02:52:56Z"
     },
     {
       "id": "product_hender_scheme_hanging_basket",
@@ -2396,7 +2439,8 @@
       },
       "confidence": 0.85,
       "needs_review": true,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-23T02:52:56Z"
     },
     {
       "id": "product_aalto_table_custom",
@@ -2449,7 +2493,8 @@
       },
       "confidence": 0.8,
       "needs_review": true,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-23T02:52:56Z"
     },
     {
       "id": "product_babaghuri_chair",
@@ -2501,7 +2546,8 @@
       },
       "confidence": 0.9,
       "needs_review": false,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-23T02:52:56Z"
     },
     {
       "id": "chitose_new_chitose_airport",
@@ -2553,7 +2599,8 @@
       },
       "confidence": 0.98,
       "needs_review": false,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-24T16:00:54Z"
     },
     {
       "id": "product_snows_chitose",
@@ -2605,7 +2652,8 @@
       },
       "confidence": 0.95,
       "needs_review": false,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-24T16:00:54Z"
     },
     {
       "id": "chitose_ramen_dojo",
@@ -2657,7 +2705,8 @@
       },
       "confidence": 0.95,
       "needs_review": true,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-24T16:00:54Z"
     },
     {
       "id": "chitose_teshikaga_ramen",
@@ -2708,7 +2757,8 @@
       },
       "confidence": 0.95,
       "needs_review": true,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-24T16:00:54Z"
     },
     {
       "id": "sapporo_solaria_nishitetsu_hotel",
@@ -2759,7 +2809,8 @@
       },
       "confidence": 0.98,
       "needs_review": false,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-24T16:00:54Z"
     },
     {
       "id": "sapporo_shiroi_koibito_park",
@@ -2812,7 +2863,8 @@
       },
       "confidence": 0.98,
       "needs_review": false,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-24T16:00:54Z"
     },
     {
       "id": "sapporo_hokkaido_shiki_marche",
@@ -2864,7 +2916,8 @@
       },
       "confidence": 0.95,
       "needs_review": true,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-24T16:00:54Z"
     },
     {
       "id": "product_sapporo_nogakko_cookie",
@@ -2916,7 +2969,8 @@
       },
       "confidence": 0.9,
       "needs_review": true,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-24T16:00:54Z"
     },
     {
       "id": "sapporo_susukino",
@@ -2968,7 +3022,8 @@
       },
       "confidence": 0.98,
       "needs_review": false,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-24T16:00:54Z"
     },
     {
       "id": "sapporo_hachikyo_bettei_oyaji",
@@ -3022,7 +3077,8 @@
       },
       "confidence": 0.95,
       "needs_review": false,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-24T16:00:54Z"
     },
     {
       "id": "sapporo_parfait_coffee_sake_sasaki",
@@ -3077,7 +3133,8 @@
       },
       "confidence": 0.98,
       "needs_review": false,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-24T16:00:54Z"
     },
     {
       "id": "sunagawa_shiro",
@@ -3131,7 +3188,8 @@
       },
       "confidence": 0.98,
       "needs_review": true,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-24T16:00:54Z"
     },
     {
       "id": "sunagawa_shiro_cafe",
@@ -3181,7 +3239,8 @@
       },
       "confidence": 0.9,
       "needs_review": true,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-24T16:00:54Z"
     },
     {
       "id": "asahikawa_omo7",
@@ -3232,7 +3291,8 @@
       },
       "confidence": 0.98,
       "needs_review": true,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-24T16:00:54Z"
     },
     {
       "id": "asahikawa_daikokuya",
@@ -3286,7 +3346,8 @@
       },
       "confidence": 0.95,
       "needs_review": false,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-24T16:00:54Z"
     },
     {
       "id": "asahikawa_seicomart",
@@ -3338,7 +3399,8 @@
       },
       "confidence": 0.85,
       "needs_review": true,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-24T16:00:54Z"
     },
     {
       "id": "furano_farm_tomita",
@@ -3390,7 +3452,8 @@
       },
       "confidence": 0.98,
       "needs_review": true,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-24T16:00:54Z"
     },
     {
       "id": "furano_santa_no_hige",
@@ -3441,7 +3504,8 @@
       },
       "confidence": 0.95,
       "needs_review": true,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-24T16:00:54Z"
     },
     {
       "id": "asahikawa_triton",
@@ -3493,7 +3557,8 @@
       },
       "confidence": 0.9,
       "needs_review": true,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-24T16:00:54Z"
     },
     {
       "id": "furano_curry_no_furanoya",
@@ -3545,7 +3610,8 @@
       },
       "confidence": 0.95,
       "needs_review": false,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-24T16:00:54Z"
     },
     {
       "id": "asahikawa_asahiyama_zoo",
@@ -3597,7 +3663,8 @@
       },
       "confidence": 0.95,
       "needs_review": true,
-      "origin": "kol"
+      "origin": "kol",
+      "added_at": "2026-07-24T16:00:54Z"
     },
     {
       "type": "street",
@@ -3650,7 +3717,8 @@
       "confidence": 0.95,
       "needs_review": false,
       "origin": "kol",
-      "id": "sapporo_ganso_sapporo_ramen_yokocho"
+      "id": "sapporo_ganso_sapporo_ramen_yokocho",
+      "added_at": "2026-07-24T16:06:10Z"
     },
     {
       "type": "restaurant",
@@ -3704,7 +3772,8 @@
       "confidence": 0.95,
       "needs_review": false,
       "origin": "kol",
-      "id": "sapporo_teshikaga_ramen_yokocho"
+      "id": "sapporo_teshikaga_ramen_yokocho",
+      "added_at": "2026-07-24T16:06:10Z"
     },
     {
       "type": "restaurant",
@@ -3757,7 +3826,8 @@
       "confidence": 0.9,
       "needs_review": false,
       "origin": "kol",
-      "id": "sapporo_higuma"
+      "id": "sapporo_higuma",
+      "added_at": "2026-07-24T16:06:10Z"
     },
     {
       "type": "restaurant",
@@ -3811,7 +3881,8 @@
       "confidence": 0.9,
       "needs_review": false,
       "origin": "kol",
-      "id": "sapporo_tenpho"
+      "id": "sapporo_tenpho",
+      "added_at": "2026-07-24T16:06:10Z"
     },
     {
       "type": "restaurant",
@@ -3864,7 +3935,8 @@
       "confidence": 0.9,
       "needs_review": false,
       "origin": "kol",
-      "id": "sapporo_asian_bar_ramai"
+      "id": "sapporo_asian_bar_ramai",
+      "added_at": "2026-07-24T16:06:10Z"
     },
     {
       "type": "restaurant",
@@ -3919,7 +3991,8 @@
       "confidence": 0.95,
       "needs_review": false,
       "origin": "kol",
-      "id": "sapporo_hachikyo_honten"
+      "id": "sapporo_hachikyo_honten",
+      "added_at": "2026-07-24T16:06:10Z"
     },
     {
       "type": "shop",
@@ -3972,7 +4045,8 @@
       "confidence": 0.85,
       "needs_review": true,
       "origin": "kol",
-      "id": "sapporo_donguri"
+      "id": "sapporo_donguri",
+      "added_at": "2026-07-24T16:06:10Z"
     },
     {
       "type": "restaurant",
@@ -4024,7 +4098,8 @@
       "confidence": 0.9,
       "needs_review": false,
       "origin": "kol",
-      "id": "sapporo_hige_no_ushi"
+      "id": "sapporo_hige_no_ushi",
+      "added_at": "2026-07-24T16:06:10Z"
     },
     {
       "type": "person",
@@ -4079,7 +4154,8 @@
       "confidence": 1.0,
       "needs_review": false,
       "origin": "kol",
-      "id": "unknown_yuko_araki"
+      "id": "unknown_yuko_araki",
+      "added_at": "2026-07-24T16:06:10Z"
     },
     {
       "type": "restaurant",
@@ -4135,7 +4211,8 @@
       "confidence": 0.95,
       "needs_review": false,
       "origin": "kol",
-      "id": "otaru_yoichiya_otaru_canal"
+      "id": "otaru_yoichiya_otaru_canal",
+      "added_at": "2026-07-24T16:14:37Z"
     },
     {
       "type": "attraction",
@@ -4188,7 +4265,8 @@
       "confidence": 0.85,
       "needs_review": true,
       "origin": "kol",
-      "id": "otaru_otaru_music_box_museum"
+      "id": "otaru_otaru_music_box_museum",
+      "added_at": "2026-07-24T16:14:37Z"
     },
     {
       "type": "restaurant",
@@ -4239,7 +4317,8 @@
       "confidence": 0.7,
       "needs_review": true,
       "origin": "kol",
-      "id": "hakodate_lucky_pierrot"
+      "id": "hakodate_lucky_pierrot",
+      "added_at": "2026-07-24T16:14:37Z"
     },
     {
       "type": "person",
@@ -4300,7 +4379,8 @@
       "confidence": 0.9,
       "needs_review": false,
       "origin": "kol",
-      "id": "otaru_machiko_kondo"
+      "id": "otaru_machiko_kondo",
+      "added_at": "2026-07-24T16:14:37Z"
     },
     {
       "type": "shop",
@@ -4350,7 +4430,8 @@
       "confidence": 0.55,
       "needs_review": true,
       "origin": "kol",
-      "id": "unknown_yamako"
+      "id": "unknown_yamako",
+      "added_at": "2026-07-24T16:14:37Z"
     },
     {
       "type": "shop",
@@ -4402,7 +4483,8 @@
       "confidence": 0.85,
       "needs_review": false,
       "origin": "kol",
-      "id": "coloane_lord_stow_s_bakery"
+      "id": "coloane_lord_stow_s_bakery",
+      "added_at": "2026-12-22T19:21:08Z"
     },
     {
       "type": "cafe",
@@ -4455,7 +4537,8 @@
       "confidence": 0.8,
       "needs_review": true,
       "origin": "kol",
-      "id": "coloane_3345_coffee_vinyl"
+      "id": "coloane_3345_coffee_vinyl",
+      "added_at": "2026-12-22T19:21:08Z"
     },
     {
       "type": "cafe",
@@ -4508,7 +4591,8 @@
       "confidence": 0.85,
       "needs_review": false,
       "origin": "kol",
-      "id": "taipa_woop_woop_coffee"
+      "id": "taipa_woop_woop_coffee",
+      "added_at": "2026-12-22T19:21:08Z"
     },
     {
       "type": "street",
@@ -4559,7 +4643,8 @@
       "confidence": 0.95,
       "needs_review": false,
       "origin": "kol",
-      "id": "taipa_rua_do_cunha"
+      "id": "taipa_rua_do_cunha",
+      "added_at": "2026-12-22T19:21:08Z"
     },
     {
       "type": "hotel",
@@ -4611,7 +4696,8 @@
       "confidence": 0.75,
       "needs_review": true,
       "origin": "kol",
-      "id": "macau_yoho_treasure_island_hotel_rivage_continental"
+      "id": "macau_yoho_treasure_island_hotel_rivage_continental",
+      "added_at": "2026-12-22T19:21:08Z"
     },
     {
       "type": "attraction",
@@ -4661,7 +4747,8 @@
       "confidence": 0.9,
       "needs_review": false,
       "origin": "kol",
-      "id": "macau_nam_van_lake"
+      "id": "macau_nam_van_lake",
+      "added_at": "2026-12-22T19:21:08Z"
     },
     {
       "type": "product",
@@ -4710,7 +4797,8 @@
       "confidence": 0.9,
       "needs_review": true,
       "origin": "kol",
-      "id": "macau_tomtoc_navigator_t66_backpack"
+      "id": "macau_tomtoc_navigator_t66_backpack",
+      "added_at": "2026-12-22T19:21:08Z"
     },
     {
       "type": "shop",
@@ -4761,7 +4849,8 @@
       "confidence": 0.7,
       "needs_review": true,
       "origin": "kol",
-      "id": "hong_kong_tomtoc_experience_store_fo_tan"
+      "id": "hong_kong_tomtoc_experience_store_fo_tan",
+      "added_at": "2026-12-22T19:21:08Z"
     },
     {
       "type": "cafe",
@@ -4809,7 +4898,8 @@
       "confidence": 0.8,
       "needs_review": true,
       "origin": "kol",
-      "id": "macau_blooom_coffee_house"
+      "id": "macau_blooom_coffee_house",
+      "added_at": "2026-12-22T19:21:08Z"
     },
     {
       "type": "attraction",
@@ -4860,7 +4950,8 @@
       "confidence": 0.95,
       "needs_review": false,
       "origin": "kol",
-      "id": "macau_senado_square"
+      "id": "macau_senado_square",
+      "added_at": "2026-12-22T19:21:08Z"
     },
     {
       "type": "restaurant",
@@ -4913,7 +5004,8 @@
       "confidence": 0.85,
       "needs_review": false,
       "origin": "kol",
-      "id": "macau_albergue_1601"
+      "id": "macau_albergue_1601",
+      "added_at": "2026-12-22T19:21:08Z"
     },
     {
       "type": "cafe",
@@ -4965,7 +5057,8 @@
       "confidence": 0.85,
       "needs_review": false,
       "origin": "kol",
-      "id": "macau_choi_kei_coffee_nam_van_branch"
+      "id": "macau_choi_kei_coffee_nam_van_branch",
+      "added_at": "2026-12-22T19:21:08Z"
     },
     {
       "type": "product",
@@ -5014,7 +5107,8 @@
       "confidence": 0.8,
       "needs_review": true,
       "origin": "kol",
-      "id": "macau_double_skin_milk_ice_cream_yee_shun_collab"
+      "id": "macau_double_skin_milk_ice_cream_yee_shun_collab",
+      "added_at": "2026-12-22T19:21:08Z"
     },
     {
       "type": "attraction",
@@ -5064,7 +5158,8 @@
       "confidence": 0.9,
       "needs_review": false,
       "origin": "kol",
-      "id": "macau_macau_outer_harbour_ferry_terminal"
+      "id": "macau_macau_outer_harbour_ferry_terminal",
+      "added_at": "2026-12-22T19:21:08Z"
     },
     {
       "type": "attraction",
@@ -5117,7 +5212,8 @@
       "confidence": 0.9,
       "needs_review": false,
       "origin": "kol",
-      "id": "taipa_taipa_ferry_terminal"
+      "id": "taipa_taipa_ferry_terminal",
+      "added_at": "2026-12-22T19:21:08Z"
     },
     {
       "type": "mall",
@@ -5172,7 +5268,8 @@
       "confidence": 0.95,
       "needs_review": false,
       "origin": "kol",
-      "id": "taipa_taipa_municipal_market"
+      "id": "taipa_taipa_municipal_market",
+      "added_at": "2026-12-23T06:45:50Z"
     },
     {
       "type": "shop",
@@ -5224,7 +5321,8 @@
       "confidence": 0.85,
       "needs_review": true,
       "origin": "kol",
-      "id": "taipa_choco_egg"
+      "id": "taipa_choco_egg",
+      "added_at": "2026-12-23T06:45:50Z"
     },
     {
       "type": "cafe",
@@ -5276,7 +5374,8 @@
       "confidence": 0.75,
       "needs_review": true,
       "origin": "kol",
-      "id": "taipa_numero11"
+      "id": "taipa_numero11",
+      "added_at": "2026-12-23T06:45:50Z"
     },
     {
       "type": "shop",
@@ -5329,7 +5428,8 @@
       "confidence": 0.9,
       "needs_review": false,
       "origin": "kol",
-      "id": "taipa_fa_fa_dragon_beard_candy"
+      "id": "taipa_fa_fa_dragon_beard_candy",
+      "added_at": "2026-12-23T06:45:50Z"
     },
     {
       "type": "shop",
@@ -5381,7 +5481,8 @@
       "confidence": 0.75,
       "needs_review": true,
       "origin": "kol",
-      "id": "taipa_long_sin_tao_rice_ball"
+      "id": "taipa_long_sin_tao_rice_ball",
+      "added_at": "2026-12-23T06:45:50Z"
     },
     {
       "type": "restaurant",
@@ -5432,7 +5533,8 @@
       "confidence": 0.9,
       "needs_review": false,
       "origin": "kol",
-      "id": "taipa_macalhau_macau"
+      "id": "taipa_macalhau_macau",
+      "added_at": "2026-12-23T06:45:50Z"
     },
     {
       "type": "shop",
@@ -5484,7 +5586,8 @@
       "confidence": 0.9,
       "needs_review": false,
       "origin": "kol",
-      "id": "taipa_manteigaria_taipa_shop"
+      "id": "taipa_manteigaria_taipa_shop",
+      "added_at": "2026-12-23T06:45:50Z"
     },
     {
       "type": "restaurant",
@@ -5536,7 +5639,8 @@
       "confidence": 0.95,
       "needs_review": false,
       "origin": "kol",
-      "id": "macau_san_hong_cafe"
+      "id": "macau_san_hong_cafe",
+      "added_at": "2026-12-23T06:45:50Z"
     },
     {
       "type": "attraction",
@@ -5590,7 +5694,8 @@
       "confidence": 0.9,
       "needs_review": false,
       "origin": "kol",
-      "id": "cotai_lisboeta_macau"
+      "id": "cotai_lisboeta_macau",
+      "added_at": "2026-12-23T06:45:50Z"
     },
     {
       "type": "cafe",
@@ -5643,7 +5748,8 @@
       "confidence": 0.9,
       "needs_review": false,
       "origin": "kol",
-      "id": "cotai_blooom_lisboeta_branch"
+      "id": "cotai_blooom_lisboeta_branch",
+      "added_at": "2026-12-23T06:45:50Z"
     },
     {
       "type": "shop",
@@ -5694,7 +5800,8 @@
       "confidence": 0.85,
       "needs_review": false,
       "origin": "kol",
-      "id": "macau_jim_sai_bakery"
+      "id": "macau_jim_sai_bakery",
+      "added_at": "2026-12-23T06:45:50Z"
     },
     {
       "type": "cafe",
@@ -5746,7 +5853,8 @@
       "confidence": 0.9,
       "needs_review": false,
       "origin": "kol",
-      "id": "macau_the_cotiz_praia_grande_branch"
+      "id": "macau_the_cotiz_praia_grande_branch",
+      "added_at": "2026-12-23T06:45:50Z"
     },
     {
       "type": "street",
@@ -5797,7 +5905,8 @@
       "confidence": 0.95,
       "needs_review": false,
       "origin": "kol",
-      "id": "macau_rua_da_felicidade"
+      "id": "macau_rua_da_felicidade",
+      "added_at": "2026-12-23T06:45:50Z"
     },
     {
       "type": "restaurant",
@@ -5850,7 +5959,8 @@
       "confidence": 0.95,
       "needs_review": false,
       "origin": "kol",
-      "id": "macau_cheong_kei"
+      "id": "macau_cheong_kei",
+      "added_at": "2026-12-23T06:45:50Z"
     },
     {
       "type": "restaurant",
@@ -5903,7 +6013,8 @@
       "confidence": 0.95,
       "needs_review": false,
       "origin": "kol",
-      "id": "taipa_seng_cheong_restaurant"
+      "id": "taipa_seng_cheong_restaurant",
+      "added_at": "2026-12-23T06:45:50Z"
     }
   ]
 }

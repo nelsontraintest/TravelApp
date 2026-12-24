@@ -60,6 +60,13 @@ Then open `http://127.0.0.1:8765/web/` on the Mac.
 - Because local changes sit on top of the published file, an edit made before a later publish keeps the older copy of that place's other fields.
 - Suggestions from your taste are labeled **From your likes (not KOL)**.
 
+### Sort by latest added
+
+- When a preview area is picked with radius **All in area**, a **排序** control appears with **距離** (default, the usual order) and **最新加入** (newest added first). The choice is remembered in that browser.
+- Newest added uses each place's `added_at` (when it was first added to `data/places.json`). Places added together keep the distance order among themselves, and places without `added_at` go last.
+- In the **最新加入** order, each card shows its added date, and a divider marks where older additions begin. Places from the most recent addition carry a **新** badge.
+- In an area with no places from the newest addition, a short note shows when that area last got new places, e.g. 「這個地區最近一次加入：2026年07月25日 00:06」.
+
 ### Preview areas
 
 Preview areas let you browse ingested places **without being there**. They live in `data/places.json` (`demo_pins` array) and are **auto-added or updated on each YouTube ingest** — one pin per city with geocoded places (centroid of that batch).

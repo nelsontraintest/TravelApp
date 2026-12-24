@@ -917,3 +917,101 @@ body.modal-open {
   font-size: 0.85rem;
   margin: 0.4rem 0 0;
 }
+
+/* ---- Sort by latest added (only with a preview area + All in area) ---- */
+.sort-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.sort-row[hidden] {
+  display: none;
+}
+
+.sort-label {
+  font-size: 0.72rem;
+  color: var(--ink-soft);
+  letter-spacing: 0.08em;
+  font-weight: 700;
+  flex: none;
+}
+
+.sort-toggle {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  border: 2px solid var(--fuji-green-dark);
+  border-radius: 4px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.sort-btn {
+  appearance: none;
+  flex: 1 1 0;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  color: var(--fuji-green-dark);
+  font: inherit;
+  font-weight: 700;
+  padding: 0.55rem 0.5rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.sort-btn + .sort-btn {
+  border-left: 2px solid var(--fuji-green-dark);
+}
+
+.sort-btn.active {
+  background: var(--fuji-green-dark);
+  color: #fff;
+}
+
+.chip.chip-new {
+  background: #e8641a;
+  color: #fff;
+  border-color: #c4510f;
+  font-weight: 700;
+}
+
+.chip.chip-added {
+  background: #fff;
+  color: var(--ink-soft);
+  border-color: var(--silver);
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.added-divider {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0.9rem 0 0.2rem;
+  color: var(--ink-soft);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.added-divider::before,
+.added-divider::after {
+  content: "";
+  flex: 1;
+  border-top: 1px dashed var(--silver);
+}
+
+.added-divider:first-child {
+  margin-top: 0.2rem;
+}
+
+.added-divider.added-note {
+  justify-content: center;
+  text-align: center;
+}
+
+.added-divider.added-note::before,
+.added-divider.added-note::after {
+  display: none;
+}

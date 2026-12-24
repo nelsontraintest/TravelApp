@@ -55,6 +55,14 @@
               </select>
             </label>
           </div>
+
+          <div class="sort-row" id="sort-row" hidden>
+            <span class="sort-label" id="sort-label">排序</span>
+            <div class="sort-toggle" role="group" aria-labelledby="sort-label">
+              <button type="button" class="sort-btn active" data-sort="distance" aria-pressed="true">距離</button>
+              <button type="button" class="sort-btn" data-sort="newest" aria-pressed="false">最新加入</button>
+            </div>
+          </div>
         </div>
 
         <p class="status lcd" id="status"></p>

@@ -4,7 +4,12 @@ import {
   haversineKm,
   locationFromQuery,
 } from "./geo.js";
-import { rankNearby } from "./recommend.js";
+import {
+  rankNearby,
+  addedTime,
+  latestAddedTime,
+  sortByNewestAdded,
+} from "./recommend.js";
 import {
   escapeHtml,
   localNameLine,
@@ -26,6 +31,73 @@ const radiusEl = document.getElementById("radius");
 const demoEl = document.getElementById("demo");
 const locateBtn = document.getElementById("locate");
 const radiusAllEl = document.getElementById("radius-all");
+const sortRowEl = document.getElementById("sort-row");
+
+const SORT_KEY = "travel_app_nearby_sort_v1";
+/** "distance" (default order) or "newest" (latest added first). */
+let sortMode = loadSortMode();
+
+function loadSortMode() {
+  try {
+    return localStorage.getItem(SORT_KEY) === "newest" ? "newest" : "distance";
+  } catch {
+    return "distance";
+  }
+}
+
+function saveSortMode(mode) {
+  try {
+    localStorage.setItem(SORT_KEY, mode);
+  } catch {
+    /* storage unavailable: keep the choice for this visit only */
+  }
+}
+
+function isAllInArea() {
+  return isPreviewMode() && radiusEl.value === "all";
+}
+
+/** The sort control is only offered with a preview area and All in area. */
+function syncSortControl() {
+  if (!sortRowEl) return;
+  sortRowEl.hidden = !isAllInArea();
+  for (const btn of sortRowEl.querySelectorAll("[data-sort]")) {
+    const on = btn.dataset.sort === sortMode;
+    btn.classList.toggle("active", on);
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+  }
+}
+
+/** Added date in the user's zone label style, e.g. 2026年12月23日. */
+function formatAddedDate(ms) {
+  const parts = new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Asia/Macau",
+    year: "numeric",
+    month: "numeric",
+    day: "numeric",
+  }).formatToParts(new Date(ms));
+  const get = (type) => parts.find((p) => p.type === type)?.value || "";
+  return `${get("year")}年${get("month")}月${get("day")}日`;
+}
+
+/** Added date and time (Macau time), e.g. 2026年12月23日 14:45. */
+function formatAddedDateTime(ms) {
+  const parts = new Intl.DateTimeFormat("en-GB", {
+    timeZone: "Asia/Macau",
+    hour: "2-digit",
+    minute: "2-digit",
+    hourCycle: "h23",
+  }).formatToParts(new Date(ms));
+  const get = (type) => parts.find((p) => p.type === type)?.value || "";
+  return `${formatAddedDate(ms)} ${get("hour")}:${get("minute")}`;
+}
+
+function addedDivider(text, extraClass = "") {
+  const el = document.createElement("div");
+  el.className = "added-divider" + (extraClass ? " " + extraClass : "");
+  el.innerHTML = `<span>${escapeHtml(text)}</span>`;
+  return el;
+}
 
 /** Published places.json as loaded (before local edits/deletions). */
 let baseDb = { places: [], demo_pins: [] };
@@ -105,13 +177,19 @@ function getRankOptions() {
 function render() {
   listEl.innerHTML = "";
   if (!userLoc) {
+    syncSortControl();
     listEl.innerHTML =
       '<div class="empty"><strong>Waiting for location</strong>Tap the button to use your iPhone location, or pick a preview area.</div>';
     return;
   }
 
   const useAllInArea = isPreviewMode() && radiusEl.value === "all";
-  const ranked = rankNearby(placesDb.places || [], getRankOptions());
+  let ranked = rankNearby(placesDb.places || [], getRankOptions());
+  syncSortControl();
+  const newestSort = useAllInArea && sortMode === "newest";
+  if (newestSort) ranked = sortByNewestAdded(ranked);
+  // "New" = added in the most recent addition across the whole database.
+  const globalLatest = latestAddedTime(placesDb.places || []);
 
   if (!ranked.length) {
     const hint = useAllInArea
@@ -121,7 +199,34 @@ function render() {
     return;
   }
 
+  if (newestSort && globalLatest != null) {
+    const areaLatest = latestAddedTime(ranked.map((r) => r.place));
+    if (areaLatest == null || areaLatest < globalLatest) {
+      listEl.appendChild(
+        addedDivider(
+          areaLatest == null
+            ? "這個地區沒有最新加入的地點"
+            : `這個地區最近一次加入：${formatAddedDateTime(areaLatest)}`,
+          "added-note"
+        )
+      );
+    }
+  }
+
+  let prevAdded = null;
   ranked.forEach(({ place, distanceKm, suggestionReason, ungeocoded }, i) => {
+    const addedMs = addedTime(place);
+    const isNew = globalLatest != null && addedMs === globalLatest;
+    if (newestSort) {
+      if (i === 0 || addedMs !== prevAdded) {
+        listEl.appendChild(
+          addedDivider(
+            addedMs == null ? "加入時間不明" : `${formatAddedDateTime(addedMs)} 加入`
+          )
+        );
+      }
+      prevAdded = addedMs;
+    }
     const card = document.createElement("article");
     card.className = "place-card";
     card.dataset.placeId = place.id;
@@ -151,6 +256,14 @@ function render() {
       <div class="meta">
         <span class="chip">${escapeHtml(place.type)}</span>
         <span class="chip origin-${suggestionReason === "like_preference" ? "like" : "kol"}">${originLabel}</span>
+        ${isNew ? '<span class="chip chip-new" title="最近一次加入的地點">新</span>' : ""}
+        ${
+          newestSort
+            ? `<span class="chip chip-added">${
+                addedMs == null ? "加入時間不明" : `${escapeHtml(formatAddedDate(addedMs))} 加入`
+              }</span>`
+            : ""
+        }
         ${ungeocodedChip(place)}
         ${tags}
       </div>
@@ -211,6 +324,16 @@ function applyDemo() {
 }
 
 locateBtn.addEventListener("click", locateFromDevice);
+sortRowEl?.addEventListener("click", (e) => {
+  const btn = e.target.closest("[data-sort]");
+  if (!btn) return;
+  const mode = btn.dataset.sort === "newest" ? "newest" : "distance";
+  if (mode === sortMode) return;
+  sortMode = mode;
+  saveSortMode(mode);
+  render();
+});
+
 radiusEl.addEventListener("change", () => {
   if (isPreviewMode()) {
     const demo = demoLocations[activePreviewId];

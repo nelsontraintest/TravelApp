@@ -82,3 +82,38 @@ export function rankNearby(places, { lat, lng, radiusKm, cityFilter, haversineKm
 
   return withDist;
 }
+
+/** Parsed added time in ms, or null when missing/invalid. */
+export function addedTime(place) {
+  const raw = place && place.added_at;
+  if (typeof raw !== "string" || !raw.trim()) return null;
+  const ms = Date.parse(raw);
+  return Number.isFinite(ms) ? ms : null;
+}
+
+/** Latest added time among places, or null if none has one. */
+export function latestAddedTime(places) {
+  let latest = null;
+  for (const place of places || []) {
+    const t = addedTime(place);
+    if (t != null && (latest == null || t > latest)) latest = t;
+  }
+  return latest;
+}
+
+/**
+ * Newest added first. Places added at the same time keep their current
+ * (distance) order; places without a usable added_at go last.
+ */
+export function sortByNewestAdded(ranked) {
+  return ranked
+    .map((item, index) => ({ item, index, t: addedTime(item.place) }))
+    .sort((a, b) => {
+      if (a.t == null && b.t == null) return a.index - b.index;
+      if (a.t == null) return 1;
+      if (b.t == null) return -1;
+      if (a.t !== b.t) return b.t - a.t;
+      return a.index - b.index;
+    })
+    .map((x) => x.item);
+}

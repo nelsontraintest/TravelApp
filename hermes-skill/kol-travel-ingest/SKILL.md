@@ -122,6 +122,7 @@ Gemma tips (local model):
 - Work in chunks if transcript is long (~8–12k chars per pass), then merge/dedupe by name+city
 - Prefer lower `confidence` when the name is unclear
 - Set `needs_review: true` unless the name is crystal clear
+- Do not set `added_at` in the extracted array; `merge_places.py` stamps new places with the time they were added (used for the 最新加入 sort) and keeps the original time of existing places
 - Never invent lat/lng — leave null until maps enrichment
 
 Write the array to a temp file:

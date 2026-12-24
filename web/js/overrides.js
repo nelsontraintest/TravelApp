@@ -105,6 +105,11 @@ export function applyOverrides(db, ov = loadOverrides()) {
       // would bring back fields the edit removed, such as a stale osm_url).
       const merged = JSON.parse(JSON.stringify(edit));
       merged.id = p.id;
+      // Edits saved before added_at existed do not carry it; keep the
+      // published added time so the place still sorts by latest added.
+      if (merged.added_at == null && p.added_at != null) {
+        merged.added_at = p.added_at;
+      }
       return merged;
     });
   return out;
