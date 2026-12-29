@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T05:56:52Z",
+  "updated_at": "2026-12-29T06:01:44Z",
   "kols": [
     {
       "id": "maibaru_travel",
@@ -6476,6 +6476,64 @@
       "origin": "kol",
       "id": "hong_kong_books_and_co",
       "added_at": "2026-12-29T05:56:52Z"
+    },
+    {
+      "type": "shop",
+      "name": "magmabooks",
+      "names": {
+        "primary": "magmabooks",
+        "en": "magmabooks",
+        "ja": "magmabooks",
+        "zh-Hant": "magmabooks"
+      },
+      "aliases": [
+        "magmabooks 虎ノ門ヒルズ",
+        "magmabooks 虎之門之丘",
+        "magmabooks Toranomon Hills",
+        "magmabooks（@magmabook）"
+      ],
+      "description": "丸善ジュンク堂書店經營的新式書店，2025年4月9日在虎之門之丘 Glass Rock 2至3樓開業，主打激發創造力。2樓「知の森」按過去、現在、未來的主題跨類別選書，並設有配合「提問散步」的選書；3樓擺放各類書籍，並附設收費休息空間 magmalounge（分為專注的 FOCUS 區和放鬆的 CALM 區）及2樓的 magmaspace 展覽空間。售賣書籍、雜誌、漫畫、文具和雜貨。營業時間平日及星期六 11:00–21:00，星期日及公眾假期 11:00–20:00。",
+      "tags": [
+        "tokyo",
+        "toranomon",
+        "bookstore",
+        "books",
+        "shop",
+        "japan"
+      ],
+      "source": {
+        "youtube_url": "https://maps.app.goo.gl/QG5BXxa1PzHyh64k7",
+        "youtube_title": "magmabooks",
+        "kol_id": "google_maps",
+        "timestamp_sec": null
+      },
+      "location": {
+        "lat": 35.667422,
+        "lng": 139.7481247,
+        "address": "〒105-0001 東京都港區虎之門1丁目22-1 虎之門之丘 Glass Rock 2・3樓（〒105-0001 東京都港区虎ノ門一丁目22番1号 グラスロック 2・3階）",
+        "city": "Tokyo",
+        "country": "JP",
+        "area": "Toranomon"
+      },
+      "contact": {
+        "phone": "+81 3-6273-3873",
+        "website": "https://honto.jp/store/detail_1570268_14HB421.html",
+        "instagram": "https://www.instagram.com/magmabook/"
+      },
+      "enrichment": {
+        "rating": 4.5,
+        "review_count": 124,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=magmabooks%2C%20Toranomon%2C%20Minato%20City%2C%20Tokyo&query_place_id=ChIJb-yoH-2LGGARC05z3H7pdG4",
+        "google_place_id": "ChIJb-yoH-2LGGARC05z3H7pdG4",
+        "source": "google_places",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.95,
+      "needs_review": false,
+      "origin": "kol",
+      "id": "tokyo_magmabooks",
+      "added_at": "2026-12-29T06:01:44Z"
     }
   ]
 }
