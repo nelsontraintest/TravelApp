@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T17:15:01Z",
+  "updated_at": "2026-12-29T05:51:18Z",
   "kols": [
     {
       "id": "maibaru_travel",
@@ -37,6 +37,12 @@
       "name": "HK Cafe Diaries ☕️",
       "youtube_channel": "",
       "notes": "Instagram account @___dayswithme (HK Cafe Diaries); Hong Kong cafe reels ingest."
+    },
+    {
+      "id": "google_maps",
+      "name": "Google Maps",
+      "youtube_channel": "",
+      "notes": "Places added or improved from a Google Maps link shared by the user, with no video or post source."
     }
   ],
   "demo_pins": [
@@ -6356,6 +6362,62 @@
       "origin": "kol",
       "id": "hong_kong_bear_by_years",
       "added_at": "2026-12-24T17:15:01Z"
+    },
+    {
+      "type": "cafe",
+      "name": "from afar",
+      "names": {
+        "primary": "from afar",
+        "en": "from afar",
+        "ja": "from afar",
+        "zh-Hant": "from afar"
+      },
+      "aliases": [
+        "from afar 藏前",
+        "from afar Kuramae",
+        "from afar（@01_119）"
+      ],
+      "description": "時尚寬敞的咖啡廳，採用復古杯具與餐桌，供應咖啡和蛋糕，並附設花店。由 light source 經營，2026年12月21日從東向島搬到藏前，在系列店 marble 的原址重新開業。營業時間 11:00–19:00（最後點餐 18:30）；官網寫沒有固定休息日，Google 地圖顯示 2026年12月30日至2027年1月3日年末年始休息。",
+      "tags": [
+        "tokyo",
+        "kuramae",
+        "cafe",
+        "coffee",
+        "japan"
+      ],
+      "source": {
+        "youtube_url": "https://maps.app.goo.gl/3Aq4wBYoWWk5cHax5",
+        "youtube_title": "from afar",
+        "kol_id": "google_maps",
+        "timestamp_sec": null
+      },
+      "location": {
+        "lat": 35.7018651,
+        "lng": 139.7887713,
+        "address": "〒111-0051 東京都台東區藏前4丁目1-4 Tomac第3大樓1樓（〒111-0051 東京都台東区蔵前4-1-4 トマック第3ビル1階）",
+        "city": "Tokyo",
+        "country": "JP",
+        "area": "Kuramae"
+      },
+      "contact": {
+        "phone": "",
+        "website": "https://www.fromafar-tokyo.com/fromafar",
+        "instagram": "https://www.instagram.com/01_119"
+      },
+      "enrichment": {
+        "rating": 4.4,
+        "review_count": 794,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=from%20afar%2C%20Kuramae%2C%20Taito%20City%2C%20Tokyo&query_place_id=ChIJ41Ai3siOGGAR_a7ijQ2yE0M",
+        "google_place_id": "ChIJ41Ai3siOGGAR_a7ijQ2yE0M",
+        "source": "google_places",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.95,
+      "needs_review": false,
+      "origin": "kol",
+      "id": "tokyo_from_afar",
+      "added_at": "2026-12-29T05:51:18Z"
     }
   ]
 }
