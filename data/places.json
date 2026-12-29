@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T05:51:18Z",
+  "updated_at": "2026-12-29T05:56:52Z",
   "kols": [
     {
       "id": "maibaru_travel",
@@ -6418,6 +6418,64 @@
       "origin": "kol",
       "id": "tokyo_from_afar",
       "added_at": "2026-12-29T05:51:18Z"
+    },
+    {
+      "type": "cafe",
+      "name": "Books & Co.",
+      "names": {
+        "primary": "Books & Co.",
+        "en": "Books & Co.",
+        "ja": "",
+        "zh-Hant": "華洋書莊"
+      },
+      "aliases": [
+        "華洋書莊",
+        "Books & Co. (Coffee Book)",
+        "Books & Co",
+        "Books & Co（@booksandcohk）"
+      ],
+      "description": "半山柏道的書店咖啡廳，擺滿二手書和新書，供應咖啡、茶、自家製紅豆冰和日式芝士蛋糕。位於香港島半山柏道10號地舖，鄰近港鐵西營盤站C出口。營業時間星期一至日 11:00–19:00。",
+      "tags": [
+        "hong-kong",
+        "mid-levels",
+        "cafe",
+        "bookstore",
+        "coffee",
+        "secondhand-books"
+      ],
+      "source": {
+        "youtube_url": "https://maps.app.goo.gl/cRxfUKhMeVuama9y5",
+        "youtube_title": "Books & Co.",
+        "kol_id": "google_maps",
+        "timestamp_sec": null
+      },
+      "location": {
+        "lat": 22.2840513,
+        "lng": 114.1434552,
+        "address": "半山柏道10號地舖 (G/F, 10 Park Road, Mid-Levels, Hong Kong)",
+        "city": "Hong Kong",
+        "country": "HK",
+        "area": "半山"
+      },
+      "contact": {
+        "phone": "+852 2559 5199",
+        "website": "https://www.facebook.com/BooksAndCo",
+        "instagram": "https://www.instagram.com/booksandcohk/"
+      },
+      "enrichment": {
+        "rating": 3.9,
+        "review_count": 224,
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Books%20%26%20Co.%2C%2010%20Park%20Road%2C%20Mid-Levels%2C%20Hong%20Kong&query_place_id=ChIJ8Q0GXYf_AzQR-rWcw9A8KKI",
+        "google_place_id": "ChIJ8Q0GXYf_AzQR-rWcw9A8KKI",
+        "source": "google_places",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.95,
+      "needs_review": false,
+      "origin": "kol",
+      "id": "hong_kong_books_and_co",
+      "added_at": "2026-12-29T05:56:52Z"
     }
   ]
 }
