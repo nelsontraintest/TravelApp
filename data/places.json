@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T06:47:34Z",
+  "updated_at": "2026-12-29T07:21:22Z",
   "kols": [
     {
       "id": "maibaru_travel",
@@ -49,6 +49,12 @@
       "name": "びすこ visco",
       "youtube_channel": "https://www.youtube.com/@visco_ch",
       "notes": "Japanese travel/lifestyle channel (びすこ visco); autumn Britain London-Edinburgh bookstore and cafe vlog ingest."
+    },
+    {
+      "id": "labsplaynow",
+      "name": "入實驗室撳Play掣",
+      "youtube_channel": "https://www.youtube.com/@labsplaynow",
+      "notes": "Cantonese YouTube channel 入實驗室撳PLAY掣 / LABSPLAYNOW (@labsplaynow; IG @labsplay.now); London Hong Kong restaurant food trip ingest."
     }
   ],
   "demo_pins": [
@@ -7468,6 +7474,495 @@
       "needs_review": false,
       "origin": "kol",
       "added_at": "2026-12-29T06:46:59Z"
+    },
+    {
+      "id": "london_snoozzze_coffee",
+      "type": "cafe",
+      "name": "Snoozzze Coffee",
+      "names": {
+        "primary": "Snoozzze Coffee",
+        "en": "Snoozzze Coffee",
+        "zh-Hant": "Snoozzze Coffee"
+      },
+      "aliases": [
+        "Snoozzze",
+        "snoozzze.coffee"
+      ],
+      "description": "Farringdon／Cowcross Street 的精品咖啡店。影片第一站，片中可見店內菜單板寫著 Snoozzze Coffee。",
+      "tags": [
+        "london",
+        "farringdon",
+        "cafe",
+        "coffee",
+        "uk",
+        "hong-kong"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/XqDqQ67rGoc",
+        "youtube_title": "【英國🇬🇧】邊個話移英港人冇啖好食？！兩個女仔去倫敦10間香港人餐廳🇭🇰高質燒味、雞蛋仔、蔥油撈丁、麻辣米線... 最後食到喊😭？ ｜入實驗室撳PLAY掣｜LABSPLAYNOW",
+        "kol_id": "labsplaynow",
+        "timestamp_sec": 134,
+        "quote": "The first coffee."
+      },
+      "location": {
+        "lat": 51.5198791,
+        "lng": -0.1022745,
+        "address": "91 Cowcross Street, London EC1M 6BH, UK",
+        "city": "London",
+        "country": "GB",
+        "area": "Farringdon"
+      },
+      "contact": {
+        "phone": "",
+        "website": "https://linktr.ee/snoozzze.coffee",
+        "instagram": "https://www.instagram.com/snoozzze.coffee/"
+      },
+      "enrichment": {
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Snoozzze%20Coffee%2091%20Cowcross%20Street%20London",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.95,
+      "needs_review": false,
+      "origin": "kol",
+      "added_at": "2026-12-29T07:21:22Z"
+    },
+    {
+      "id": "london_holy_sheep",
+      "type": "restaurant",
+      "name": "Holy Sheep 神羊米線",
+      "names": {
+        "primary": "Holy Sheep 神羊米線",
+        "en": "Holy Sheep",
+        "zh-Hant": "神羊米線"
+      },
+      "aliases": [
+        "Holy Sheep",
+        "神羊米線",
+        "神羊"
+      ],
+      "description": "Camden Hawley Wharf 二樓的香港風味米線店。影片點了酸辣腩肉米線（畫面上標 £12）。",
+      "tags": [
+        "london",
+        "camden",
+        "restaurant",
+        "noodles",
+        "uk",
+        "hong-kong"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/XqDqQ67rGoc",
+        "youtube_title": "【英國🇬🇧】邊個話移英港人冇啖好食？！兩個女仔去倫敦10間香港人餐廳🇭🇰高質燒味、雞蛋仔、蔥油撈丁、麻辣米線... 最後食到喊😭？ ｜入實驗室撳PLAY掣｜LABSPLAYNOW",
+        "kol_id": "labsplaynow",
+        "timestamp_sec": 258,
+        "quote": "酸辣腩肉米線"
+      },
+      "location": {
+        "lat": 51.5417493,
+        "lng": -0.1446546,
+        "address": "Unit 197, 2nd floor, Hawley Wharf, London NW1 8AA, UK",
+        "city": "London",
+        "country": "GB",
+        "area": "Camden"
+      },
+      "contact": {
+        "phone": "",
+        "website": "",
+        "instagram": "https://www.instagram.com/holysheep.uk/"
+      },
+      "enrichment": {
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Holy%20Sheep%20Hawley%20Wharf%20London",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.95,
+      "needs_review": false,
+      "origin": "kol",
+      "added_at": "2026-12-29T07:21:22Z"
+    },
+    {
+      "id": "london_hopers_base",
+      "type": "restaurant",
+      "name": "Hopers' Base 人人和平",
+      "names": {
+        "primary": "Hopers' Base 人人和平",
+        "en": "Hopers' Base",
+        "zh-Hant": "人人和平"
+      },
+      "aliases": [
+        "Hopers' Base",
+        "Hopers Base",
+        "人人和平",
+        "Hopers' Base London"
+      ],
+      "description": "科芬園 St Martin's Lane 的香港中菜館（人人和平倫敦店）。影片晚上預約用餐，點了炒飯、叉燒與冬瓜等菜式。",
+      "tags": [
+        "london",
+        "covent-garden",
+        "restaurant",
+        "cantonese",
+        "uk",
+        "hong-kong"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/XqDqQ67rGoc",
+        "youtube_title": "【英國🇬🇧】邊個話移英港人冇啖好食？！兩個女仔去倫敦10間香港人餐廳🇭🇰高質燒味、雞蛋仔、蔥油撈丁、麻辣米線... 最後食到喊😭？ ｜入實驗室撳PLAY掣｜LABSPLAYNOW",
+        "kol_id": "labsplaynow",
+        "timestamp_sec": 400,
+        "quote": "Spicy berry fried rice is good"
+      },
+      "location": {
+        "lat": 51.5111649,
+        "lng": -0.1269539,
+        "address": "60 St Martin's Lane, London WC2N 4JS, UK",
+        "city": "London",
+        "country": "GB",
+        "area": "Covent Garden"
+      },
+      "contact": {
+        "phone": "",
+        "website": "https://uk.hopersbase.com/",
+        "instagram": "https://www.instagram.com/hopersbaseuk/"
+      },
+      "enrichment": {
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Hopers%27%20Base%2060%20St%20Martin%27s%20Lane%20London",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.95,
+      "needs_review": false,
+      "origin": "kol",
+      "added_at": "2026-12-29T07:21:22Z"
+    },
+    {
+      "id": "london_hoko_hong_kong_cafe",
+      "type": "restaurant",
+      "name": "HOKO Hong Kong Cafe 香港冰廳",
+      "names": {
+        "primary": "HOKO Hong Kong Cafe",
+        "en": "HOKO Hong Kong Cafe",
+        "zh-Hant": "HOKO 香港冰廳"
+      },
+      "aliases": [
+        "HOKO",
+        "HOKO Cafe",
+        "香港冰廳",
+        "Hoko Hong Kong Cafe",
+        "HOKO Brick Lane"
+      ],
+      "description": "Brick Lane 的港式冰室／茶餐廳。影片早午餐點了蔥油撈麵、豬扒、奶茶等經典冰室菜式。",
+      "tags": [
+        "london",
+        "brick-lane",
+        "restaurant",
+        "cha-chaan-teng",
+        "uk",
+        "hong-kong"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/XqDqQ67rGoc",
+        "youtube_title": "【英國🇬🇧】邊個話移英港人冇啖好食？！兩個女仔去倫敦10間香港人餐廳🇭🇰高質燒味、雞蛋仔、蔥油撈丁、麻辣米線... 最後食到喊😭？ ｜入實驗室撳PLAY掣｜LABSPLAYNOW",
+        "kol_id": "labsplaynow",
+        "timestamp_sec": 640,
+        "quote": "scallion oil pork, pudding, milk tea"
+      },
+      "location": {
+        "lat": 51.5246717,
+        "lng": -0.0714474,
+        "address": "224 Brick Lane, London E1 6SA, UK",
+        "city": "London",
+        "country": "GB",
+        "area": "Brick Lane"
+      },
+      "contact": {
+        "phone": "",
+        "website": "https://www.hokolondon.co/brick-lane-cafe",
+        "instagram": ""
+      },
+      "enrichment": {
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=HOKO%20Hong%20Kong%20Cafe%20224%20Brick%20Lane%20London",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.95,
+      "needs_review": false,
+      "origin": "kol",
+      "added_at": "2026-12-29T07:21:22Z"
+    },
+    {
+      "id": "london_bakery_hoko",
+      "type": "cafe",
+      "name": "Bakery HOKO",
+      "names": {
+        "primary": "Bakery HOKO",
+        "en": "Bakery HOKO",
+        "zh-Hant": "Bakery HOKO"
+      },
+      "aliases": [
+        "Bakery Hoko",
+        "HOKO Bakery",
+        "烘焙 HOKO"
+      ],
+      "description": "Bethnal Green Road 的港式烘焙店，與 Brick Lane 的 HOKO 冰廳同品牌。影片簡介列於冰廳之後；專營菠蘿包、蛋撻等港式包餅。",
+      "tags": [
+        "london",
+        "bethnal-green",
+        "cafe",
+        "bakery",
+        "uk",
+        "hong-kong"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/XqDqQ67rGoc",
+        "youtube_title": "【英國🇬🇧】邊個話移英港人冇啖好食？！兩個女仔去倫敦10間香港人餐廳🇭🇰高質燒味、雞蛋仔、蔥油撈丁、麻辣米線... 最後食到喊😭？ ｜入實驗室撳PLAY掣｜LABSPLAYNOW",
+        "kol_id": "labsplaynow",
+        "timestamp_sec": 781,
+        "quote": "butter bun"
+      },
+      "location": {
+        "lat": 51.5252782,
+        "lng": -0.070475,
+        "address": "152-154 Bethnal Green Road, London E2 6DG, UK",
+        "city": "London",
+        "country": "GB",
+        "area": "Bethnal Green"
+      },
+      "contact": {
+        "phone": "",
+        "website": "https://www.hokolondon.co/",
+        "instagram": "https://www.instagram.com/bakeryhoko/"
+      },
+      "enrichment": {
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Bakery%20HOKO%20152%20Bethnal%20Green%20Road%20London",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.85,
+      "needs_review": true,
+      "origin": "kol",
+      "added_at": "2026-12-29T07:21:22Z"
+    },
+    {
+      "id": "london_mr_cow",
+      "type": "restaurant",
+      "name": "Mr Cow 倫敦港式牛雜",
+      "names": {
+        "primary": "Mr Cow 倫敦港式牛雜",
+        "en": "Mr Cow",
+        "zh-Hant": "倫敦港式牛雜"
+      },
+      "aliases": [
+        "Mr Cow",
+        "Mr. Cow",
+        "港式牛雜",
+        "香港麵館"
+      ],
+      "description": "Toynbee Street 的港式牛雜／麵食小店。影片外觀可見「香港麵館」招牌，並提到加辣椒油與香料。",
+      "tags": [
+        "london",
+        "spitalfields",
+        "restaurant",
+        "noodles",
+        "uk",
+        "hong-kong"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/XqDqQ67rGoc",
+        "youtube_title": "【英國🇬🇧】邊個話移英港人冇啖好食？！兩個女仔去倫敦10間香港人餐廳🇭🇰高質燒味、雞蛋仔、蔥油撈丁、麻辣米線... 最後食到喊😭？ ｜入實驗室撳PLAY掣｜LABSPLAYNOW",
+        "kol_id": "labsplaynow",
+        "timestamp_sec": 860,
+        "quote": "Mr. C, I need the restaurant to keep serving good Cantonese snacks"
+      },
+      "location": {
+        "lat": 51.5180632,
+        "lng": -0.0746477,
+        "address": "10 Toynbee Street, London E1 7NE, UK",
+        "city": "London",
+        "country": "GB",
+        "area": "Spitalfields"
+      },
+      "contact": {
+        "phone": "",
+        "website": "",
+        "instagram": ""
+      },
+      "enrichment": {
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Mr%20Cow%2010%20Toynbee%20Street%20London",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.9,
+      "needs_review": false,
+      "origin": "kol",
+      "added_at": "2026-12-29T07:21:22Z"
+    },
+    {
+      "id": "london_bur_plus_by_owenese",
+      "type": "restaurant",
+      "name": "BUR+ by Owenese",
+      "names": {
+        "primary": "BUR+ by Owenese",
+        "en": "BUR+ by Owenese",
+        "zh-Hant": "BUR+ by Owenese"
+      },
+      "aliases": [
+        "BUR+",
+        "Bur+ by Owenese",
+        "burger.byowenese",
+        "THE BUR+ by Owenese"
+      ],
+      "description": "Butler's Wharf／Curlew Street 的港式融合漢堡店（源於香港）。影片品嚐經典漢堡與乳酪拉絲造型。",
+      "tags": [
+        "london",
+        "bermondsey",
+        "restaurant",
+        "burger",
+        "uk",
+        "hong-kong"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/XqDqQ67rGoc",
+        "youtube_title": "【英國🇬🇧】邊個話移英港人冇啖好食？！兩個女仔去倫敦10間香港人餐廳🇭🇰高質燒味、雞蛋仔、蔥油撈丁、麻辣米線... 最後食到喊😭？ ｜入實驗室撳PLAY掣｜LABSPLAYNOW",
+        "kol_id": "labsplaynow",
+        "timestamp_sec": 996,
+        "quote": "是最經典的"
+      },
+      "location": {
+        "lat": 51.5023734,
+        "lng": -0.0742247,
+        "address": "32 Curlew Street, London SE1 2ND, UK",
+        "city": "London",
+        "country": "GB",
+        "area": "Bermondsey"
+      },
+      "contact": {
+        "phone": "",
+        "website": "https://www.burgerbyowenese.com/",
+        "instagram": "https://www.instagram.com/burger.byowenese/"
+      },
+      "enrichment": {
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=BUR%2B%20by%20Owenese%2032%20Curlew%20Street%20London",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.95,
+      "needs_review": false,
+      "origin": "kol",
+      "added_at": "2026-12-29T07:21:22Z"
+    },
+    {
+      "id": "london_eggcellence",
+      "type": "cafe",
+      "name": "Eggcellence",
+      "names": {
+        "primary": "Eggcellence",
+        "en": "Eggcellence",
+        "zh-Hant": "Eggcellence 雞蛋仔"
+      },
+      "aliases": [
+        "Egg cellence",
+        "雞蛋仔",
+        "Eggcellence Spitalfields"
+      ],
+      "description": "Spitalfields Market 旁 Lamb Street 的港式雞蛋仔／泡泡華夫店。影片畫面疊加地址 2G Lamb Street，並大力推薦其彈牙雞蛋仔。",
+      "tags": [
+        "london",
+        "spitalfields",
+        "cafe",
+        "egg-waffle",
+        "uk",
+        "hong-kong"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/XqDqQ67rGoc",
+        "youtube_title": "【英國🇬🇧】邊個話移英港人冇啖好食？！兩個女仔去倫敦10間香港人餐廳🇭🇰高質燒味、雞蛋仔、蔥油撈丁、麻辣米線... 最後食到喊😭？ ｜入實驗室撳PLAY掣｜LABSPLAYNOW",
+        "kol_id": "labsplaynow",
+        "timestamp_sec": 1088,
+        "quote": "I've never had such an unexpectedly good egg waffle, even in Hong Kong."
+      },
+      "location": {
+        "lat": 51.5203672,
+        "lng": -0.0755244,
+        "address": "2G Lamb Street, London E1 6EA, UK",
+        "city": "London",
+        "country": "GB",
+        "area": "Spitalfields"
+      },
+      "contact": {
+        "phone": "",
+        "website": "https://eggcellence-uk.com/",
+        "instagram": ""
+      },
+      "enrichment": {
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Eggcellence%202G%20Lamb%20Street%20London",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.95,
+      "needs_review": false,
+      "origin": "kol",
+      "added_at": "2026-12-29T07:21:22Z"
+    },
+    {
+      "id": "london_404_bakery",
+      "type": "cafe",
+      "name": "404 Bakery",
+      "names": {
+        "primary": "404 Bakery",
+        "en": "404 Bakery",
+        "zh-Hant": "404 Bakery"
+      },
+      "aliases": [
+        "404_bakery",
+        "Mr & Mrs 404"
+      ],
+      "description": "Hammersmith King Street 的蛋糕店。影片畫面疊加地址 234 King St，並品嚐士多啤梨蛋糕等甜品。",
+      "tags": [
+        "london",
+        "hammersmith",
+        "cafe",
+        "bakery",
+        "cake",
+        "uk"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/XqDqQ67rGoc",
+        "youtube_title": "【英國🇬🇧】邊個話移英港人冇啖好食？！兩個女仔去倫敦10間香港人餐廳🇭🇰高質燒味、雞蛋仔、蔥油撈丁、麻辣米線... 最後食到喊😭？ ｜入實驗室撳PLAY掣｜LABSPLAYNOW",
+        "kol_id": "labsplaynow",
+        "timestamp_sec": 1220,
+        "quote": "404 Bakery"
+      },
+      "location": {
+        "lat": 51.4933248,
+        "lng": -0.2369407,
+        "address": "234 King Street, Hammersmith, London W6 0RF, UK",
+        "city": "London",
+        "country": "GB",
+        "area": "Hammersmith"
+      },
+      "contact": {
+        "phone": "+44 7939 089615",
+        "website": "https://404bakery.com/",
+        "instagram": "https://www.instagram.com/404_bakery/"
+      },
+      "enrichment": {
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=404%20Bakery%20234%20King%20Street%20Hammersmith%20London",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.95,
+      "needs_review": false,
+      "origin": "kol",
+      "added_at": "2026-12-29T07:21:22Z"
     }
   ]
 }
