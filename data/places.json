@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T06:01:44Z",
+  "updated_at": "2026-12-29T06:47:34Z",
   "kols": [
     {
       "id": "maibaru_travel",
@@ -43,6 +43,12 @@
       "name": "Google Maps",
       "youtube_channel": "",
       "notes": "Places added or improved from a Google Maps link shared by the user, with no video or post source."
+    },
+    {
+      "id": "visco",
+      "name": "びすこ visco",
+      "youtube_channel": "https://www.youtube.com/@visco_ch",
+      "notes": "Japanese travel/lifestyle channel (びすこ visco); autumn Britain London-Edinburgh bookstore and cafe vlog ingest."
     }
   ],
   "demo_pins": [
@@ -155,6 +161,26 @@
       "country": "MO",
       "preview_url": "https://nelsontraintest.github.io/TravelApp/web/index.html?lat=22.1921&lng=113.5443",
       "source_youtube_url": "https://youtu.be/gVtw-5bXy9I"
+    },
+    {
+      "id": "london",
+      "label": "London",
+      "lat": 51.5137,
+      "lng": -0.1252,
+      "city": "London",
+      "country": "GB",
+      "preview_url": "https://nelsontraintest.github.io/TravelApp/web/index.html?lat=51.5137&lng=-0.1252",
+      "source_youtube_url": "https://youtu.be/p08_AD9NnJ8"
+    },
+    {
+      "id": "edinburgh",
+      "label": "Edinburgh",
+      "lat": 55.9534,
+      "lng": -3.1989,
+      "city": "Edinburgh",
+      "country": "GB",
+      "preview_url": "https://nelsontraintest.github.io/TravelApp/web/index.html?lat=55.9534&lng=-3.1989",
+      "source_youtube_url": "https://youtu.be/p08_AD9NnJ8"
     }
   ],
   "places": [
@@ -6534,6 +6560,914 @@
       "origin": "kol",
       "id": "tokyo_magmabooks",
       "added_at": "2026-12-29T06:01:44Z"
+    },
+    {
+      "id": "london_troia_southbank",
+      "type": "restaurant",
+      "name": "Troia Southbank",
+      "names": {
+        "primary": "Troia Southbank",
+        "en": "Troia Southbank",
+        "ja": "トロイア サウスバンク",
+        "zh-Hant": "特羅亞南岸"
+      },
+      "aliases": [
+        "Troia",
+        "Troia South Bank",
+        "トロイア"
+      ],
+      "description": "南岸 County Hall 一帶的庫德－土耳其餐廳，供應炭燒烤肉與多款開胃菜，鄰近倫敦眼。影片中作為倫敦首晚晚餐到訪。",
+      "tags": [
+        "london",
+        "south-bank",
+        "restaurant",
+        "turkish",
+        "uk"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/p08_AD9NnJ8",
+        "youtube_title": "秋のイギリス旅🇬🇧🍂｜ロンドンからエディンバラまでときめきな一週間",
+        "kol_id": "visco",
+        "timestamp_sec": 181,
+        "quote": "サウスバンクのトルコ料理店で夕食"
+      },
+      "location": {
+        "lat": 51.5022334,
+        "lng": -0.1177247,
+        "address": "Belvedere Road, South Bank, London SE1 7GQ, UK",
+        "city": "London",
+        "country": "GB",
+        "area": "South Bank"
+      },
+      "contact": {
+        "phone": "020 7633 9309",
+        "website": "https://southbank.london/eat-and-drink/troia-southbank",
+        "instagram": ""
+      },
+      "enrichment": {
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Troia%20Southbank%20Belvedere%20Road%20London",
+        "osm_url": "https://www.openstreetmap.org/search?query=Troia%20Belvedere%20Road%20London",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.9,
+      "needs_review": false,
+      "origin": "kol",
+      "added_at": "2026-12-29T06:46:59Z"
+    },
+    {
+      "id": "london_daunt_books_marylebone",
+      "type": "shop",
+      "name": "Daunt Books Marylebone",
+      "names": {
+        "primary": "Daunt Books Marylebone",
+        "en": "Daunt Books Marylebone",
+        "ja": "ドーント・ブックス メリルボーン",
+        "zh-Hant": "唐特書店（瑪麗勒本）"
+      },
+      "aliases": [
+        "Daunt Books",
+        "ドーントブックス",
+        "唐特書店"
+      ],
+      "description": "瑪麗勒本高街著名的長廊式獨立書店，按國家分區陳列旅遊與文學書。影片中大讚其建築與選書氣氛。",
+      "tags": [
+        "london",
+        "marylebone",
+        "bookstore",
+        "shop",
+        "uk"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/p08_AD9NnJ8",
+        "youtube_title": "秋のイギリス旅🇬🇧🍂｜ロンドンからエディンバラまでときめきな一週間",
+        "kol_id": "visco",
+        "timestamp_sec": 459,
+        "quote": "メリルボーンの本屋がすてき"
+      },
+      "location": {
+        "lat": 51.5204371,
+        "lng": -0.1522504,
+        "address": "83-84 Marylebone High Street, London W1U 4QW, UK",
+        "city": "London",
+        "country": "GB",
+        "area": "Marylebone"
+      },
+      "contact": {
+        "phone": "020 7224 2295",
+        "website": "https://dauntbooks.co.uk/shops/marylebone/",
+        "instagram": ""
+      },
+      "enrichment": {
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Daunt%20Books%2083-84%20Marylebone%20High%20Street%20London",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.95,
+      "needs_review": false,
+      "origin": "kol",
+      "added_at": "2026-12-29T06:46:59Z"
+    },
+    {
+      "id": "london_la_brasseria_milanese",
+      "type": "restaurant",
+      "name": "La Brasseria Milanese",
+      "names": {
+        "primary": "La Brasseria Milanese",
+        "en": "La Brasseria Milanese",
+        "ja": "ラ・ブラッセリア・ミラネーゼ",
+        "zh-Hant": "米蘭式小酒館"
+      },
+      "aliases": [
+        "La Brasseria",
+        "ブラッセリア"
+      ],
+      "description": "瑪麗勒本高街的家庭經營意大利餐廳，供應早餐到晚餐。影片中在 Daunt Books 附近用餐。",
+      "tags": [
+        "london",
+        "marylebone",
+        "restaurant",
+        "italian",
+        "uk"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/p08_AD9NnJ8",
+        "youtube_title": "秋のイギリス旅🇬🇧🍂｜ロンドンからエディンバラまでときめきな一週間",
+        "kol_id": "visco",
+        "timestamp_sec": 502,
+        "quote": "メリルボーンでイタリアン"
+      },
+      "location": {
+        "lat": 51.5211839,
+        "lng": -0.1517784,
+        "address": "42 Marylebone High Street, London W1U 5HD, UK",
+        "city": "London",
+        "country": "GB",
+        "area": "Marylebone"
+      },
+      "contact": {
+        "phone": "020 7486 3753",
+        "website": "",
+        "instagram": ""
+      },
+      "enrichment": {
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=La%20Brasseria%20Milanese%2042%20Marylebone%20High%20Street%20London",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.9,
+      "needs_review": false,
+      "origin": "kol",
+      "added_at": "2026-12-29T06:46:59Z"
+    },
+    {
+      "id": "london_shakespeares_head",
+      "type": "restaurant",
+      "name": "Shakespeare's Head",
+      "names": {
+        "primary": "Shakespeare's Head",
+        "en": "Shakespeare's Head",
+        "ja": "シェイクスピアズ・ヘッド",
+        "zh-Hant": "莎士比亞頭像酒館"
+      },
+      "aliases": [
+        "The Shakespeare's Head",
+        "シェイクスピアズヘッド"
+      ],
+      "description": "蘇豪區 Great Marlborough Street 的歷史悠久酒館。影片步行經過並以字幕介紹。",
+      "tags": [
+        "london",
+        "soho",
+        "pub",
+        "restaurant",
+        "uk"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/p08_AD9NnJ8",
+        "youtube_title": "秋のイギリス旅🇬🇧🍂｜ロンドンからエディンバラまでときめきな一週間",
+        "kol_id": "visco",
+        "timestamp_sec": 644,
+        "quote": "歴史あるパブ"
+      },
+      "location": {
+        "lat": 51.5136826,
+        "lng": -0.1395638,
+        "address": "29 Great Marlborough Street, London W1F 7JB, UK",
+        "city": "London",
+        "country": "GB",
+        "area": "Soho"
+      },
+      "contact": {
+        "phone": "020 7734 2911",
+        "website": "",
+        "instagram": ""
+      },
+      "enrichment": {
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Shakespeare%27s%20Head%2029%20Great%20Marlborough%20Street%20London",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.85,
+      "needs_review": false,
+      "origin": "kol",
+      "added_at": "2026-12-29T06:46:59Z"
+    },
+    {
+      "id": "london_nagare_coffee_spitalfields",
+      "type": "cafe",
+      "name": "Nagare Coffee Spitalfields",
+      "names": {
+        "primary": "Nagare Coffee",
+        "en": "Nagare Coffee Spitalfields",
+        "ja": "流れコーヒー（スピタルフィールズ）",
+        "zh-Hant": "流咖啡（斯皮塔菲爾茲）"
+      },
+      "aliases": [
+        "Nagare Coffee",
+        "流れコーヒー",
+        "流咖啡",
+        "Nagare"
+      ],
+      "description": "日系風格咖啡店；影片口白稱為「流れコーヒー」。畫面上曾誤標瑪麗勒本地址，實際門市在 Spitalfields 的 Brushfield Street（另有 Bankside 分店）。此卡採用 Spitalfields 店址，請再核對到訪分店。",
+      "tags": [
+        "london",
+        "spitalfields",
+        "cafe",
+        "coffee",
+        "uk"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/p08_AD9NnJ8",
+        "youtube_title": "秋のイギリス旅🇬🇧🍂｜ロンドンからエディンバラまでときめきな一週間",
+        "kol_id": "visco",
+        "timestamp_sec": 665,
+        "quote": "流れコーヒー"
+      },
+      "location": {
+        "lat": 51.5189646,
+        "lng": -0.0769433,
+        "address": "40 Brushfield Street, Spitalfields, London E1 6AG, UK",
+        "city": "London",
+        "country": "GB",
+        "area": "Spitalfields"
+      },
+      "contact": {
+        "phone": "",
+        "website": "",
+        "instagram": "https://www.instagram.com/nagarelondon/"
+      },
+      "enrichment": {
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Nagare%20Coffee%2040%20Brushfield%20Street%20London",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.7,
+      "needs_review": true,
+      "origin": "kol",
+      "added_at": "2026-12-29T06:46:59Z"
+    },
+    {
+      "id": "london_museum_street_cafe",
+      "type": "cafe",
+      "name": "Museum Street Cafe",
+      "names": {
+        "primary": "Museum Street Cafe",
+        "en": "Museum Street Cafe",
+        "ja": "ミュージアム・ストリート・カフェ",
+        "zh-Hant": "博物館街咖啡廳"
+      },
+      "aliases": [
+        "Museum Street Café"
+      ],
+      "description": "大英博物館附近的咖啡廳，供應早餐、輕食與咖啡。影片中在參觀博物館前後到訪。",
+      "tags": [
+        "london",
+        "bloomsbury",
+        "cafe",
+        "uk"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/p08_AD9NnJ8",
+        "youtube_title": "秋のイギリス旅🇬🇧🍂｜ロンドンからエディンバラまでときめきな一週間",
+        "kol_id": "visco",
+        "timestamp_sec": 848,
+        "quote": "ミュージアムストリートのカフェ"
+      },
+      "location": {
+        "lat": 51.5178799,
+        "lng": -0.1254368,
+        "address": "41 Museum Street, London WC1A 1LT, UK",
+        "city": "London",
+        "country": "GB",
+        "area": "Bloomsbury"
+      },
+      "contact": {
+        "phone": "",
+        "website": "https://www.museumstreetcafe.com/",
+        "instagram": ""
+      },
+      "enrichment": {
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Museum%20Street%20Cafe%2041%20Museum%20Street%20London",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.85,
+      "needs_review": false,
+      "origin": "kol",
+      "added_at": "2026-12-29T06:46:59Z"
+    },
+    {
+      "id": "london_british_museum",
+      "type": "attraction",
+      "name": "British Museum",
+      "names": {
+        "primary": "British Museum",
+        "en": "British Museum",
+        "ja": "大英博物館",
+        "zh-Hant": "大英博物館"
+      },
+      "aliases": [
+        "大英博物館",
+        "British Museum London"
+      ],
+      "description": "布魯姆斯伯里的世界級博物館。影片參觀亞述浮雕等展品；結尾則更推薦國家美術館。",
+      "tags": [
+        "london",
+        "bloomsbury",
+        "attraction",
+        "museum",
+        "uk"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/p08_AD9NnJ8",
+        "youtube_title": "秋のイギリス旅🇬🇧🍂｜ロンドンからエディンバラまでときめきな一週間",
+        "kol_id": "visco",
+        "timestamp_sec": 920,
+        "quote": "アッシリアのライオン狩りレリーフ"
+      },
+      "location": {
+        "lat": 51.5193118,
+        "lng": -0.1267051,
+        "address": "Great Russell Street, London WC1B 3DG, UK",
+        "city": "London",
+        "country": "GB",
+        "area": "Bloomsbury"
+      },
+      "contact": {
+        "phone": "",
+        "website": "https://www.britishmuseum.org/",
+        "instagram": ""
+      },
+      "enrichment": {
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=British%20Museum%20Great%20Russell%20Street%20London",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.95,
+      "needs_review": false,
+      "origin": "kol",
+      "added_at": "2026-12-29T06:46:59Z"
+    },
+    {
+      "id": "london_choosing_keeping",
+      "type": "shop",
+      "name": "Choosing Keeping",
+      "names": {
+        "primary": "Choosing Keeping",
+        "en": "Choosing Keeping",
+        "ja": "チュージング・キーピング",
+        "zh-Hant": "Choosing Keeping"
+      },
+      "aliases": [
+        "チュージングキーピング"
+      ],
+      "description": "科芬園附近 Tower Street 的文具與紙品專門店，選物精緻。影片中長時間逛店採買。",
+      "tags": [
+        "london",
+        "covent-garden",
+        "shop",
+        "stationery",
+        "uk"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/p08_AD9NnJ8",
+        "youtube_title": "秋のイギリス旅🇬🇧🍂｜ロンドンからエディンバラまでときめきな一週間",
+        "kol_id": "visco",
+        "timestamp_sec": 1264,
+        "quote": "文房具屋さん"
+      },
+      "location": {
+        "lat": 51.513144,
+        "lng": -0.1274706,
+        "address": "21 Tower Street, London WC2H 9NS, UK",
+        "city": "London",
+        "country": "GB",
+        "area": "Covent Garden"
+      },
+      "contact": {
+        "phone": "020 7613 3842",
+        "website": "https://choosingkeeping.com/",
+        "instagram": "https://www.instagram.com/choosingkeeping/"
+      },
+      "enrichment": {
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Choosing%20Keeping%2021%20Tower%20Street%20London",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.95,
+      "needs_review": false,
+      "origin": "kol",
+      "added_at": "2026-12-29T06:46:59Z"
+    },
+    {
+      "id": "london_seoul_tokyo",
+      "type": "restaurant",
+      "name": "Seoul Tokyo",
+      "names": {
+        "primary": "Seoul Tokyo",
+        "en": "Seoul Tokyo",
+        "ja": "ソウル・トーキョー",
+        "zh-Hant": "首爾東京"
+      },
+      "aliases": [
+        "Seoul tokyo",
+        "ソウル東京"
+      ],
+      "description": "Borough High Street 的韓式餐廳。影片中在倫敦以 Uber 前往用晚膳。",
+      "tags": [
+        "london",
+        "borough",
+        "restaurant",
+        "korean",
+        "uk"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/p08_AD9NnJ8",
+        "youtube_title": "秋のイギリス旅🇬🇧🍂｜ロンドンからエディンバラまでときめきな一週間",
+        "kol_id": "visco",
+        "timestamp_sec": 1299,
+        "quote": "Uberで韓国料理"
+      },
+      "location": {
+        "lat": 51.5051501,
+        "lng": -0.0897893,
+        "address": "168 Borough High Street, London SE1 1LB, UK",
+        "city": "London",
+        "country": "GB",
+        "area": "Borough"
+      },
+      "contact": {
+        "phone": "",
+        "website": "",
+        "instagram": ""
+      },
+      "enrichment": {
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Seoul%20Tokyo%20168%20Borough%20High%20Street%20London",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.85,
+      "needs_review": false,
+      "origin": "kol",
+      "added_at": "2026-12-29T06:46:59Z"
+    },
+    {
+      "id": "edinburgh_gently_mad_book_shop",
+      "type": "shop",
+      "name": "The Gently Mad Book Shop",
+      "names": {
+        "primary": "The Gently Mad Book Shop",
+        "en": "The Gently Mad Book Shop & Bookbinder",
+        "ja": "ザ・ジェントリー・マッド",
+        "zh-Hant": "溫柔瘋狂書店"
+      },
+      "aliases": [
+        "The Gently Mad",
+        "Gently Mad",
+        "ジェントリーマッド"
+      ],
+      "description": "愛丁堡北部 Summer Place 的二手書店兼裝幀工房，鄰近植物園。影片第一天在愛丁堡造訪的獨立書店。",
+      "tags": [
+        "edinburgh",
+        "bookstore",
+        "shop",
+        "uk",
+        "scotland"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/p08_AD9NnJ8",
+        "youtube_title": "秋のイギリス旅🇬🇧🍂｜ロンドンからエディンバラまでときめきな一週間",
+        "kol_id": "visco",
+        "timestamp_sec": 1570,
+        "quote": "エディンバラの古本屋"
+      },
+      "location": {
+        "lat": 55.9638923,
+        "lng": -3.2020449,
+        "address": "2 Summer Place, Edinburgh EH3 5NR, UK",
+        "city": "Edinburgh",
+        "country": "GB",
+        "area": "Inverleith"
+      },
+      "contact": {
+        "phone": "",
+        "website": "https://www.thegentlymad.co.uk/",
+        "instagram": ""
+      },
+      "enrichment": {
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=The%20Gently%20Mad%20Book%20Shop%202%20Summer%20Place%20Edinburgh",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.95,
+      "needs_review": false,
+      "origin": "kol",
+      "added_at": "2026-12-29T06:46:59Z"
+    },
+    {
+      "id": "edinburgh_albanach",
+      "type": "restaurant",
+      "name": "Albanach",
+      "names": {
+        "primary": "Albanach",
+        "en": "Albanach",
+        "ja": "アルバナック",
+        "zh-Hant": "Albanach"
+      },
+      "aliases": [
+        "The Albanach",
+        "アルバナック"
+      ],
+      "description": "皇家英里大道上的蘇格蘭酒館，影片在此吃魚薯（fish and chips）。",
+      "tags": [
+        "edinburgh",
+        "old-town",
+        "restaurant",
+        "pub",
+        "uk",
+        "scotland"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/p08_AD9NnJ8",
+        "youtube_title": "秋のイギリス旅🇬🇧🍂｜ロンドンからエディンバラまでときめきな一週間",
+        "kol_id": "visco",
+        "timestamp_sec": 1830,
+        "quote": "フィッシュアンドチップス"
+      },
+      "location": {
+        "lat": 55.9501558,
+        "lng": -3.1884318,
+        "address": "197 High Street, Edinburgh EH1 1PE, UK",
+        "city": "Edinburgh",
+        "country": "GB",
+        "area": "Old Town"
+      },
+      "contact": {
+        "phone": "+44 131 220 5277",
+        "website": "https://www.belhaven.co.uk/pubs/edinburgh/albanach/",
+        "instagram": ""
+      },
+      "enrichment": {
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Albanach%20197%20High%20Street%20Edinburgh",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.95,
+      "needs_review": false,
+      "origin": "kol",
+      "added_at": "2026-12-29T06:46:59Z"
+    },
+    {
+      "id": "edinburgh_waterstones_west_end",
+      "type": "shop",
+      "name": "Waterstones Edinburgh West End",
+      "names": {
+        "primary": "Waterstones Edinburgh West End",
+        "en": "Waterstones Edinburgh West End",
+        "ja": "ウォーターストーンズ エディンバラ西口",
+        "zh-Hant": "Waterstones 愛丁堡西區"
+      },
+      "aliases": [
+        "Waterstones Princes Street",
+        "ウォーターストーンズ"
+      ],
+      "description": "王子街 128 號的大型書店，上層咖啡座可眺望愛丁堡城堡。影片第二天清晨排隊在此吃早餐。",
+      "tags": [
+        "edinburgh",
+        "bookstore",
+        "cafe",
+        "shop",
+        "uk",
+        "scotland"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/p08_AD9NnJ8",
+        "youtube_title": "秋のイギリス旅🇬🇧🍂｜ロンドンからエディンバラまでときめきな一週間",
+        "kol_id": "visco",
+        "timestamp_sec": 1998,
+        "quote": "城が見えるカフェで朝食"
+      },
+      "location": {
+        "lat": 55.9508088,
+        "lng": -3.2047963,
+        "address": "128 Princes Street, Edinburgh EH2 4AD, UK",
+        "city": "Edinburgh",
+        "country": "GB",
+        "area": "New Town"
+      },
+      "contact": {
+        "phone": "0131 226 2666",
+        "website": "https://www.waterstones.com/bookshops/edinburgh-west-end",
+        "instagram": ""
+      },
+      "enrichment": {
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Waterstones%20128%20Princes%20Street%20Edinburgh",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.95,
+      "needs_review": false,
+      "origin": "kol",
+      "added_at": "2026-12-29T06:46:59Z"
+    },
+    {
+      "id": "edinburgh_castle",
+      "type": "attraction",
+      "name": "Edinburgh Castle",
+      "names": {
+        "primary": "Edinburgh Castle",
+        "en": "Edinburgh Castle",
+        "ja": "エディンバラ城",
+        "zh-Hant": "愛丁堡城堡"
+      },
+      "aliases": [
+        "エディンバラ城",
+        "Edinburgh Castle Scotland"
+      ],
+      "description": "愛丁堡舊城制高點的城堡名勝。影片第二天參觀，並提到從 Waterstones 窗邊可見城堡。",
+      "tags": [
+        "edinburgh",
+        "old-town",
+        "attraction",
+        "castle",
+        "uk",
+        "scotland"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/p08_AD9NnJ8",
+        "youtube_title": "秋のイギリス旅🇬🇧🍂｜ロンドンからエディンバラまでときめきな一週間",
+        "kol_id": "visco",
+        "timestamp_sec": 2200,
+        "quote": "エディンバラ城"
+      },
+      "location": {
+        "lat": 55.9486914,
+        "lng": -3.2004318,
+        "address": "Castlehill, Edinburgh EH1 2NG, UK",
+        "city": "Edinburgh",
+        "country": "GB",
+        "area": "Old Town"
+      },
+      "contact": {
+        "phone": "",
+        "website": "https://www.edinburghcastle.scot/",
+        "instagram": ""
+      },
+      "enrichment": {
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Edinburgh%20Castle",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.95,
+      "needs_review": false,
+      "origin": "kol",
+      "added_at": "2026-12-29T06:46:59Z"
+    },
+    {
+      "id": "london_dean_street_townhouse",
+      "type": "restaurant",
+      "name": "Dean Street Townhouse",
+      "names": {
+        "primary": "Dean Street Townhouse",
+        "en": "Dean Street Townhouse",
+        "ja": "ディーン・ストリート・タウンハウス",
+        "zh-Hant": "迪恩街聯排別墅餐廳"
+      },
+      "aliases": [
+        "ディーンストリートタウンハウス"
+      ],
+      "description": "蘇豪 Dean Street 的酒店餐廳，裝潢古典。影片中作為特別晚餐到訪。",
+      "tags": [
+        "london",
+        "soho",
+        "restaurant",
+        "uk"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/p08_AD9NnJ8",
+        "youtube_title": "秋のイギリス旅🇬🇧🍂｜ロンドンからエディンバラまでときめきな一週間",
+        "kol_id": "visco",
+        "timestamp_sec": 2387,
+        "quote": "絵がたくさん飾っててめっちゃ可愛い"
+      },
+      "location": {
+        "lat": 51.513461,
+        "lng": -0.132646,
+        "address": "69-71 Dean Street, Soho, London W1D 3SE, UK",
+        "city": "London",
+        "country": "GB",
+        "area": "Soho"
+      },
+      "contact": {
+        "phone": "020 7434 1775",
+        "website": "https://www.deanstreettownhouse.com/",
+        "instagram": ""
+      },
+      "enrichment": {
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Dean%20Street%20Townhouse%2069%20Dean%20Street%20London",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.95,
+      "needs_review": false,
+      "origin": "kol",
+      "added_at": "2026-12-29T06:46:59Z"
+    },
+    {
+      "id": "london_onsu",
+      "type": "cafe",
+      "name": "Onsu",
+      "names": {
+        "primary": "Onsu",
+        "en": "Onsu",
+        "ja": "オンス",
+        "zh-Hant": "Onsu"
+      },
+      "aliases": [
+        "オンソ",
+        "onsubakery",
+        "Onsu Bakery"
+      ],
+      "description": "蘇豪 Dean Street 的東亞風味烘焙甜點店，以起司蛋糕與塔類聞名。影片字幕與店內招牌確認店名為 onsu。",
+      "tags": [
+        "london",
+        "soho",
+        "cafe",
+        "bakery",
+        "uk"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/p08_AD9NnJ8",
+        "youtube_title": "秋のイギリス旅🇬🇧🍂｜ロンドンからエディンバラまでときめきな一週間",
+        "kol_id": "visco",
+        "timestamp_sec": 2464,
+        "quote": "オンスだね"
+      },
+      "location": {
+        "lat": 51.5124784,
+        "lng": -0.1319368,
+        "address": "55A Dean Street, Soho, London W1D 6AG, UK",
+        "city": "London",
+        "country": "GB",
+        "area": "Soho"
+      },
+      "contact": {
+        "phone": "",
+        "website": "",
+        "instagram": "https://www.instagram.com/onsubakery/"
+      },
+      "enrichment": {
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Onsu%2055A%20Dean%20Street%20London",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.9,
+      "needs_review": false,
+      "origin": "kol",
+      "added_at": "2026-12-29T06:46:59Z"
+    },
+    {
+      "id": "london_national_gallery",
+      "type": "attraction",
+      "name": "National Gallery",
+      "names": {
+        "primary": "National Gallery",
+        "en": "National Gallery",
+        "ja": "ナショナル・ギャラリー",
+        "zh-Hant": "國家美術館"
+      },
+      "aliases": [
+        "The National Gallery",
+        "イギリス国立美術館",
+        "國家畫廊"
+      ],
+      "description": "特拉法加廣場的國家美術館。影片逛館內書店與版畫；結尾將其列為倫敦最推薦景點，並表示比大英博物館更令人感動。",
+      "tags": [
+        "london",
+        "trafalgar-square",
+        "attraction",
+        "museum",
+        "uk"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/p08_AD9NnJ8",
+        "youtube_title": "秋のイギリス旅🇬🇧🍂｜ロンドンからエディンバラまでときめきな一週間",
+        "kol_id": "visco",
+        "timestamp_sec": 2645,
+        "quote": "ナショナルギャラリーめっちゃ良かった"
+      },
+      "location": {
+        "lat": 51.508881,
+        "lng": -0.1283826,
+        "address": "Trafalgar Square, London WC2N 5DN, UK",
+        "city": "London",
+        "country": "GB",
+        "area": "Trafalgar Square"
+      },
+      "contact": {
+        "phone": "+44 20 7747 2885",
+        "website": "https://www.nationalgallery.org.uk/",
+        "instagram": ""
+      },
+      "enrichment": {
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=National%20Gallery%20Trafalgar%20Square%20London",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.95,
+      "needs_review": false,
+      "origin": "kol",
+      "added_at": "2026-12-29T06:46:59Z"
+    },
+    {
+      "id": "london_honest_burgers_garrick",
+      "type": "restaurant",
+      "name": "Honest Burgers Leicester Square",
+      "names": {
+        "primary": "Honest Burgers Leicester Square",
+        "en": "Honest Burgers Leicester Square",
+        "ja": "オネストバーガー レスタースクエア",
+        "zh-Hant": "Honest Burgers（萊斯特廣場）"
+      },
+      "aliases": [
+        "Honest Burgers",
+        "Honest Burgers Garrick Street",
+        "オネストバーガー"
+      ],
+      "description": "Garrick Street 分店（萊斯特廣場／科芬園一帶）。影片最後一晚點漢堡與自家迷迭香薯條。",
+      "tags": [
+        "london",
+        "covent-garden",
+        "restaurant",
+        "burger",
+        "uk"
+      ],
+      "source": {
+        "youtube_url": "https://youtu.be/p08_AD9NnJ8",
+        "youtube_title": "秋のイギリス旅🇬🇧🍂｜ロンドンからエディンバラまでときめきな一週間",
+        "kol_id": "visco",
+        "timestamp_sec": 2828,
+        "quote": "オネストバーガー"
+      },
+      "location": {
+        "lat": 51.51153,
+        "lng": -0.1265967,
+        "address": "17 Garrick Street, London WC2E 9AX, UK",
+        "city": "London",
+        "country": "GB",
+        "area": "Covent Garden"
+      },
+      "contact": {
+        "phone": "020 3675 0930",
+        "website": "https://www.honestburgers.co.uk/locations/garrick-st-leicester-sq/",
+        "instagram": ""
+      },
+      "enrichment": {
+        "photos": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Honest%20Burgers%2017%20Garrick%20Street%20London",
+        "source": "osm",
+        "geocode_status": "resolved"
+      },
+      "confidence": 0.95,
+      "needs_review": false,
+      "origin": "kol",
+      "added_at": "2026-12-29T06:46:59Z"
     }
   ]
 }
